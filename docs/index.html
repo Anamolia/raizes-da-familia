@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Raízes da família</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,500&display=swap">
+<style>
+/* Atlas da família: mar petróleo, terra clara, quatro cores de ramo e amarelo só para "você" */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1c1b);--ink:light-dark(#122422,#eaf3f0);--mut:light-dark(#4d615e,#a3b9b4);--rule:light-dark(#d5dfdc,#29423f);--soft:light-dark(#eaf1ee,#15302d);--head:#0f3b3a;--sea:light-dark(#1d5b5b,#071f20);--land:light-dark(#f3f5ec,#21433f);--line:light-dark(#b9c8bd,#3d655f);--water:light-dark(#4b9399,#2f7f88);--you:#ffd23f;
+--voce:light-dark(#37474f,#cfdcd9);--r1:light-dark(#1f5fa8,#7db4f0);--r2:light-dark(#22754a,#6fcf97);--r3:light-dark(#b4551a,#f0a06a);--r4:light-dark(#7a3f98,#cf9fe6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 "Alegreya Sans",Candara,"Segoe UI",sans-serif;display:flex;flex-direction:column;overflow:hidden}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.1;font-weight:800}
+button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit}
+:focus-visible{outline:3px solid var(--you);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--head);color:#fff;padding:10px 16px 0;flex:none}
+.top{display:flex;gap:12px 20px;align-items:center;flex-wrap:wrap}
+h1{font-size:27px;flex:1 1 200px}
+.busca{position:relative;flex:0 1 330px}
+.busca input{width:100%;height:44px;border:0;border-radius:8px;padding:0 14px;background:#fff;color:#122422;font-size:17px}
+#achados{position:absolute;z-index:30;left:0;right:0;top:48px;background:var(--bg);color:var(--ink);border-radius:8px;box-shadow:0 10px 30px #0006;max-height:320px;overflow:auto}
+#achados button{display:block;width:100%;text-align:left;border:0;background:none;padding:9px 14px;min-height:44px}#achados button:hover,#achados button:focus{background:var(--soft)}
+#achados small{display:block;color:var(--mut);font-size:14px}
+nav{display:flex;overflow-x:auto;gap:4px;margin-top:8px}
+nav a{flex:none;color:#cfe3de;text-decoration:none;padding:9px 14px;min-height:44px;border-radius:8px 8px 0 0;font-weight:700}
+nav a[aria-current=page]{background:var(--bg);color:var(--ink)}
+main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 370px;min-height:0}
+#telas{position:relative;overflow:hidden}
+.tela{position:absolute;inset:0}
+.rola{overflow:auto;padding:22px clamp(16px,3vw,40px) 60px}
+.ch{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--rule);background:var(--bg);border-radius:99px;padding:0 14px;min-height:44px;font-weight:500}
+.ch i{width:13px;height:13px;border-radius:50%;background:var(--c)}.ch[aria-pressed=false]{opacity:.5;text-decoration:line-through}.ch.on{background:var(--ink);color:var(--bg)}
+.fila{display:flex;flex-wrap:wrap;gap:8px}
+#erro{padding:24px;font-size:19px}
+</style>
+<header><div class="top"><h1 id="h1">Raízes da família</h1>
+<div class="busca" role="search"><input id="q" type="search" placeholder="Procure um nome ou lugar" aria-label="Procure um nome ou lugar" autocomplete="off"><div id="achados" hidden></div></div></div>
+<nav aria-label="Telas"><a href="#mapa">Mapa</a><a href="#arvore">Árvore</a><a href="#tempo">Linha do tempo</a><a href="#documentos">Documentos</a><a href="#falta">O que falta</a></nav></header>
+<main><div id="telas"><p id="erro">Abrindo a árvore…</p>
+<style>
+#mapa{background:var(--sea)}#svg{width:100%;height:100%;display:block;touch-action:none;cursor:grab}#svg:active{cursor:grabbing}
+.terra{fill:var(--land);stroke:var(--line);stroke-width:.8;vector-effect:non-scaling-stroke}
+.det{fill:var(--land);stroke:var(--line);stroke-width:.7;vector-effect:non-scaling-stroke}
+.rio{fill:none;stroke:var(--water);stroke-width:2.2;vector-effect:non-scaling-stroke}
+.rota{fill:none;stroke-width:2.6;stroke-linecap:round}.cam0{fill:none;stroke:#10292899;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}.cam{fill:none;stroke:var(--you);stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}
+.lug{cursor:pointer}.lug text,.ref,.rt{font:700 15px "Alegreya Sans",sans-serif;paint-order:stroke;stroke:var(--land);stroke-width:4px;stroke-linejoin:round;fill:var(--ink)}
+.ref{font-weight:500;font-style:italic;font-size:14px;fill:var(--mut)}.rt{font-size:14px;stroke:var(--sea);fill:#fff}
+.lug circle.bd{fill:var(--bg);stroke:var(--bg);stroke-width:2}.lug.sel circle.bd{fill:var(--you);stroke:var(--you);stroke-width:9}
+.mt{position:absolute;left:12px;right:12px;top:12px;pointer-events:none}.mt>*,.mz,.mb{pointer-events:auto}
+.ir{display:flex;gap:6px;overflow-x:auto;padding:3px;margin:-3px}.ir button{flex:none;border:0;border-radius:8px;background:var(--bg);min-height:44px;padding:0 13px;font-weight:700;box-shadow:0 1px 4px #0004}
+.mz{position:absolute;right:12px;bottom:92px;display:grid;gap:6px}.mz button{width:44px;height:44px;border:0;border-radius:8px;background:var(--bg);font-size:24px;box-shadow:0 1px 4px #0004}
+.mb{position:absolute;left:12px;right:12px;bottom:12px;background:var(--bg);border-radius:10px;padding:8px 14px;display:flex;align-items:center;gap:14px;box-shadow:0 1px 6px #0004}
+.mb button{border:0;border-radius:8px;background:var(--head);color:#fff;min-height:44px;padding:0 16px;font-weight:700;flex:none}.mb input{flex:1;height:44px;accent-color:light-dark(#0f3b3a,#ffd23f)}.mb output{flex:none;font-weight:800;font-size:22px;min-width:92px;text-align:right}
+</style>
+<section class="tela" id="mapa" hidden aria-label="Mapa"><svg id="svg" role="group" aria-label="Mapa dos lugares da família"></svg>
+<div class="mt"><div class="ir" id="ir"></div></div>
+<div class="mz"><button id="mais" aria-label="Aproximar">+</button><button id="menos" aria-label="Afastar">−</button></div>
+<div class="mb"><button id="play">Tocar</button><input id="ano" type="range" min="1580" max="2030" value="2030" aria-label="Mostrar até o ano"><output id="anoo">Tudo</output></div></section>
+<style>
+#arvore{overflow:auto;background:var(--soft)}#tz{position:sticky;left:0;top:0;z-index:6;display:flex;gap:8px;padding:10px 12px;width:min(100%,100cqw);background:var(--soft)}#tz button{border:1px solid var(--rule);background:var(--bg);border-radius:8px;min-height:44px;padding:0 14px;font-weight:700}
+#pal{position:relative;transform-origin:0 0}#pal svg{position:absolute;left:0;top:0}
+.gh{position:absolute;top:0;text-align:center;font-weight:700;color:var(--mut);width:216px}
+.no{position:absolute;width:216px;height:54px;text-align:left;border:2px solid var(--c);background:var(--bg);border-radius:8px;padding:4px 10px;line-height:1.15;overflow:hidden}
+.no b{display:block;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.no small{font-size:14px;color:var(--mut);white-space:nowrap}
+.no.hip{border-style:dashed}.no.voce{background:var(--you);color:#122422;border-color:#122422}.no.voce small{color:#122422}.no.no.voce{background:var(--you)}
+.no.via{box-shadow:0 0 0 4px var(--you)}.no.sel{box-shadow:0 0 0 4px var(--you);background:color-mix(in srgb,var(--you) 38%,var(--bg))}
+</style>
+<section class="tela" id="arvore" hidden aria-label="Árvore"><div id="tz"><button id="tvoce">Ir até você</button><button id="tmenos" aria-label="Diminuir a árvore">−</button><button id="tmais" aria-label="Aumentar a árvore">+</button></div><div id="cx"><div id="pal"></div></div></section>
+<style>
+.tela h2{font-size:34px;margin-bottom:6px}.sub{color:var(--mut);max-width:62ch;margin-bottom:16px}
+.dec{display:grid;grid-template-columns:92px minmax(0,1fr);border-top:1px solid var(--rule);padding:12px 0;gap:0 14px}.dec h3{font-size:30px}
+.dec ul,.pn ul{list-style:none;margin:0;padding:0}.dec li button{display:grid;grid-template-columns:14px minmax(0,1fr);gap:10px;align-items:baseline;border:0;background:none;text-align:left;padding:6px;min-height:44px;width:100%;border-radius:8px}.dec li button:hover{background:var(--soft)}
+.pt{width:12px;height:12px;border-radius:50%;background:var(--c)}.dec small,.doc small{color:var(--mut);font-size:15px}
+</style>
+<section class="tela rola" id="tempo" hidden aria-label="Linha do tempo"><h2 id="tt"></h2><p class="sub">Nascimentos, casamentos, mortes e viagens com data conhecida. Toque em um fato para ver a pessoa.</p><div class="fila" id="ramost" style="margin-bottom:18px"></div><div id="lt"></div></section>
+<style>
+.doc{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:4px 14px;border-top:1px solid var(--rule);padding:12px 0;align-items:start}.doc>b{color:var(--mut)}
+.lk{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;background:var(--head);color:#fff;text-decoration:none;font-weight:700}
+.nm{border:0;background:none;padding:4px 0;text-decoration:underline;text-underline-offset:3px;text-align:left;min-height:32px;margin-right:12px}
+.st{border-top:1px solid var(--rule);padding:14px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;align-items:center}.st h3{font-size:20px}.st p{max-width:66ch}
+#dq{width:min(100%,380px);height:44px;border:1px solid var(--mut);border-radius:8px;padding:0 14px;background:var(--bg);margin-bottom:12px}
+.tg{display:inline-block;font-weight:700;font-size:14px;padding:1px 9px;border-radius:99px;background:var(--soft)}.tg.al{background:var(--you);color:#122422}
+@media(max-width:560px){.doc{grid-template-columns:40px minmax(0,1fr)}.doc .lk{grid-column:2;justify-self:start}.st{grid-template-columns:minmax(0,1fr)}.st .lk{justify-self:start}.dec{grid-template-columns:62px minmax(0,1fr)}.dec h3{font-size:22px}}
+</style>
+<section class="tela rola" id="documentos" hidden aria-label="Documentos"><h2 id="dt"></h2><p class="sub">Os do FamilySearch pedem a sua conta, que é gratuita. "Imagem" quer dizer que o documento original foi lido; "só índice", que falta conferir o original.</p><input id="dq" type="search" placeholder="Filtrar por nome, lugar ou ano" aria-label="Filtrar documentos"><div id="ld"></div><h2 style="margin-top:44px">Onde pesquisar</h2><p class="sub">Sites que ajudaram nesta pesquisa.</p><div id="ls"></div></section>
+<section class="tela rola" id="falta" hidden aria-label="O que falta"><h2>O que falta descobrir</h2><p class="sub">Cada item traz o próximo passo mais promissor.</p><div id="lf"></div></section>
+</div>
+<style>
+.pn{border-left:1px solid var(--rule);overflow:auto;padding:20px 20px 40px;background:var(--bg)}
+.pn h2{font-size:29px}.pn h3{font-size:19px;margin:22px 0 6px}.rel{font-weight:700;color:var(--c);font-size:18px;margin-top:4px}
+.pn .ac{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.ac button,.ac a{border:1px solid var(--mut);background:none;border-radius:8px;min-height:44px;padding:0 13px;font-weight:700;display:inline-flex;align-items:center;text-decoration:none}.ac .pr{background:var(--head);color:#fff;border-color:var(--head)}
+.av{background:var(--you);color:#122422;border-radius:8px;padding:9px 12px;margin-top:12px}.nt{color:var(--mut);margin-top:8px}
+.fx li{border-top:1px solid var(--rule);padding:9px 0}.fx b{display:block}.fx .mut{color:var(--mut)}.fx a{margin-right:10px;font-size:15px;font-weight:700}
+.cm{display:flex;flex-direction:column;border-left:5px solid var(--you);margin-left:6px}.cm button{border:0;background:none;text-align:left;padding:5px 12px;min-height:44px;line-height:1.2}.cm button:hover,.fm button:hover{background:var(--soft)}.cm small,.fm small{display:block;color:var(--mut);font-size:14px}.cm button[aria-current]{font-weight:800}
+.fm{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fm button{border:2px solid var(--c);border-radius:8px;background:none;text-align:left;padding:6px 10px;min-height:52px;line-height:1.2}.fm .hip{border-style:dashed}
+.num{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0}.num b{display:block;font-size:34px;line-height:1;font-weight:800}.num span{font-size:15px;color:var(--mut)}
+#fecha{display:none}
+@media(max-width:860px){main{display:block;position:relative}#telas{height:100%}.pn{position:absolute;z-index:20;left:0;right:0;bottom:0;max-height:62%;border:0;border-radius:16px 16px 0 0;box-shadow:0 -6px 26px #0005;padding-top:14px;transform:translateY(105%);visibility:hidden;transition:transform .2s,visibility .2s}.pn.ab{transform:none;visibility:visible}#fecha{display:block;float:right;width:44px;height:44px;border:0;border-radius:50%;background:var(--soft);font-size:22px}h1{font-size:21px;flex:0 1 auto;white-space:nowrap}.busca{flex:1 1 160px}}
+</style>
+<aside class="pn" id="pn" aria-label="Detalhes"><button id="fecha" aria-label="Fechar">×</button><div id="pc"></div></aside></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+// Tudo o que muda de uma família para outra vem do config.json
+let RZ,RAMO={},L={},REF=[],V=[],SITES=[],FALTA=[],B={},LP={},MN=1800,MX=2030,C={};
+const AVO={r1:'pai do seu pai',r2:'mãe do seu pai',r3:'pai da sua mãe',r4:'mãe da sua mãe'};
+const GR=['Você','Pais','Avós','Bisavós','Trisavós','Tetravós',...Array.from({length:40},(_,i)=>i+5+'º avós')];
+let P,F,G,D,sel,lug=null,ano=2030,off=new Set(),tela='mapa',zt,tzv=1,timer;
+const cor=p=>`var(--${p.r})`,vida=p=>{const b=p.ev.find(e=>e.k==='BIRT'&&e.y)||p.ev.find(e=>e.k==='CHR'&&e.y),d=p.ev.find(e=>e.k==='DEAT'&&e.y&&!e.a),c=e=>(/cerca/.test(e.d)?'c. ':/década/.test(e.d)?'anos ':'')+(/década/.test(e.d)?1990:/antes/.test(e.d)&&e.k!=='DEAT'?e.y:e.y);return p.id===RZ?'você está aqui':b&&d?c(b)+' – '+c(d):b?'n. '+c(b):d?'m. '+c(d):(n=>n?.l&&!/^Rio Grande/.test(n.l)?'de '+(n.p?L[n.p][0]:n.l.replace(', Brasil','')):(o=>o?(o.k==='FILHO'?'família em ':'')+L[o.p][0]:'sem data')(p.ev.find(e=>e.p&&e.k!=='FILHO')||p.ev.find(e=>e.p)))(p.ev.find(e=>e.k==='BIRT'))};
+const par=p=>{const m=p.sexo==='M';return p.g===0?'Você':p.g===1?(m?'Seu pai':'Sua mãe'):p.g===2?(m?'Seu avô':'Sua avó')+' '+(p.r==='r1'||p.r==='r2'?'paterno':'materno').replace(/o$/,m?'o':'a'):p.g===3?(m?'Seu bisavô':'Sua bisavó'):p.g===4?(m?'Seu trisavô':'Sua trisavó'):p.g===5?(m?'Seu tetravô':'Sua tetravó'):(m?'Seu ':'Sua ')+(p.g-1)+(m?'º avô':'ª avó')};
+const linha=id=>{const o=[];for(let i=id;i;i=P[i].f[0])o.push(i);return o};
+const vis=p=>p.r==='voce'||!off.has(p.r);
+// ---------- mapa
+const px=(la,lo)=>[(lo+180)/360*1000,500-1000/(2*Math.PI)*Math.log(Math.tan(Math.PI/4+la*Math.PI/360))];
+const pa=r=>r.map(g=>'M'+g.map(c=>{const q=px(Math.max(-80,Math.min(83,c[1])),c[0]);return q[0].toFixed(4)+' '+q[1].toFixed(4)}).join('L')).join('Z')+'Z';
+let svg,cam,tr=null,z;
+function fit(b,ms=900){const a=px(b[3],b[0]),c=px(b[1],b[2]),w=$('svg').clientWidth,h=$('svg').clientHeight;if(!w)return;const x0=20,y0=80,x1=w-20,y1=h-90,k=Math.min((x1-x0)/(c[0]-a[0]),(y1-y0)/(c[1]-a[1]),4000);
+const t=d3.zoomIdentity.translate((x0+x1)/2-k*(a[0]+c[0])/2,(y0+y1)/2-k*(a[1]+c[1])/2).scale(k);(matchMedia('(prefers-reduced-motion:reduce)').matches||!ms?svg:svg.transition().duration(ms)).call(z.transform,t)}
+function mapaIni(){svg=d3.select('#svg');const b=svg.append('g').attr('id','base');b.append('path').attr('class','terra').attr('d',pa(G.mundo));for(const k in G)if(k!=='mundo'&&k!=='rios')b.append('path').attr('class','det').attr('d',pa(G[k]));
+b.append('path').attr('class','rio').attr('d',G.rios.map(g=>pa([g]).slice(0,-1)).join(''));for(const i of['rotas','camin','refs','lugs'])svg.append('g').attr('id',i);
+z=d3.zoom().scaleExtent([.6,4000]).on('zoom',e=>{tr=e.transform;$('base').setAttribute('transform',tr);pinta()});svg.call(z).on('dblclick.zoom',null)}
+const pt=q=>tr.apply(typeof q==='string'?LP[q]:px(q[0],q[1]));
+const arco=(a,b,s=.16)=>{const dx=b[0]-a[0],dy=b[1]-a[1];return`Q${(a[0]+b[0])/2-dy*s} ${(a[1]+b[1])/2+dx*s} ${b[0]} ${b[1]}`};
+function evs(){const m={};for(const p of Object.values(P)){if(!vis(p))continue;for(const e of p.ev){if(!e.p||ano<MX&&(!e.y||e.a||e.y>ano))continue;(m[e.p]??=[]).push([p,e])}}return m}
+let M={};
+function caminho(){if(sel===RZ||!P[sel])return[];const o=[];for(const i of linha(sel)){const p=P[i],e=p.ev.find(e=>e.k==='BIRT'&&e.p)||p.ev.find(e=>e.k==='CHR'&&e.p)||p.ev.find(e=>e.k==='EMIG'&&e.p)||p.ev.find(e=>e.p&&!e.a);if(e&&o.at(-1)!==e.p)o.push(e.p)}return o}
+function pinta(){if(!tr)return;const W=$('svg').clientWidth,H=$('svg').clientHeight,k=tr.k;
+$('rotas').innerHTML=V.map((v,i)=>{if(off.has(v.r)||ano<MX&&+v.n.match(/\d{4}(?!.*\d{4})/)[0]>ano)return'';const q=v.p.map(pt),c=v.c??.12,u=v.u??.45;let d='M'+q[0];for(let j=1;j<q.length;j++)d+=arco(q[j-1],q[j],c);const[a,b]=q.length>2?[q[1],q[2]]:[q[0],q[1]],kx=(a[0]+b[0])/2-(b[1]-a[1])*c,ky=(a[1]+b[1])/2+(b[0]-a[0])*c,m=[0,1].map(h=>(1-u)**2*a[h]+2*u*(1-u)*[kx,ky][h]+u*u*b[h]);
+return`<path class="rota" d="${d}" stroke="${({r1:'#8cc0f7',r2:'#8fe0b0',r3:'#f5b183',r4:'#d9b3ee'})[v.r]}" ${v.h?'stroke-dasharray="7 7"':''} opacity="${k>60?.35:.95}"/>`+(k<14&&!v.o?`<text class="rt" x="${m[0]+(i?-9:9)}" y="${m[1]+5}" text-anchor="${i?'end':'start'}">${v.n}</text>`:'')}).join('');
+const c=caminho();$('camin').innerHTML='';if(c.length>1){const q=c.map(pt);let d='M'+q[0];for(let j=1;j<q.length;j++)d+=arco(q[j-1],q[j],.12);$('camin').innerHTML=`<path class="cam0" d="${d}"/><path class="cam" d="${d}"/>`}
+const box=[],ok=(x,y,w)=>{const r=[x,y-13,x+w,y+5];if(box.some(b=>r[0]<b[2]&&r[2]>b[0]&&r[1]<b[3]&&r[3]>b[1]))return 0;box.push(r);return 1};
+const li=Object.entries(M).map(([i,a])=>({i,a,q:pt(i),n:new Set(a.map(x=>x[0].id)).size,on:c.includes(i)||lug===i})).filter(o=>o.q[0]>-40&&o.q[0]<W+40&&o.q[1]>-40&&o.q[1]<H+40).sort((a,b)=>b.on-a.on||b.n-a.n);
+li.forEach(o=>{o.R=Math.min(24,(k<30?5:8)+Math.sqrt(o.n)*(k<30?1.6:3.2));box.push([o.q[0]-o.R,o.q[1]-o.R,o.q[0]+o.R,o.q[1]+o.R])});
+$('lugs').innerHTML=li.map(o=>{const n={};o.a.forEach(([p])=>n[p.r]=(n[p.r]||0)+1);const s=d3.pie().sort(null).value(d=>d[1])(Object.entries(n)),A=d3.arc().innerRadius(0).outerRadius(o.R),nm=L[o.i][0],w=nm.length*7.7;let t='';if(k>25||o.on){const y=o.q[1]+5;for(const[x,yy]of[[o.q[0]+o.R+5,y],[o.q[0]-o.R-5-w,y],[o.q[0]-w/2,y+o.R+13],[o.q[0]-w/2,y-o.R-12]])if(ok(x,yy,w)){t=`<text x="${x}" y="${yy}">${esc(nm)}</text>`;break}}
+return`<g class="lug${o.on?' sel':''}" data-l="${o.i}" tabindex="0" role="button" aria-label="${esc(nm)}, ${o.n} ${o.n>1?'pessoas':'pessoa'}"><circle cx="${o.q[0]}" cy="${o.q[1]}" r="${Math.max(22,o.R)}" fill="transparent"/><circle class="bd" cx="${o.q[0]}" cy="${o.q[1]}" r="${o.R+1}"/><g transform="translate(${o.q})">${s.map(d=>`<path d="${A(d)}" fill="var(--${d.data[0]})"/>`).join('')}</g>${t}</g>`}).reverse().join('');
+$('refs').innerHTML=REF.filter(r=>k>r[3]).map(r=>{const q=pt([r[1],r[2]]);return ok(q[0]+6,q[1]+5,r[0].length*7)?`<circle cx="${q[0]}" cy="${q[1]}" r="2.5" fill="var(--mut)"/><text class="ref" x="${q[0]+6}" y="${q[1]+5}">${r[0]}</text>`:''}).join('')}
+function mapa(){M=evs();$('anoo').textContent=ano<MX?ano:'Tudo';$('ano').value=ano;pinta()}
+function foco(){let c=caminho();if(lug)c=[lug];if(!c.length)c=[...new Set((P[sel]?.ev||[]).map(e=>e.p).filter(Boolean))];if(!c.length)return fit(B.tudo);const a=c.map(i=>L[i][1]),o=c.map(i=>L[i][2]),m=lug?.09:.12,d=(x,y)=>Math.max(m,(y-x)*.12);const s=Math.min(...a),n=Math.max(...a),w=Math.min(...o),e=Math.max(...o);fit([w-d(w,e)*1.6,s-d(s,n),e+d(w,e)*1.6,n+d(s,n)])}
+// ---------- árvore
+function arvore(){const N=[];let y=0;const lay=(i,g,ch,dup)=>{const p=P[i],rep=ch&&p.f.length>1&&p.f[0]!==ch;const k=rep?[]:[p.pai,p.mae].filter(Boolean).map(j=>lay(j,g+1,i));const n={i,g,k,rep};if(k.length)n.y=k.reduce((a,b)=>a+b.y,0)/k.length;else{n.y=y;y+=1}if(g===2)y+=.35;N.push(n);return n};lay(RZ,0,null);
+const X=g=>16+g*256,Y=v=>34+v*62,NG=C.geracoes+1,W=X(NG-1)+232,H=Y(y)+20,via=new Set(linha(sel));let s='';for(const n of N)for(const c of n.k){const v=via.has(c.i)&&via.has(n.i)&&!c.rep,a=X(n.g)+216,b=X(c.g),m=(a+b)/2;s+=`<path d="M${a} ${Y(n.y)+27}H${m}V${Y(c.y)+27}H${b}" fill="none" stroke="${v?'var(--you)':cor(P[c.i])}" stroke-width="${v?7:2}" ${P[c.i].hip&&!v?'stroke-dasharray="6 5"':''}/>`}
+$('pal').style.cssText=`width:${W}px;height:${H}px;transform:scale(${tzv})`;$('cx').style.cssText=`width:${W*tzv}px;height:${H*tzv}px`;
+$('pal').innerHTML=`<svg width="${W}" height="${H}" aria-hidden="true">${s}</svg>`+GR.slice(0,NG).map((g,i)=>`<div class="gh" style="left:${X(i)}px">${g}</div>`).join('')+N.map(n=>{const p=P[n.i];return`<button class="no ${p.hip?'hip ':''}${p.id===RZ?'voce ':''}${n.rep?'rep ':''}${n.i===sel&&!n.rep?'sel':via.has(n.i)&&!n.rep?'via':''}" data-p="${n.i}" style="left:${X(n.g)}px;top:${Y(n.y)}px;--c:${cor(p)};opacity:${vis(p)?1:.3}"><b>${esc(p.nome)}</b><small>${n.rep?'casal repetido, veja acima':p.hip?'a confirmar · '+esc(vida(p)):esc(vida(p))}</small></button>`}).join('')}
+function rolar(i){const e=document.querySelector(`.no[data-p="${i}"]:not(.rep)`),b=$('arvore');if(e)b.scrollTo(e.offsetLeft*tzv+108*tzv-b.clientWidth/2,e.offsetTop*tzv+90-b.clientHeight/2)}
+// ---------- tempo, documentos, faltas
+function tempo(){const o=[],v=new Set;for(const p of Object.values(P)){if(!vis(p))continue;for(const e of p.ev){if(!e.y||e.a||['FILHO','OCCU','BURI'].includes(e.k))continue;const c=e.k+e.d+(['MARR','EMIG','IMMI'].includes(e.k)?(e.w?[p.id,e.w].sort().join():e.l):p.id);if(v.has(c))continue;v.add(c);const cj=e.w?P[e.w]:['EMIG','IMMI'].includes(e.k)?Object.values(P).find(x=>x!==p&&x.ev.some(f=>f.k===e.k&&f.d===e.d)):null;o.push({p,e,cj})}}
+o.sort((a,b)=>a.e.y-b.e.y);const d={};o.forEach(x=>(d[Math.floor(x.e.y/10)*10]??=[]).push(x));$('tt').textContent=`De ${o[0]?.e.y||''} até hoje, ${o.length} fatos`;
+$('lt').innerHTML=Object.entries(d).map(([k,a])=>`<div class="dec"><h3>${k}</h3><ul>${a.map(({p,e,cj})=>`<li><button data-p="${p.id}" style="--c:${cor(p)}"><span class="pt"></span><span><b>${e.t}: ${esc(p.nome)}${cj?' e '+esc(cj.nome):''}</b><br><small>${esc(e.d)}${e.l?' · '+esc(e.l):''}</small></span></button></li>`).join('')}</ul></div>`).join('')}
+const quem=s=>Object.values(P).filter(p=>p.s.includes(s));
+function docs(){const q=nrm($('dq').value),a=F.filter(f=>nrm(f.id+f.t+f.r+f.l+quem(f.id).map(p=>p.nome)).includes(q));$('dt').textContent=q?`${a.length} de ${F.length} documentos`:`${F.length} documentos`;
+$('ld').innerHTML=a.map(f=>`<div class="doc"><b>${f.id}</b><div><strong>${esc(f.t)}</strong><br><small>${esc(f.r)} · ${esc(f.l)}</small><br>${quem(f.id).slice(0,6).map(p=>`<button class="nm" data-p="${p.id}">${esc(p.nome)}</button>`).join('')}</div>${f.u?`<a class="lk" href="${esc(f.u)}" target="_blank" rel="noopener">Abrir</a>`:'<small>com a família</small>'}</div>`).join('')||'<p>Nenhum documento com esse termo.</p>'}
+function fixos(){$('ls').innerHTML=SITES.map(s=>`<div class="st"><div><h3>${s[0]}</h3><p>${s[1]}</p><span class="tg">${s[3]}</span></div><a class="lk" href="${s[2]}" target="_blank" rel="noopener">Abrir</a></div>`).join('');
+$('lf').innerHTML=FALTA.map(f=>`<div class="st"><div><h3>${f[0]}</h3><p>${f[1]}</p><p><b>Próximo passo:</b> ${f[2]}</p>${f[3].map(i=>`<button class="nm" data-p="${i}">${esc(P[i].nome)}</button>`).join('')}</div>${f[4]?`<a class="lk" href="${f[4]}" target="_blank" rel="noopener">Abrir</a>`:''}</div>`).join('')}
+// ---------- painel
+const lkS=a=>(a||[]).map(s=>{const f=F.find(x=>x.id===s);return f?.u?`<a href="${esc(f.u)}" target="_blank" rel="noopener" title="${esc(f.t)}">Documento ${s}</a>`:`<span class="mut" title="${esc(f?.t)}">${s}, com a família </span>`}).join('');
+function painel(){const c=$('pc');if(lug){const a=(M[lug]||[]).slice().sort((x,y)=>(x[1].y||9999)-(y[1].y||9999)),l=L[lug];c.innerHTML=`<h2>${l[0]}</h2><p class="nt">${l[3]}</p><div class="ac"><a class="pr" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(l[4])}" target="_blank" rel="noopener">Ver no Google Maps</a></div><h3>O que aconteceu aqui</h3><ul class="fx">${a.map(([p,e])=>`<li><button class="nm" data-p="${p.id}">${esc(p.nome)}</button><span class="mut">${esc(e.t)}${e.d?', '+esc(e.d):''}</span></li>`).join('')}</ul>`;return}
+const p=P[sel];if(sel===RZ){const n=Object.values(P).filter(x=>x.g>0).length;c.innerHTML=`<h2>Você está aqui</h2><div class="num"><div><b>${n}</b><span>antepassados</span></div><div><b>${C.geracoes}</b><span>gerações</span></div><div><b>${C.paises}</b><span>${C.paises>1?'países':'país'}</span></div></div><p>Toque em um nome: a linha amarela mostra o caminho dessa pessoa até você.</p>${C.geracoes>1?'<h3>Comece por um dos seus avós</h3>':''}<div class="fm" style="grid-template-columns:1fr">${Object.values(P).filter(x=>x.g===2).map(x=>x.id).map(i=>bt(i,'<small>'+AVO[P[i].r]+' · ramo '+RAMO[P[i].r]+'</small>')).join('')}</div>${V.length?'<h3>As viagens da família</h3>':''}<ul class="fx">${V.map(v=>`<li><button class="nm" data-p="${v.q}"><b>${v.n}</b></button><span class="mut">${v.t}</span></li>`).join('')}</ul>`;return}
+const ln=linha(sel);c.innerHTML=`<h2>${esc(p.nome)}</h2><p class="rel" style="--c:${cor(p)}">${par(p)}${p.r!=='voce'?' · ramo '+RAMO[p.r]:''}</p>${p.outros.length?`<p class="nt">Também aparece como ${p.outros.map(esc).join('; ')}.</p>`:''}${p.hip?'<p class="av"><b>Ligação a confirmar.</b> Não há prova de que esta pessoa seja da sua família.</p>':''}${p.f.length>1?`<p class="av">Você descende desta pessoa por dois caminhos: ${p.f.map(i=>esc(P[i].nome)).join(' e ')}.</p>`:''}
+<div class="ac"><button class="pr" data-v="mapa">Ver no mapa</button><button data-v="arvore">Ver na árvore</button>${p.fs?`<a href="https://www.familysearch.org/pt/tree/person/details/${p.fs}" target="_blank" rel="noopener">FamilySearch</a>`:''}</div>
+<h3>O caminho até você</h3><div class="cm">${ln.map(i=>`<button data-p="${i}" ${i===sel?'aria-current="true"':''}>${esc(P[i].nome)}<small>${par(P[i])}</small></button>`).join('')}</div>
+${p.pai||p.mae?`<h3>Pais</h3><div class="fm">${[p.pai,p.mae].filter(Boolean).map(i=>bt(i)).join('')}</div>`:'<h3>Pais</h3><p class="nt">Ainda não descobertos ou não declarados.</p>'}
+<h3>Vida e documentos</h3>${p.ev.length?`<ul class="fx">${p.ev.map(e=>`<li><b>${esc(e.t)}${e.w?' com '+esc(P[e.w].nome):''}</b><span class="mut">${[e.d,e.l].filter(Boolean).map(esc).join(' · ')}</span>${e.n?`<br>${esc(e.n)}`:''}<br>${lkS(e.s)}</li>`).join('')}</ul>`:'<p class="nt">Nenhuma data ou lugar. O nome vem dos documentos abaixo.</p>'}
+${(s=>s.length?`<h3>${p.ev.length?'Outros documentos que citam o nome':'Documentos'}</h3><ul class="fx">${s.map(i=>`<li>${esc(F.find(f=>f.id===i).t)}<br>${lkS([i])}</li>`).join('')}</ul>`:'')(p.s.filter(s=>!p.ev.some(e=>e.s?.includes(s))))}${p.nt.length?`<h3>Observações</h3>${p.nt.map(n=>`<p class="nt">${esc(n)}</p>`).join('')}`:''}`}
+const bt=(i,x)=>`<button class="${P[i].hip?'hip':''}" data-p="${i}" style="--c:${cor(P[i])}"><b>${esc(P[i].nome)}</b>${x||`<small>${esc(vida(P[i]))}</small>`}</button>`;
+// ---------- navegação
+const nrm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+function escolhe(i,abre=1){sel=i;lug=null;painel();$('pn').scrollTop=0;if(abre)$('pn').classList.add('ab');mapa();arvore();if(tela==='mapa')foco();if(tela==='arvore')rolar(i)}
+function lugar(i){lug=i;if(!M[i]){para();ano=MX;off.clear();chips();mapa();arvore();tempo()}painel();$('pn').scrollTop=0;$('pn').classList.add('ab');pinta()}
+function vai(t){if(!['mapa','arvore','tempo','documentos','falta'].includes(t))t='mapa';tela=t;document.querySelectorAll('.tela').forEach(e=>e.hidden=e.id!==t);document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(innerWidth<=860)$('pn').classList.remove('ab');if(t==='mapa')sel===RZ&&!lug?fit(B.tudo,0):foco();if(t==='arvore')rolar(sel)}
+function chips(){$('ramost').innerHTML=Object.entries(RAMO).map(([k,n])=>`<button class="ch" data-r="${k}" aria-pressed="${!off.has(k)}" style="--c:var(--${k})"><i></i>${n}</button>`).join('');$('ir').innerHTML=[['tudo','Tudo'],...(C.vistas||[]).map(v=>[v.id,v.nome])].map(([k,n])=>`<button data-b="${k}">${n}</button>`).join('')+Object.entries(RAMO).map(([k,n])=>`<button class="ch" data-r="${k}" aria-pressed="${!off.has(k)}" style="--c:var(--${k})"><i></i>${n}</button>`).join('')}
+function para(){clearInterval(timer);timer=null;$('play').textContent='Tocar'}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-p],[data-l],[data-v],[data-r],[data-b]');if(!e.target.closest('.busca'))$('achados').hidden=true;if(!t)return;const d=t.dataset;
+if(d.p){$('achados').hidden=true;escolhe(d.p)}else if(d.l){$('achados').hidden=true;if(tela!=='mapa'){lug=d.l;location.hash='mapa'}else{lugar(d.l);if(t.closest('#achados'))foco()}lugar(d.l)}
+else if(d.v){if(tela===d.v){vai(d.v)}else location.hash=d.v}
+else if(d.r){off.has(d.r)?off.delete(d.r):off.add(d.r);const x=$('ir').scrollLeft;chips();$('ir').scrollLeft=x;mapa();arvore();tempo()}
+else if(d.b)fit(B[d.b])});
+document.addEventListener('keydown',e=>{const l=e.target.closest?.('.lug');if(l&&(e.key==='Enter'||e.key===' ')){e.preventDefault();lugar(l.dataset.l)}if(e.key==='Escape'){$('achados').hidden=true;$('pn').classList.remove('ab')}});
+$('q').addEventListener('input',()=>{const q=nrm($('q').value);if(!P||!q){$('achados').hidden=true;return}const a=Object.values(P).filter(p=>nrm(p.nome+' '+p.outros).includes(q)).slice(0,14),l=Object.entries(L).filter(([,v])=>nrm(v[0]+v[3]).includes(q)).slice(0,5);
+$('achados').innerHTML=a.map(p=>`<button data-p="${p.id}">${esc(p.nome)}<small>${par(p)} · ${esc(vida(p))}</small></button>`).join('')+l.map(([k,v])=>`<button data-l="${k}">${v[0]}<small>lugar</small></button>`).join('')||'<p style="padding:12px 14px">Ninguém com esse nome.</p>';$('achados').hidden=false});
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter')$('achados').querySelector('button')?.click()});
+$('dq').addEventListener('input',docs);$('fecha').onclick=()=>$('pn').classList.remove('ab');
+$('mais').onclick=()=>svg.transition().duration(250).call(z.scaleBy,1.8);$('menos').onclick=()=>svg.transition().duration(250).call(z.scaleBy,1/1.8);
+$('ano').addEventListener('input',e=>{para();ano=+e.target.value;mapa()});
+$('play').onclick=()=>{if(timer)return para();if(ano>=MX)ano=C.inicio;$('play').textContent='Parar';timer=setInterval(()=>{ano+=1;if(ano>=MX){ano=MX;para()}mapa()},90)};
+$('tvoce').onclick=()=>escolhe(RZ,0);const tz=f=>{tzv=Math.min(1.4,Math.max(.4,tzv*f));arvore();rolar(sel)};$('tmais').onclick=()=>tz(1.2);$('tmenos').onclick=()=>tz(1/1.2);
+addEventListener('hashchange',()=>P&&vai(location.hash.slice(1)));
+async function abre(){try{const g=u=>fetch(u).then(r=>{if(!r.ok)throw u;return r.json()});const[a,b,c,f]=await Promise.all(['pessoas.json','fontes.json','geo.json','config.json'].map(g));
+P=Object.fromEntries(a.map(p=>[p.id,p]));F=b;G=c;C=f;RZ=sel=f.raiz;RAMO=f.ramos;L=f.lugares;REF=f.referencias;V=f.viagens;SITES=f.sites;FALTA=f.falta;MN=f.de;MX=ano=f.ate;
+for(const k in L)LP[k]=px(L[k][1],L[k][2]);const us=a.flatMap(p=>p.ev.map(e=>L[e.p])).filter(Boolean),la=us.map(x=>x[1]),lo=us.map(x=>x[2]);B.tudo=us.length?[Math.min(...lo)-6,Math.min(...la)-5,Math.max(...lo)+6,Math.max(...la)+5]:[-120,-50,60,60];for(const v of f.vistas)B[v.id]=v.caixa;
+document.title=$('h1').textContent=f.titulo;$('ano').min=MN;$('ano').max=MX;$('erro').hidden=true;chips();mapaIni();mapa();painel();arvore();tempo();docs();fixos();vai(location.hash.slice(1));new ResizeObserver(()=>{if(tela==='mapa')pinta()}).observe($('svg'))}
+catch(e){console.error(e);$('erro').hidden=false;$('erro').textContent=location.protocol==='file:'?'O navegador não deixa abrir os dados direto do arquivo. Rode: python3 -m http.server, dentro desta pasta, e abra http://localhost:8000':'Não foi possível abrir os dados da árvore. Recarregue a página.'}}
+abre();
+}
+</script></body></html>

@@ -1,0 +1,582 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3732 5592" width="3732" height="5592" font-family="Inter, DejaVu Sans, Arial, sans-serif"><rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="40" y="68" font-size="44" fill="#222" font-weight="700" text-anchor="start">Raízes da família</text>
+<text x="40" y="104" font-size="20" fill="#555" font-weight="400" text-anchor="start">Cada coluna para a direita volta uma geração. Em cada par, o pai está em cima e a mãe embaixo.</text>
+<rect x="40" y="126" width="22" height="22" rx="5" fill="#1f5fa8"/>
+<text x="72" y="143" font-size="18" fill="#222" font-weight="400" text-anchor="start">Lima e Pinheiro</text>
+<rect x="250" y="126" width="22" height="22" rx="5" fill="#2c7a4b"/>
+<text x="282" y="143" font-size="18" fill="#222" font-weight="400" text-anchor="start">Schmidt e Vogt</text>
+<rect x="450" y="126" width="22" height="22" rx="5" fill="#b4551a"/>
+<text x="482" y="143" font-size="18" fill="#222" font-weight="400" text-anchor="start">Santos e Souza</text>
+<rect x="650" y="126" width="22" height="22" rx="5" fill="#7a3f98"/>
+<text x="682" y="143" font-size="18" fill="#222" font-weight="400" text-anchor="start">Amador e Corrêa</text>
+<rect x="860" y="126" width="34" height="22" rx="5" fill="#fff" stroke="#777" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="904" y="143" font-size="18" fill="#222" font-weight="400" text-anchor="start">ligação a confirmar      ▸ continua no aplicativo</text>
+<rect x="40" y="166" width="292" height="36" rx="8" fill="#ece8df"/>
+<text x="186.0" y="190" font-size="18" fill="#444" font-weight="700" text-anchor="middle">Você</text>
+<rect x="376" y="166" width="292" height="36" rx="8" fill="#ece8df"/>
+<text x="522.0" y="190" font-size="18" fill="#444" font-weight="700" text-anchor="middle">Pais</text>
+<rect x="712" y="166" width="292" height="36" rx="8" fill="#ece8df"/>
+<text x="858.0" y="190" font-size="18" fill="#444" font-weight="700" text-anchor="middle">Avós</text>
+<rect x="1048" y="166" width="292" height="36" rx="8" fill="#ece8df"/>
+<text x="1194.0" y="190" font-size="18" fill="#444" font-weight="700" text-anchor="middle">Bisavós</text>
+<rect x="1384" y="166" width="292" height="36" rx="8" fill="#ece8df"/>
+<text x="1530.0" y="190" font-size="18" fill="#444" font-weight="700" text-anchor="middle">Trisavós</text>
+<rect x="1720" y="166" width="292" height="36" rx="8" fill="#ece8df"/>
+<text x="1866.0" y="190" font-size="18" fill="#444" font-weight="700" text-anchor="middle">5ª geração</text>
+<rect x="2056" y="166" width="292" height="36" rx="8" fill="#ece8df"/>
+<text x="2202.0" y="190" font-size="18" fill="#444" font-weight="700" text-anchor="middle">6ª geração</text>
+<rect x="2392" y="166" width="292" height="36" rx="8" fill="#ece8df"/>
+<text x="2538.0" y="190" font-size="18" fill="#444" font-weight="700" text-anchor="middle">7ª geração</text>
+<rect x="2728" y="166" width="292" height="36" rx="8" fill="#ece8df"/>
+<text x="2874.0" y="190" font-size="18" fill="#444" font-weight="700" text-anchor="middle">8ª geração</text>
+<rect x="3064" y="166" width="292" height="36" rx="8" fill="#ece8df"/>
+<text x="3210.0" y="190" font-size="18" fill="#444" font-weight="700" text-anchor="middle">9ª geração</text>
+<rect x="3400" y="166" width="292" height="36" rx="8" fill="#ece8df"/>
+<text x="3546.0" y="190" font-size="18" fill="#444" font-weight="700" text-anchor="middle">10ª geração</text>
+<path d="M1676 294.0h22.0V259.0H1720" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M1676 294.0h22.0V329.0H1720" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2684 434.0h22.0V399.0H2728" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2684 434.0h22.0V469.0H2728" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2684 574.0h22.0V539.0H2728" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2684 574.0h22.0V609.0H2728" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 504.0h22.0V434.0H2392" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 504.0h22.0V574.0H2392" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2684 714.0h22.0V679.0H2728" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2684 714.0h22.0V749.0H2728" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2684 854.0h22.0V819.0H2728" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2684 854.0h22.0V889.0H2728" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 784.0h22.0V714.0H2392" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 784.0h22.0V854.0H2392" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 644.0h22.0V504.0H2056" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 644.0h22.0V784.0H2056" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M1676 801.5h22.0V644.0H1720" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M1676 801.5h22.0V959.0H1720" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M1340 547.75h22.0V294.0H1384" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M1340 547.75h22.0V801.5H1384" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 1064.0h22.0V1029.0H2392" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 1064.0h22.0V1099.0H2392" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 1204.0h22.0V1169.0H2392" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 1204.0h22.0V1239.0H2392" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 1134.0h22.0V1064.0H2056" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 1134.0h22.0V1204.0H2056" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 1344.0h22.0V1309.0H2056" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 1344.0h22.0V1379.0H2056" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M1676 1239.0h22.0V1134.0H1720" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M1676 1239.0h22.0V1344.0H1720" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M1676 1484.0h22.0V1449.0H1720" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M1676 1484.0h22.0V1519.0H1720" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M1340 1361.5h22.0V1239.0H1384" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M1340 1361.5h22.0V1484.0H1384" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M1004 954.625h22.0V547.75H1048" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M1004 954.625h22.0V1361.5H1048" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 1652.0h22.0V1617.0H2392" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M2348 1652.0h22.0V1687.0H2392" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M2012 1704.5h22.0V1652.0H2056" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 1704.5h22.0V1757.0H2056" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 1862.0h22.0V1827.0H2056" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M2012 1862.0h22.0V1897.0H2056" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M1676 1783.25h22.0V1704.5H1720" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M1676 1783.25h22.0V1862.0H1720" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 2002.0h22.0V1967.0H2056" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 2002.0h22.0V2037.0H2056" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M3020 2212.0h22.0V2177.0H3064" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M3020 2212.0h22.0V2247.0H3064" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M2684 2159.5h22.0V2107.0H2728" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M2684 2159.5h22.0V2212.0H2728" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 2238.25h22.0V2159.5H2392" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 2238.25h22.0V2317.0H2392" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 2312.625h22.0V2238.25H2056" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 2312.625h22.0V2387.0H2056" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M1676 2157.3125h22.0V2002.0H1720" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M1676 2157.3125h22.0V2312.625H1720" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M1340 1970.28125h22.0V1783.25H1384" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M1340 1970.28125h22.0V2157.3125H1384" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M1676 2492.0h22.0V2457.0H1720" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M1676 2492.0h22.0V2527.0H1720" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 2632.0h22.0V2597.0H2056" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 2632.0h22.0V2667.0H2056" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 2842.0h22.0V2807.0H2392" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M2348 2842.0h22.0V2877.0H2392" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M2012 2789.5h22.0V2737.0H2056" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 2789.5h22.0V2842.0H2056" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M1676 2710.75h22.0V2632.0H1720" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M1676 2710.75h22.0V2789.5H1720" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M1340 2601.375h22.0V2492.0H1384" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M1340 2601.375h22.0V2710.75H1384" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M1004 2285.828125h22.0V1970.28125H1048" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M1004 2285.828125h22.0V2601.375H1048" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M668 1620.2265625h22.0V954.625H712" fill="none" stroke="#1f5fa8" stroke-width="2.2" opacity=".75"/>
+<path d="M668 1620.2265625h22.0V2285.828125H712" fill="none" stroke="#2c7a4b" stroke-width="2.2" opacity=".75"/>
+<path d="M1676 2975.0h22.0V2975.0H1720" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M1676 3045.0h22.0V3045.0H1720" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M1340 3010.0h22.0V2975.0H1384" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M1340 3010.0h22.0V3045.0H1384" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M1676 3150.0h22.0V3115.0H1720" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M1676 3150.0h22.0V3185.0H1720" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 3290.0h22.0V3255.0H2392" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 3290.0h22.0V3325.0H2392" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M3020 3430.0h22.0V3395.0H3064" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M3020 3430.0h22.0V3465.0H3064" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M3356 3570.0h22.0V3535.0H3400" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M3356 3570.0h22.0V3605.0H3400" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M3356 3710.0h22.0V3675.0H3400" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M3356 3710.0h22.0V3745.0H3400" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M3020 3640.0h22.0V3570.0H3064" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M3020 3640.0h22.0V3710.0H3064" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M2684 3535.0h22.0V3430.0H2728" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M2684 3535.0h22.0V3640.0H2728" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M2684 3850.0h22.0V3815.0H2728" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M2684 3850.0h22.0V3885.0H2728" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 3692.5h22.0V3535.0H2392" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 3692.5h22.0V3850.0H2392" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 3491.25h22.0V3290.0H2056" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 3491.25h22.0V3692.5H2056" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 3990.0h22.0V3955.0H2056" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 3990.0h22.0V4025.0H2056" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M1676 3740.625h22.0V3491.25H1720" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M1676 3740.625h22.0V3990.0H1720" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M1340 3445.3125h22.0V3150.0H1384" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M1340 3445.3125h22.0V3740.625H1384" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M1004 3227.65625h22.0V3010.0H1048" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M1004 3227.65625h22.0V3445.3125H1048" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 4158.0h22.0V4123.0H2392" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 4158.0h22.0V4193.0H2392" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 4298.0h22.0V4263.0H2392" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 4298.0h22.0V4333.0H2392" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 4228.0h22.0V4158.0H2056" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 4228.0h22.0V4298.0H2056" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 4438.0h22.0V4403.0H2392" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 4438.0h22.0V4473.0H2392" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 4578.0h22.0V4543.0H2392" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 4578.0h22.0V4613.0H2392" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 4508.0h22.0V4438.0H2056" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75"/>
+<path d="M2012 4508.0h22.0V4578.0H2056" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75"/>
+<path d="M1676 4368.0h22.0V4228.0H1720" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75"/>
+<path d="M1676 4368.0h22.0V4508.0H1720" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75"/>
+<path d="M1340 4525.5h22.0V4368.0H1384" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75"/>
+<path d="M1340 4525.5h22.0V4683.0H1384" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75"/>
+<path d="M2348 4857.999999999999h22.0V4822.999999999999H2392" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M2348 4857.999999999999h22.0V4892.999999999999H2392" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M2348 4997.999999999999h22.0V4962.999999999999H2392" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M2348 4997.999999999999h22.0V5032.999999999999H2392" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M2012 4927.999999999999h22.0V4857.999999999999H2056" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M2012 4927.999999999999h22.0V4997.999999999999H2056" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M2348 5137.999999999999h22.0V5102.999999999999H2392" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M2348 5137.999999999999h22.0V5172.999999999999H2392" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M2684 5277.999999999999h22.0V5242.999999999999H2728" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M2684 5277.999999999999h22.0V5312.999999999999H2728" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M2684 5417.999999999999h22.0V5382.999999999999H2728" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M2684 5417.999999999999h22.0V5452.999999999999H2728" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M2348 5347.999999999999h22.0V5277.999999999999H2392" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M2348 5347.999999999999h22.0V5417.999999999999H2392" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M2012 5242.999999999999h22.0V5137.999999999999H2056" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M2012 5242.999999999999h22.0V5347.999999999999H2056" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M1676 5085.499999999999h22.0V4927.999999999999H1720" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M1676 5085.499999999999h22.0V5242.999999999999H1720" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75" stroke-dasharray="6 5"/>
+<path d="M1340 4919.249999999999h22.0V4752.999999999999H1384" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75"/>
+<path d="M1340 4919.249999999999h22.0V5085.499999999999H1384" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75"/>
+<path d="M1004 4722.374999999999h22.0V4525.5H1048" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75"/>
+<path d="M1004 4722.374999999999h22.0V4919.249999999999H1048" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75"/>
+<path d="M668 3975.0156249999995h22.0V3227.65625H712" fill="none" stroke="#b4551a" stroke-width="2.2" opacity=".75"/>
+<path d="M668 3975.0156249999995h22.0V4722.374999999999H712" fill="none" stroke="#7a3f98" stroke-width="2.2" opacity=".75"/>
+<path d="M332 2797.6210937499995h22.0V1620.2265625H376" fill="none" stroke="#333" stroke-width="2.2" opacity=".75"/>
+<path d="M332 2797.6210937499995h22.0V3975.0156249999995H376" fill="none" stroke="#333" stroke-width="2.2" opacity=".75"/>
+<rect x="1720" y="230" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="1733" y="265" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">José Antonio de Azevedo Martins</text>
+<rect x="1720" y="300" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="1733" y="335" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Sabina Ribeiro Martins de Lima</text>
+<rect x="1384" y="265.0" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="1397" y="300.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">José de Azevedo Lima</text>
+<rect x="2728" y="370" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="2741" y="395" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Manoel de Araujo Lopes</text>
+<text x="2741" y="416" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Ilha de São Miguel</text>
+<rect x="2728" y="440" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="2741" y="465" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Maria de Santo Antonio</text>
+<text x="2741" y="486" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Ilha do Pico</text>
+<rect x="2392" y="405.0" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="2405" y="430.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">José de Araujo Lopes</text>
+<text x="2405" y="451.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Triunfo</text>
+<rect x="2728" y="510" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="2741" y="535" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Antonio Correa</text>
+<text x="2741" y="556" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">São Paulo</text>
+<rect x="2728" y="580" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="2741" y="605" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Genoveva Leite</text>
+<text x="2741" y="626" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Triunfo</text>
+<rect x="2392" y="545.0" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="2405" y="570.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Francisca Lemes de Oliveira</text>
+<text x="2405" y="591.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Taquari</text>
+<rect x="2056" y="475.0" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="2069" y="500.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Boaventura de Araujo Lopes</text>
+<text x="2069" y="521.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">n. 1797 · Triunfo</text>
+<rect x="2728" y="650" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="2741" y="675" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Salvador Dias das Neves</text>
+<text x="2741" y="696" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Paranaguá</text>
+<rect x="2728" y="720" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="2741" y="745" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Paula Veloza</text>
+<text x="2741" y="766" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Paranaguá</text>
+<rect x="2392" y="685.0" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="2405" y="710.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">José Alves de Souza</text>
+<text x="2405" y="731.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1785 · Lapa</text>
+<rect x="2728" y="790" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="2741" y="815" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Antonio Dias Cortes</text>
+<text x="2741" y="836" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Curitiba</text>
+<rect x="2728" y="860" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="2741" y="885" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Ignes de Chaves</text>
+<text x="2741" y="906" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Curitiba</text>
+<rect x="2392" y="825.0" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="2405" y="850.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Luiza Maria Dias de Siqueira</text>
+<text x="2405" y="871.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1785 · Lapa</text>
+<rect x="2056" y="755.0" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="2069" y="780.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Maria Luiza da Conceição</text>
+<text x="2069" y="801.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">n. 1802 · Triunfo</text>
+<rect x="1720" y="615.0" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="1733" y="640.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">José de Araujo Lopes</text>
+<text x="1733" y="661.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1855 · Triunfo</text>
+<rect x="1720" y="930" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="1733" y="955" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Albana Candida da Silva</text>
+<text x="1733" y="976" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1855 · Triunfo</text>
+<rect x="1384" y="772.5" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="1397" y="807.5" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Francisca Albana da Silva</text>
+<rect x="1048" y="518.75" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="1061" y="543.75" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Raul de Azevedo Lima</text>
+<text x="1061" y="564.75" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">1890 – 1961 · Triunfo</text>
+<rect x="2392" y="1000" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="2405" y="1025" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Francisco Pinheiro</text>
+<text x="2405" y="1046" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">São Pedro de Runa</text>
+<rect x="2392" y="1070" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="2405" y="1095" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Maria Bernarda</text>
+<text x="2405" y="1116" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">São Pedro de Runa</text>
+<rect x="2056" y="1035.0" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="2069" y="1060.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Manuel Vicente Pinheiro</text>
+<text x="2069" y="1081.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">São Pedro de Runa</text>
+<rect x="2392" y="1140" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="2405" y="1165" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Candido da Silva Ramos</text>
+<text x="2405" y="1186" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Porto Alegre</text>
+<rect x="2392" y="1210" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="2405" y="1235" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Rita Antonia de Oliveira</text>
+<text x="2405" y="1256" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Triunfo</text>
+<rect x="2056" y="1175.0" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="2069" y="1200.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Francisca Antonia da Silva</text>
+<text x="2069" y="1221.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Triunfo</text>
+<rect x="1720" y="1105.0" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="1733" y="1130.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Candido José Pinheiro</text>
+<text x="1733" y="1151.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1856 · São Jerônimo</text>
+<rect x="2056" y="1280" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="2069" y="1305" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Pedro Teixeira de Oliveira</text>
+<text x="2069" y="1326" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Rio Grande do Sul</text>
+<rect x="2056" y="1350" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="2069" y="1375" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Eleuteria Maria da Silva</text>
+<text x="2069" y="1396" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Rio Grande do Sul</text>
+<rect x="1720" y="1315.0" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="1733" y="1340.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Maria dos Santos Oliveira</text>
+<text x="1733" y="1361.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1856 · São Jerônimo</text>
+<rect x="1384" y="1210.0" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="1397" y="1235.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Manoel José Pinheiro</text>
+<text x="1397" y="1256.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">n. 1869 · Triunfo</text>
+<rect x="1720" y="1420" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="1733" y="1455" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Fidelis Gonçalves de Abreu</text>
+<rect x="1720" y="1490" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="1733" y="1525" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Candida Maria Luiza</text>
+<rect x="1384" y="1455.0" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="1397" y="1480.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Henriquetta Candida de Abreu</text>
+<text x="1397" y="1501.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Triunfo</text>
+<rect x="1048" y="1332.5" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="1061" y="1357.5" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Francisca Pinheiro de Abreu</text>
+<text x="1061" y="1378.5" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">n. 1896 · Triunfo</text>
+<rect x="712" y="925.625" width="292" height="58" rx="9" fill="#e8f0fa" stroke="#1f5fa8" stroke-width="2"/>
+<text x="725" y="960.625" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Avô paterno</text>
+<rect x="2392" y="1588.0" width="292" height="58" rx="9" fill="#fff" stroke="#2c7a4b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="2405" y="1623.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Anton Schmitt</text>
+<rect x="2392" y="1658.0" width="292" height="58" rx="9" fill="#fff" stroke="#2c7a4b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="2405" y="1693.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Maria Elisabetha Knichel</text>
+<rect x="2056" y="1623.0" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="2069" y="1648.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Georg Jacob Schmidt</text>
+<text x="2069" y="1669.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">n. 1794 · Birkenfeld</text>
+<rect x="2056" y="1728.0" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="2069" y="1763.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Margaretha Ramacher</text>
+<rect x="1720" y="1675.5" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="1733" y="1700.5" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">João Schmidt</text>
+<text x="1733" y="1721.5" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">1830 – 1874 · São Leopoldo</text>
+<rect x="2056" y="1798.0" width="292" height="58" rx="9" fill="#fff" stroke="#2c7a4b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="2069" y="1823.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Johannes Becker</text>
+<text x="2069" y="1844.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1823 · Dörrebach</text>
+<rect x="2056" y="1868.0" width="292" height="58" rx="9" fill="#fff" stroke="#2c7a4b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="2069" y="1893.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Anna Maria Jung</text>
+<text x="2069" y="1914.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1823 · Dörrebach</text>
+<rect x="1720" y="1833.0" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="1733" y="1858.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Anna Maria Becker</text>
+<text x="1733" y="1879.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">n. 1838 · Dörrebach</text>
+<rect x="1384" y="1754.25" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="1397" y="1779.25" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">João Schmidt</text>
+<text x="1397" y="1800.25" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">n. c. 1865 · Bom Jardim</text>
+<rect x="2056" y="1938.0" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="2069" y="1963.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Philippe Vogt</text>
+<text x="2069" y="1984.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Prússia</text>
+<rect x="2056" y="2008.0" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="2069" y="2033.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Catharina Laux</text>
+<text x="2069" y="2054.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Prússia</text>
+<rect x="1720" y="1973.0" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="1733" y="1998.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">João Vogt</text>
+<text x="1733" y="2019.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">c. 1832 – 1913 · Prússia</text>
+<rect x="2728" y="2078.0" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="2741" y="2103.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Johann Mathias Rambo</text>
+<text x="2741" y="2124.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">c. 1739 – 1814</text>
+<rect x="3064" y="2148.0" width="292" height="58" rx="9" fill="#fff" stroke="#2c7a4b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="3077" y="2173.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Johann Strauss</text>
+<text x="3077" y="2194.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1727 · Kastellaun</text>
+<rect x="3064" y="2218.0" width="292" height="58" rx="9" fill="#fff" stroke="#2c7a4b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="3077" y="2243.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Maria Joanna Heup</text>
+<text x="3077" y="2264.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1727 · Kastellaun</text>
+<rect x="2728" y="2183.0" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="2741" y="2218.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Catharina Strauss</text>
+<rect x="2392" y="2130.5" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="2405" y="2155.5" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Adam Rambo</text>
+<text x="2405" y="2176.5" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">n. 1765 · Blankenrath</text>
+<rect x="2392" y="2288.0" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="2405" y="2323.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Anna Catharina Hillen</text>
+<rect x="2056" y="2209.25" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="2069" y="2234.25" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Matthias Rambo</text>
+<text x="2069" y="2255.25" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">1794 – 1871 · Löffelscheid</text>
+<rect x="2056" y="2358.0" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="2069" y="2383.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Susanna Hochscheid</text>
+<text x="2069" y="2404.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">c. 1795 – 1883 · São José do Hortêncio</text>
+<rect x="1720" y="2283.625" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="1733" y="2308.625" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Clara Rambo</text>
+<text x="1733" y="2329.625" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">c. 1838 – 1923 · Rio Grande do Sul</text>
+<rect x="1384" y="2128.3125" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="1397" y="2153.3125" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Maria Christina Vogt</text>
+<text x="1397" y="2174.3125" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">n. 1873 · Montenegro</text>
+<rect x="1048" y="1941.28125" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="1061" y="1966.28125" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Pedro Wendelino Schmidt</text>
+<text x="1061" y="1987.28125" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">1895 – 1974 · Rio Grande do Sul</text>
+<rect x="1720" y="2428.0" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="1733" y="2453.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">João Vogt</text>
+<text x="1733" y="2474.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">◆ repetido, ver acima</text>
+<rect x="1720" y="2498.0" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="1733" y="2523.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Clara Rambo</text>
+<text x="1733" y="2544.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">◆ repetido, ver acima</text>
+<rect x="1384" y="2463.0" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="1397" y="2488.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Alberto Vogt</text>
+<text x="1397" y="2509.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">n. 1880 · Montenegro</text>
+<rect x="2056" y="2568.0" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="2069" y="2603.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Nicolau Klein</text>
+<rect x="2056" y="2638.0" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="2069" y="2673.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Isabel Welter</text>
+<rect x="1720" y="2603.0" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="1733" y="2638.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Martin Klein</text>
+<rect x="2056" y="2708.0" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="2069" y="2743.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Müller (prenome a confirmar)</text>
+<rect x="2392" y="2778.0" width="292" height="58" rx="9" fill="#fff" stroke="#2c7a4b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="2405" y="2813.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Peter Tullius</text>
+<rect x="2392" y="2848.0" width="292" height="58" rx="9" fill="#fff" stroke="#2c7a4b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="2405" y="2883.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Susanna Kraemer</text>
+<rect x="2056" y="2813.0" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="2069" y="2838.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Barbara Dullius</text>
+<text x="2069" y="2859.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">n. 1821 · Spabrücken</text>
+<rect x="1720" y="2760.5" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="1733" y="2795.5" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Margaretha Müller</text>
+<rect x="1384" y="2681.75" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="1397" y="2706.75" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Elisabeth Klein</text>
+<text x="1397" y="2727.75" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">n. 1878 · Feliz</text>
+<rect x="1048" y="2572.375" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="1061" y="2597.375" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Clementina Vogt</text>
+<text x="1061" y="2618.375" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">1902 – 1979 · Campestre</text>
+<rect x="712" y="2256.828125" width="292" height="58" rx="9" fill="#e7f4ec" stroke="#2c7a4b" stroke-width="2"/>
+<text x="725" y="2291.828125" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Avó paterna</text>
+<rect x="376" y="1591.2265625" width="292" height="58" rx="9" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="389" y="1626.2265625" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Pai</text>
+<rect x="1720" y="2946.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="1733" y="2981.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Gertrudes Antonia Teixeira</text>
+<rect x="1384" y="2946.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="1397" y="2971.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Manoel dos Santos Teixeira</text>
+<text x="1397" y="2992.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">c. 1859 – 1945 · Rio Grande do Sul</text>
+<rect x="1720" y="3016.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="1733" y="3051.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Candida Maria dos Santos</text>
+<rect x="1384" y="3016.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="1397" y="3041.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Silvana Maria dos Santos</text>
+<text x="1397" y="3062.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">c. 1867 – 1934 · Rio Grande do Sul</text>
+<rect x="1048" y="2981.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="1061" y="3006.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Florencio Teixeira dos Santos</text>
+<text x="1061" y="3027.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">n. 1886 · São Jerônimo</text>
+<rect x="1720" y="3086.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="1733" y="3121.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">André de Souza Amador</text>
+<rect x="1720" y="3156.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="1733" y="3191.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Maria Candida dos Santos</text>
+<rect x="1384" y="3121.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="1397" y="3146.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Manoel Antonio de Souza</text>
+<text x="1397" y="3167.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1875 · São Jerônimo</text>
+<rect x="2392" y="3226.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="2405" y="3251.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Manoel Corrêa da Cunha</text>
+<text x="2405" y="3272.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Ilha Terceira</text>
+<rect x="2392" y="3296.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="2405" y="3321.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Joanna Antonia de Jesus</text>
+<text x="2405" y="3342.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Santo Antônio</text>
+<rect x="2056" y="3261.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="2069" y="3286.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Jacintho José Corrêa</text>
+<text x="2069" y="3307.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1808 · Triunfo</text>
+<rect x="3064" y="3366.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="3077" y="3391.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Manoel do Prado</text>
+<text x="3077" y="3412.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Itu</text>
+<rect x="3064" y="3436.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="3077" y="3461.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Florencia Gonçalves</text>
+<text x="3077" y="3482.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Itu</text>
+<rect x="2728" y="3401.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="2741" y="3426.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Manoel de Chaves da Silva</text>
+<text x="2741" y="3447.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1762 · Sorocaba</text>
+<rect x="3400" y="3506.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="3413" y="3531.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Antonio Antunes Maciel</text>
+<text x="3413" y="3552.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">m. c. 1745 · Sorocaba ▸</text>
+<rect x="3400" y="3576.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="3413" y="3601.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Maria Paes Domingues</text>
+<text x="3413" y="3622.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1711 · Sorocaba ▸</text>
+<rect x="3064" y="3541.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="3077" y="3566.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Antonio Antunes Paes</text>
+<text x="3077" y="3587.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">n. c. 1717 · Sorocaba</text>
+<rect x="3400" y="3646.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="3413" y="3671.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">João Lourenço Corim</text>
+<text x="3413" y="3692.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Itu ▸</text>
+<rect x="3400" y="3716.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="3413" y="3741.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Maria de Jesus</text>
+<text x="3413" y="3762.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Itu ▸</text>
+<rect x="3064" y="3681.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="3077" y="3706.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Jozefa de Oliveira Leme</text>
+<text x="3077" y="3727.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1737 · Sorocaba</text>
+<rect x="2728" y="3611.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="2741" y="3636.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Antonia Leme Barboza</text>
+<text x="2741" y="3657.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1762 · Sorocaba</text>
+<rect x="2392" y="3506.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="2405" y="3531.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">João Antunes do Prado</text>
+<text x="2405" y="3552.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Sorocaba</text>
+<rect x="2728" y="3786.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="2741" y="3811.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Antonio Machado de Azevedo</text>
+<text x="2741" y="3832.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1763 · Triunfo</text>
+<rect x="2728" y="3856.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="2741" y="3881.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Anna Pedroza de Moraes</text>
+<text x="2741" y="3902.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1763 · Triunfo</text>
+<rect x="2392" y="3821.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="2405" y="3846.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Maria Pedroza</text>
+<text x="2405" y="3867.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Santo Amaro do Sul</text>
+<rect x="2056" y="3663.5" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="2069" y="3688.5" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Suzana Antunes do Prado</text>
+<text x="2069" y="3709.5" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1808 · Triunfo</text>
+<rect x="1720" y="3462.25" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="1733" y="3487.25" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Jacintho José Corrêa</text>
+<text x="1733" y="3508.25" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">n. 1821 · Triunfo</text>
+<rect x="2056" y="3926.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="2069" y="3961.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Manoel Paulino de Souza</text>
+<rect x="2056" y="3996.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="2069" y="4031.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Candida da Silva</text>
+<rect x="1720" y="3961.0" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="1733" y="3986.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Ignez Paulina de Souza</text>
+<text x="1733" y="4007.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">São Jerônimo</text>
+<rect x="1384" y="3711.625" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="1397" y="3736.625" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Maria Paulina de Souza</text>
+<text x="1397" y="3757.625" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1875 · São Jerônimo</text>
+<rect x="1048" y="3416.3125" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="1061" y="3441.3125" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Eduvirgem Maria de Souza</text>
+<text x="1061" y="3462.3125" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">n. 1883 · Rio Grande do Sul</text>
+<rect x="712" y="3198.65625" width="292" height="58" rx="9" fill="#fcefe4" stroke="#b4551a" stroke-width="2"/>
+<text x="725" y="3233.65625" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Avô materno</text>
+<rect x="2392" y="4093.9999999999995" width="292" height="58" rx="9" fill="#f4ebf8" stroke="#7a3f98" stroke-width="2"/>
+<text x="2405" y="4129.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">André de Souza</text>
+<rect x="2392" y="4164.0" width="292" height="58" rx="9" fill="#f4ebf8" stroke="#7a3f98" stroke-width="2"/>
+<text x="2405" y="4199.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Francisca de Jesus</text>
+<rect x="2056" y="4129.0" width="292" height="58" rx="9" fill="#f4ebf8" stroke="#7a3f98" stroke-width="2"/>
+<text x="2069" y="4154.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Antonio de Souza Amador</text>
+<text x="2069" y="4175.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Santo Amaro do Sul</text>
+<rect x="2392" y="4234.0" width="292" height="58" rx="9" fill="#f4ebf8" stroke="#7a3f98" stroke-width="2"/>
+<text x="2405" y="4269.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Evaristo Gularte Pinto</text>
+<rect x="2392" y="4304.0" width="292" height="58" rx="9" fill="#f4ebf8" stroke="#7a3f98" stroke-width="2"/>
+<text x="2405" y="4339.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Antonia Maria de Souza</text>
+<rect x="2056" y="4269.0" width="292" height="58" rx="9" fill="#f4ebf8" stroke="#7a3f98" stroke-width="2"/>
+<text x="2069" y="4294.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Leocadia Maria de Souza</text>
+<text x="2069" y="4315.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">Santo Amaro do Sul</text>
+<rect x="1720" y="4199.0" width="292" height="58" rx="9" fill="#f4ebf8" stroke="#7a3f98" stroke-width="2"/>
+<text x="1733" y="4224.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Agripio de Souza Amador</text>
+<text x="1733" y="4245.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">São Jerônimo</text>
+<rect x="2392" y="4374.0" width="292" height="58" rx="9" fill="#f4ebf8" stroke="#7a3f98" stroke-width="2"/>
+<text x="2405" y="4409.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">José da Silveira</text>
+<rect x="2392" y="4444.0" width="292" height="58" rx="9" fill="#f4ebf8" stroke="#7a3f98" stroke-width="2"/>
+<text x="2405" y="4479.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Vicencia Maria do Nascimento</text>
+<rect x="2056" y="4409.0" width="292" height="58" rx="9" fill="#f4ebf8" stroke="#7a3f98" stroke-width="2"/>
+<text x="2069" y="4434.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Innocencio José da Silveira</text>
+<text x="2069" y="4455.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1826 · Triunfo</text>
+<rect x="2392" y="4514.0" width="292" height="58" rx="9" fill="#f4ebf8" stroke="#7a3f98" stroke-width="2"/>
+<text x="2405" y="4539.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Evaristo Gularte Pinto</text>
+<text x="2405" y="4560.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">◆ repetido, ver acima</text>
+<rect x="2392" y="4584.0" width="292" height="58" rx="9" fill="#f4ebf8" stroke="#7a3f98" stroke-width="2"/>
+<text x="2405" y="4609.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Antonia Maria de Souza</text>
+<text x="2405" y="4630.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">◆ repetido, ver acima</text>
+<rect x="2056" y="4549.0" width="292" height="58" rx="9" fill="#f4ebf8" stroke="#7a3f98" stroke-width="2"/>
+<text x="2069" y="4574.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Francisca Maria de Souza</text>
+<text x="2069" y="4595.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1826 · Triunfo</text>
+<rect x="1720" y="4479.0" width="292" height="58" rx="9" fill="#f4ebf8" stroke="#7a3f98" stroke-width="2"/>
+<text x="1733" y="4504.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Josefa Francisca da Silveira</text>
+<text x="1733" y="4525.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">São Jerônimo</text>
+<rect x="1384" y="4339.0" width="292" height="58" rx="9" fill="#f4ebf8" stroke="#7a3f98" stroke-width="2"/>
+<text x="1397" y="4364.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Boaventura de Souza Amador</text>
+<text x="1397" y="4385.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">c. 1866 – 1952 · Rio Grande do Sul</text>
+<rect x="1384" y="4654.0" width="292" height="58" rx="9" fill="#f4ebf8" stroke="#7a3f98" stroke-width="2"/>
+<text x="1397" y="4679.0" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Joaquina de Souza Amador</text>
+<text x="1397" y="4700.0" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">n. c. 1875 · Rio Grande do Sul</text>
+<rect x="1048" y="4496.5" width="292" height="58" rx="9" fill="#f4ebf8" stroke="#7a3f98" stroke-width="2"/>
+<text x="1061" y="4521.5" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Amaro Amador dos Santos</text>
+<text x="1061" y="4542.5" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">1899 – 1968 · Rio Grande do Sul</text>
+<rect x="1384" y="4723.999999999999" width="292" height="58" rx="9" fill="#f4ebf8" stroke="#7a3f98" stroke-width="2"/>
+<text x="1397" y="4748.999999999999" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Marcos Corrêa Machado</text>
+<text x="1397" y="4769.999999999999" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">m. 1917 · Barão do Triunfo</text>
+<rect x="2392" y="4793.999999999999" width="292" height="58" rx="9" fill="#fff" stroke="#7a3f98" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="2405" y="4828.999999999999" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">João Moreira Mascarenhas</text>
+<rect x="2392" y="4863.999999999999" width="292" height="58" rx="9" fill="#fff" stroke="#7a3f98" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="2405" y="4898.999999999999" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Luciana Rosa</text>
+<rect x="2056" y="4828.999999999999" width="292" height="58" rx="9" fill="#fff" stroke="#7a3f98" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="2069" y="4853.999999999999" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Manoel Moreira Cesar</text>
+<text x="2069" y="4874.999999999999" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1798 · Triunfo</text>
+<rect x="2392" y="4933.999999999999" width="292" height="58" rx="9" fill="#fff" stroke="#7a3f98" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="2405" y="4968.999999999999" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Francisco José de Oliveira Rap…</text>
+<rect x="2392" y="5003.999999999999" width="292" height="58" rx="9" fill="#fff" stroke="#7a3f98" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="2405" y="5038.999999999999" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Angelica Maria de Jesus</text>
+<rect x="2056" y="4968.999999999999" width="292" height="58" rx="9" fill="#fff" stroke="#7a3f98" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="2069" y="4993.999999999999" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Rosa Angelica de Oliveira</text>
+<text x="2069" y="5014.999999999999" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1798 · Triunfo</text>
+<rect x="1720" y="4898.999999999999" width="292" height="58" rx="9" fill="#fff" stroke="#7a3f98" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="1733" y="4933.999999999999" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Manoel Moreira Cesar</text>
+<rect x="2392" y="5073.999999999999" width="292" height="58" rx="9" fill="#fff" stroke="#7a3f98" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="2405" y="5108.999999999999" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Francisco de Paula</text>
+<rect x="2392" y="5143.999999999999" width="292" height="58" rx="9" fill="#fff" stroke="#7a3f98" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="2405" y="5178.999999999999" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Francisca Rosa</text>
+<rect x="2056" y="5108.999999999999" width="292" height="58" rx="9" fill="#fff" stroke="#7a3f98" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="2069" y="5133.999999999999" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Vicente Ferreira de Souza</text>
+<text x="2069" y="5154.999999999999" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">casou em 1815 · Triunfo</text>
+<rect x="2728" y="5213.999999999999" width="292" height="58" rx="9" fill="#fff" stroke="#7a3f98" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="2741" y="5248.999999999999" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Manoel da Cunha Freitas</text>
+<rect x="2728" y="5283.999999999999" width="292" height="58" rx="9" fill="#fff" stroke="#7a3f98" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="2741" y="5318.999999999999" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Maria da Conceição</text>
+<rect x="2392" y="5248.999999999999" width="292" height="58" rx="9" fill="#fff" stroke="#7a3f98" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="2405" y="5283.999999999999" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Francisco Manoel de Freitas</text>
+<rect x="2728" y="5353.999999999999" width="292" height="58" rx="9" fill="#fff" stroke="#7a3f98" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="2741" y="5378.999999999999" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Francisco José de Oliveira Rap…</text>
+<text x="2741" y="5399.999999999999" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">◆ repetido, ver acima</text>
+<rect x="2728" y="5423.999999999999" width="292" height="58" rx="9" fill="#fff" stroke="#7a3f98" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="2741" y="5448.999999999999" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Angelica Maria de Jesus</text>
+<text x="2741" y="5469.999999999999" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">◆ repetido, ver acima</text>
+<rect x="2392" y="5388.999999999999" width="292" height="58" rx="9" fill="#fff" stroke="#7a3f98" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="2405" y="5423.999999999999" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Anna Joaquina da Conceição</text>
+<rect x="2056" y="5318.999999999999" width="292" height="58" rx="9" fill="#fff" stroke="#7a3f98" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="2069" y="5343.999999999999" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Angelica Maria da Conceição</text>
+<text x="2069" y="5364.999999999999" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">n. 1798 · Triunfo</text>
+<rect x="1720" y="5213.999999999999" width="292" height="58" rx="9" fill="#fff" stroke="#7a3f98" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="1733" y="5248.999999999999" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Francisca Ferreira de Souza</text>
+<rect x="1384" y="5056.499999999999" width="292" height="58" rx="9" fill="#f4ebf8" stroke="#7a3f98" stroke-width="2"/>
+<text x="1397" y="5081.499999999999" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Maria Francisca Moreira Cesar</text>
+<text x="1397" y="5102.499999999999" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">m. 1902 · Barão do Triunfo</text>
+<rect x="1048" y="4890.249999999999" width="292" height="58" rx="9" fill="#f4ebf8" stroke="#7a3f98" stroke-width="2"/>
+<text x="1061" y="4915.249999999999" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Cristina Corrêa Cezar</text>
+<text x="1061" y="4936.249999999999" font-size="14.5" fill="#555" font-weight="400" text-anchor="start">1898 – 1970 · Rio Grande do Sul</text>
+<rect x="712" y="4693.374999999999" width="292" height="58" rx="9" fill="#f4ebf8" stroke="#7a3f98" stroke-width="2"/>
+<text x="725" y="4728.374999999999" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Avó materna</text>
+<rect x="376" y="3946.0156249999995" width="292" height="58" rx="9" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="389" y="3981.0156249999995" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Mãe</text>
+<rect x="40" y="2768.6210937499995" width="292" height="58" rx="9" fill="#ffd84d" stroke="#333" stroke-width="2"/>
+<text x="53" y="2803.6210937499995" font-size="16" fill="#1a1a1a" font-weight="700" text-anchor="start">Pessoa central</text>
+</svg>

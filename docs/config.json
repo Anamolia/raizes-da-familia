@@ -1,0 +1,696 @@
+{
+ "titulo": "Raízes da família",
+ "raiz": "I8",
+ "ramos": {
+  "r1": "Lima e Pinheiro",
+  "r2": "Schmidt e Vogt",
+  "r3": "Santos e Souza",
+  "r4": "Amador e Corrêa"
+ },
+ "geracoes": 18,
+ "paises": 3,
+ "de": 1540,
+ "ate": 1980,
+ "inicio": 1720,
+ "lugares": {
+  "triunfo": [
+   "Triunfo",
+   -29.9433,
+   -51.7181,
+   "Inclui Passo Raso e o cemitério de Bom Jardim. É a terra dos Lima e dos Pinheiro.",
+   "Triunfo, RS"
+  ],
+  "barao": [
+   "Barão do Triunfo",
+   -30.3883,
+   -51.7336,
+   "Era distrito de São Jerônimo. É a terra da família da sua mãe.",
+   "Barão do Triunfo, RS"
+  ],
+  "poa": [
+   "Porto Alegre",
+   -30.0328,
+   -51.2302,
+   "",
+   "Porto Alegre, RS"
+  ],
+  "saoleo": [
+   "São Leopoldo",
+   -29.7603,
+   -51.1472,
+   "Porta de entrada dos imigrantes alemães. A matriz registrava também as picadas da região.",
+   "São Leopoldo, RS"
+  ],
+  "saojer": [
+   "São Jerônimo",
+   -29.9592,
+   -51.7222,
+   "Fica do outro lado do rio Jacuí, em frente a Triunfo.",
+   "São Jerônimo, RS"
+  ],
+  "harmonia": [
+   "Harmonia",
+   -29.5478,
+   -51.4256,
+   "Pertencia a Montenegro. Inclui Despique, onde morreram João Vogt e Clara Rambo.",
+   "Harmonia, RS"
+  ],
+  "montenegro": [
+   "Montenegro",
+   -29.6886,
+   -51.4611,
+   "Inclui Campestre, Rua Nova e Porto Garibaldi.",
+   "Montenegro, RS"
+  ],
+  "hortencio": [
+   "São José do Hortêncio",
+   -29.5306,
+   -51.2481,
+   "A antiga Picada do Hortêncio, onde viveram os Rambo.",
+   "São José do Hortêncio, RS"
+  ],
+  "irai": [
+   "Iraí",
+   -27.1936,
+   -53.2506,
+   "",
+   "Iraí, RS"
+  ],
+  "guaiba": [
+   "Guaíba",
+   -30.1139,
+   -51.325,
+   "",
+   "Guaíba, RS"
+  ],
+  "feliz": [
+   "Feliz",
+   -29.4508,
+   -51.3064,
+   "",
+   "Feliz, RS"
+  ],
+  "viamao": [
+   "Viamão",
+   -30.0811,
+   -51.0233,
+   "",
+   "Viamão, RS"
+  ],
+  "marata": [
+   "Maratá",
+   -29.5489,
+   -51.5539,
+   "Pertencia a Montenegro.",
+   "Maratá, RS"
+  ],
+  "ivoti": [
+   "Ivoti",
+   -29.5911,
+   -51.1606,
+   "Região da Picada 48. Os registros dizem Bom Jardim, provavelmente o nome antigo de Ivoti.",
+   "Ivoti, RS"
+  ],
+  "cerro": [
+   "Cerro Grande do Sul",
+   -30.5972,
+   -51.7512,
+   "Era distrito de Tapes.",
+   "Cerro Grande do Sul, RS"
+  ],
+  "irmaos": [
+   "Dois Irmãos",
+   -29.5803,
+   -51.0853,
+   "",
+   "Dois Irmãos, RS"
+  ],
+  "runa": [
+   "Runa",
+   39.066,
+   -9.208,
+   "Freguesia de São Pedro de Runa, em Torres Vedras.",
+   "Runa, Torres Vedras, Portugal"
+  ],
+  "loffel": [
+   "Löffelscheid",
+   50,
+   7.3,
+   "Aldeia natal de Matthias Rambo. Posição aproximada.",
+   "Löffelscheid, Peterswald-Löffelscheid, Alemanha"
+  ],
+  "ravers": [
+   "Raversbeuren",
+   49.95,
+   7.2333,
+   "De onde os Rambo saíram em 1828. Posição aproximada.",
+   "Raversbeuren, Alemanha"
+  ],
+  "blank": [
+   "Blankenrath",
+   50.039,
+   7.3021,
+   "A igreja dos Rambo: batismos de Adam, em 1765, e de Matthias, em 1794.",
+   "Blankenrath, Alemanha"
+  ],
+  "birken": [
+   "Birkenfeld",
+   49.6525,
+   7.1667,
+   "Terra dos Schmidt e dos Ramacher.",
+   "Birkenfeld, Renânia-Palatinado"
+  ],
+  "dorre": [
+   "Dörrebach",
+   49.9454,
+   7.7202,
+   "Possível terra dos Becker e dos Jung, a confirmar.",
+   "Dörrebach, Alemanha"
+  ],
+  "spabr": [
+   "Spabrücken",
+   49.9,
+   7.7167,
+   "Possível terra dos Dullius, a confirmar.",
+   "Spabrücken, Alemanha"
+  ],
+  "stamaro": [
+   "Santo Amaro do Sul",
+   -29.94,
+   -51.9,
+   "Povoado antigo do rio Jacuí, hoje em General Câmara. Terra dos Antunes do Prado. Posição aproximada.",
+   "Santo Amaro do Sul, General Câmara, RS"
+  ],
+  "floripa": [
+   "Santo Antônio de Lisboa",
+   -27.507,
+   -48.52,
+   "O registro de 1814 diz Santo Antônio, em Santa Catarina. Deve ser esta freguesia de Florianópolis.",
+   "Santo Antônio de Lisboa, Florianópolis, SC"
+  ],
+  "soro": [
+   "Sorocaba",
+   -23.5015,
+   -47.4581,
+   "Terra dos Antunes Maciel, desde o começo da vila.",
+   "Sorocaba, SP"
+  ],
+  "itu": [
+   "Itu",
+   -23.2642,
+   -47.2992,
+   "",
+   "Itu, SP"
+  ],
+  "pinda": [
+   "Pindamonhangaba",
+   -22.9246,
+   -45.4613,
+   "Terra de Anna Pedroza, de origem indígena.",
+   "Pindamonhangaba, SP"
+  ],
+  "spaulo": [
+   "São Paulo",
+   -23.5505,
+   -46.6333,
+   "Aqui a linha chega aos primeiros moradores da vila, segundo Silva Leme.",
+   "São Paulo, SP"
+  ],
+  "smiguel": [
+   "Ilha de São Miguel",
+   37.78,
+   -25.5,
+   "Terra de Manoel de Araujo Lopes, nos Açores.",
+   "Ilha de São Miguel, Açores"
+  ],
+  "pico": [
+   "Ilha do Pico",
+   38.47,
+   -28.35,
+   "Terra de Maria de Santo Antonio, nos Açores.",
+   "Ilha do Pico, Açores"
+  ],
+  "curit": [
+   "Curitiba",
+   -25.4284,
+   -49.2733,
+   "",
+   "Curitiba, PR"
+  ],
+  "parana": [
+   "Paranaguá",
+   -25.5205,
+   -48.5095,
+   "",
+   "Paranaguá, PR"
+  ],
+  "lapa": [
+   "Lapa",
+   -25.7697,
+   -49.7158,
+   "Onde casaram José Alves de Souza e Luiza Dias de Siqueira, em 1785.",
+   "Lapa, PR"
+  ],
+  "taquari": [
+   "Taquari",
+   -29.7997,
+   -51.8644,
+   "",
+   "Taquari, RS"
+  ],
+  "terceira": [
+   "Ilha Terceira",
+   38.72,
+   -27.22,
+   "Terra de Manoel Corrêa da Cunha, nos Açores.",
+   "Ilha Terceira, Açores"
+  ],
+  "kast": [
+   "Kastellaun",
+   50.0692,
+   7.4431,
+   "Onde casaram Johann Strauss e Maria Joanna Heup, em 1727. Ligação a confirmar.",
+   "Kastellaun, Alemanha"
+  ]
+ },
+ "referencias": [
+  [
+   "Rio de Janeiro",
+   -22.906,
+   -43.182,
+   3
+  ],
+  [
+   "Lisboa",
+   38.725,
+   -9.15,
+   6
+  ],
+  [
+   "Bremen",
+   53.076,
+   8.807,
+   6
+  ],
+  [
+   "Koblenz",
+   50.3536,
+   7.5788,
+   40
+  ],
+  [
+   "Trier",
+   49.7557,
+   6.6394,
+   40
+  ],
+  [
+   "Mainz",
+   49.9819,
+   8.2801,
+   40
+  ]
+ ],
+ "viagens": [
+  {
+   "n": "Rambo, 1828–1829",
+   "r": "r2",
+   "p": [
+    "ravers",
+    [
+     53.076,
+     8.807
+    ],
+    [
+     -22.906,
+     -43.182
+    ],
+    "saoleo"
+   ],
+   "q": "I55",
+   "t": "Matthias Rambo e Susanna Hochscheid saíram de Raversbeuren em 1828 e chegaram a São Leopoldo em 1829. A passagem por Bremen e pelo Rio vem de um relato da árvore coletiva.",
+   "c": 0.02,
+   "u": 0.3
+  },
+  {
+   "n": "Schmidt, até 1830",
+   "r": "r2",
+   "p": [
+    "birken",
+    "saoleo"
+   ],
+   "q": "I71",
+   "t": "Georg Jacob Schmidt e Margaretha Ramacher batizaram uma filha em Birkenfeld em 1825. O filho João nasceu em São Leopoldo em 1830.",
+   "c": 0.12,
+   "u": 0.45
+  },
+  {
+   "n": "Becker, até 1857",
+   "r": "r2",
+   "p": [
+    "dorre",
+    "ivoti"
+   ],
+   "q": "I69",
+   "h": 1,
+   "t": "A confirmar: a família Becker teria saído de Dörrebach. Anna Maria já estava no Brasil em 1857.",
+   "c": 0.2,
+   "u": 0.6
+  },
+  {
+   "n": "Corrêa da Cunha, antes de 1808",
+   "r": "r3",
+   "p": [
+    "terceira",
+    "floripa"
+   ],
+   "q": "I93",
+   "t": "Manoel Corrêa da Cunha nasceu na Ilha Terceira. O filho Jacintho José nasceu em Santa Catarina e casou em Triunfo em 1808.",
+   "c": -0.12,
+   "u": 0.16
+  },
+  {
+   "n": "Araujo Lopes, antes de 1797",
+   "o": 1,
+   "r": "r1",
+   "p": [
+    "smiguel",
+    "triunfo"
+   ],
+   "q": "I158",
+   "t": "Manoel de Araujo Lopes era da Ilha de São Miguel e a mulher, da Ilha do Pico. O filho José já nasceu em Triunfo.",
+   "c": 0.22,
+   "u": 0.5
+  },
+  {
+   "n": "Alves de Souza, até 1800",
+   "o": 1,
+   "r": "r1",
+   "p": [
+    "lapa",
+    "triunfo"
+   ],
+   "q": "I156",
+   "t": "José Alves de Souza e Luiza Dias de Siqueira casaram na Lapa, no Paraná, em 1785. Em 1800 já batizavam filhos em Triunfo.",
+   "c": 0.1,
+   "u": 0.5
+  },
+  {
+   "n": "Antunes do Prado, até 1808",
+   "o": 1,
+   "r": "r3",
+   "p": [
+    "soro",
+    "stamaro"
+   ],
+   "q": "I95",
+   "t": "João Antunes do Prado veio de Sorocaba, onde os pais casaram em 1762. Teve filhos em Santo Amaro, no Rio Grande do Sul.",
+   "c": 0.1,
+   "u": 0.5
+  },
+  {
+   "n": "Pinheiro, até 1839",
+   "r": "r1",
+   "p": [
+    "runa",
+    "poa"
+   ],
+   "q": "I35",
+   "t": "Manuel Vicente Pinheiro nasceu em Runa, em Portugal, e já vivia em Porto Alegre em 1839.",
+   "c": 0.3,
+   "u": 0.45
+  }
+ ],
+ "sites": [
+  [
+   "Genealogia Paulistana",
+   "Obra de Silva Leme sobre as famílias antigas de São Paulo. Daqui vêm os Antunes Maciel antes de 1737.",
+   "https://pt.wikisource.org/wiki/Genealogia_Paulistana/I/Carvoeiros",
+   "grátis"
+  ],
+  [
+   "FamilySearch",
+   "Principal fonte da pesquisa. Livros de igreja e de cartório, com imagem.",
+   "https://www.familysearch.org/pt/",
+   "grátis, com conta"
+  ],
+  [
+   "Archion",
+   "Livros católicos da diocese de Trier, em digitalização desde 2025. Procure Blankenrath, Dörrebach e Birkenfeld.",
+   "https://www.archion.de/de/alle-archive/rheinland-pfalz/bistumsarchiv-trier",
+   "pago"
+  ],
+  [
+   "Lista de emigrantes de Zell",
+   "A lista que confirmou os Rambo, na página 18.",
+   "https://wgff.de/koblenz/download/PDFBrasilien-03.pdf",
+   "grátis"
+  ],
+  [
+   "Arquivo da diocese de Trier",
+   "Catálogo dos livros. Cita um livro de famílias de Blankenrath, de 1655 a 1833.",
+   "https://www.bistum-trier.de/export/sites/portal/archiv/.galleries/dokumente/Kirchenbuchverzeichnis_Maerz2026.pdf",
+   "grátis"
+  ],
+  [
+   "GEDBAS",
+   "Banco alemão de árvores enviadas por usuários. Deu a pista dos pais de Adam Rambo.",
+   "https://gedbas.genealogy.net",
+   "grátis"
+  ],
+  [
+   "Torre do Tombo",
+   "Arquivo de Portugal. Procure os livros da Paróquia de Runa.",
+   "https://digitarq.arquivos.pt",
+   "grátis"
+  ],
+  [
+   "Archivportal-D",
+   "Catálogo de arquivos alemães. Busque por Auswanderung Brasilien e Raversbeuren.",
+   "https://www.archivportal-d.de/",
+   "grátis"
+  ],
+  [
+   "Matricula",
+   "Livros de igreja com imagens. Não tem a diocese de Trier, por isso ajuda pouco.",
+   "https://data.matricula-online.eu/en/deutschland/",
+   "grátis"
+  ],
+  [
+   "Findmypast",
+   "Usa o mesmo índice alemão que está de graça no FamilySearch.",
+   "https://www.findmypast.com/discover/birth-marriage-death-and-parish-records/parish-baptisms/germany-birth-and-baptism-index-1558-1898",
+   "pago"
+  ],
+  [
+   "Bundesarchiv",
+   "Não guarda registros de igreja nem civis. Pouco útil para esta época.",
+   "https://www.bundesarchiv.de/en/research-our-records/research-archive-material/research-on-persons-and-ancestors/",
+   "grátis"
+  ],
+  [
+   "Livro da família Rambo, 1994",
+   "Genealogia do imigrante Mathias Rambo e Susanna Hochscheid, de Arsênio Rambo Both, 299 páginas. Procure em bibliotecas e sebos.",
+   "https://books.google.com/books/about/Genealogia_do_imigrante_Mathias_Rambo_e.html?id=p9kWHQAACAAJ",
+   "livro impresso"
+  ],
+  [
+   "Padre Balduíno Rambo",
+   "O botânico de Tupandi descende do mesmo casal Rambo. Veja a foto da família.",
+   "http://historiasvalecai.blogspot.com/2010/08/961-retrato-da-familia-rambo.html",
+   "leitura"
+  ]
+ ],
+ "falta": [
+  [
+   "De que aldeia vieram os Vogt e os Laux",
+   "Os registros só dizem Prússia. Não estão nas listas de emigrantes de St. Goar, Simmern, Zell e Trier, nem apareceram juntos na busca do GEDBAS.",
+   "Ver a imagem do casamento de Elisabeth Vogt, em 1863, na diocese de Trier.",
+   [
+    "I53",
+    "I54",
+    "I47"
+   ],
+   "https://www.familysearch.org/ark:/61903/1:1:QPSW-8YNP"
+  ],
+  [
+   "Pais de Anna Maria Becker",
+   "O casamento de 1857 diz João Antonio e Maria. O casal de Dörrebach se chama Johannes e Anna Maria Jung.",
+   "Achar o óbito dela, depois de setembro de 1874.",
+   [
+    "I46",
+    "I69",
+    "I70"
+   ]
+  ],
+  [
+   "Pais de Susanna Hochscheid",
+   "O batismo não aparece nos índices. Um site de família diz que ela era de Hahn e casou em Peterswald.",
+   "Ler o casamento Rambo e Hochscheid, em Peterswald, ou o livro de 1994.",
+   [
+    "I56"
+   ]
+  ],
+  [
+   "Pais de Catharina Strauss",
+   "Duas irmãs, batizadas em 1735 e 1737, têm nome parecido. Falta saber qual casou com Mathias Rambo, ou se foi uma delas.",
+   "Ler o casamento de 1761, na paróquia de Blankenrath.",
+   [
+    "I90",
+    "I91",
+    "I92"
+   ]
+  ],
+  [
+   "Avós de João Schmidt em Birkenfeld",
+   "O batismo de 1794 combina, mas falta um documento que ligue as duas pontas.",
+   "Ver a imagem do batismo e o casamento de 1825 em Birkenfeld.",
+   [
+    "I73",
+    "I74",
+    "I71"
+   ]
+  ],
+  [
+   "Origem dos Klein, Welter, Müller e Dullius",
+   "As aldeias vêm só da árvore coletiva. Falta também o prenome do Müller.",
+   "Ler a imagem do batismo de Elisabeth Klein, de 1879.",
+   [
+    "I75",
+    "I76",
+    "I77",
+    "I78"
+   ],
+   "https://www.familysearch.org/ark:/61903/1:1:6X93-3ZXV"
+  ],
+  [
+   "Batismo de Manuel Vicente em Portugal",
+   "Sabemos a freguesia, Runa, mas não a data.",
+   "Ver se os livros de Runa, até cerca de 1820, estão na Torre do Tombo.",
+   [
+    "I35"
+   ],
+   "https://digitarq.arquivos.pt"
+  ],
+  [
+   "Pais de Manoel Corrêa da Cunha",
+   "O batismo da neta, em 1814, prova que ele era da Ilha Terceira. Falta o lugar exato e os pais. A árvore coletiva sugere nomes, sem prova.",
+   "Procurar o casamento dele com Joanna Antonia, em Santa Catarina.",
+   [
+    "I93",
+    "I94"
+   ]
+  ],
+  [
+   "De Anna Camacho até Tibiriçá",
+   "Silva Leme liga Anna Camacho a João Ramalho e ao chefe Tibiriçá, mas por um apontamento antigo. Um estudo recente trata a ligação como incerta.",
+   "Ler por inteiro os estudos da ASBRAP sobre os Camacho.",
+   [
+    "I140",
+    "I143",
+    "I146",
+    "I147",
+    "I149"
+   ],
+   "https://www.asbrap.org.br/artigos/rev13_art9.pdf"
+  ],
+  [
+   "Origem de Anna Pedroza",
+   "O casamento de 1763 diz que era de Pindamonhangaba e de origem indígena. O batismo do neto diz Minas.",
+   "Procurar o batismo dela em Pindamonhangaba.",
+   [
+    "I100"
+   ]
+  ],
+  [
+   "Pais de Maria Francisca Moreira Cesar",
+   "Uma Maria Francisca, batizada em 1865 em São Jerônimo, combina no nome e na família. Nenhum registro liga essa menina à mulher de Marcos.",
+   "Achar o casamento de Marcos e Maria Francisca, por volta de 1882.",
+   [
+    "I66",
+    "I178",
+    "I179"
+   ],
+   "https://www.familysearch.org/ark:/61903/3:1:939N-HK9J-RF"
+  ],
+  [
+   "Pais de Marcos Corrêa Machado",
+   "Um filho de Jacintho e Suzana usava o sobrenome Corrêa Machado em 1859. Marcos pode ser dessa família.",
+   "Procurar o batismo de Marcos em São Jerônimo, entre 1850 e 1865.",
+   [
+    "I65",
+    "I85",
+    "I86"
+   ]
+  ],
+  [
+   "Pais de Joaquina de Souza Amador",
+   "A árvore coletiva diz que era filha de André de Souza Amador. Falta prova.",
+   "Achar o óbito dela.",
+   [
+    "I64",
+    "I83"
+   ]
+  ],
+  [
+   "Pais de Albana Candida da Silva",
+   "Ela casou com um primo em 1855 e já era viúva de João José Gomes.",
+   "Achar o primeiro casamento dela, em Triunfo.",
+   [
+    "I28"
+   ]
+  ]
+ ],
+ "vistas": [
+  {
+   "id": "rs",
+   "nome": "Rio Grande do Sul",
+   "caixa": [
+    -54.2,
+    -31.2,
+    -50.2,
+    -26.9
+   ]
+  },
+  {
+   "id": "caí",
+   "nome": "Vale do Caí e Triunfo",
+   "caixa": [
+    -52,
+    -30.75,
+    -50.85,
+    -29.35
+   ]
+  },
+  {
+   "id": "hun",
+   "nome": "Hunsrück, Alemanha",
+   "caixa": [
+    6.75,
+    49.55,
+    8.05,
+    50.2
+   ]
+  },
+  {
+   "id": "sp",
+   "nome": "São Paulo",
+   "caixa": [
+    -48.6,
+    -24.4,
+    -44.6,
+    -22.1
+   ]
+  },
+  {
+   "id": "por",
+   "nome": "Runa, Portugal",
+   "caixa": [
+    -9.9,
+    38.6,
+    -8.5,
+    39.4
+   ]
+  }
+ ]
+}
