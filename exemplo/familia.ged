@@ -1,0 +1,3322 @@
+0 HEAD
+1 SOUR raizes-da-familia
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 SUBM @SUBM@
+0 @SUBM@ SUBM
+1 NAME Anônimo
+0 @I8@ INDI
+1 NAME Pessoa central //
+1 SEX M
+1 FAMC @F1@
+0 @I1@ INDI
+1 NAME Pai //
+1 SEX M
+1 FAMC @F4@
+1 FAMS @F1@
+0 @I7@ INDI
+1 NAME Mãe //
+1 SEX F
+1 FAMC @F3@
+1 FAMS @F1@
+0 @I4@ INDI
+1 NAME Avô paterno //
+1 SEX M
+1 FAMC @F8@
+1 FAMS @F4@
+0 @I5@ INDI
+1 NAME Avó paterna //
+1 SEX F
+1 FAMC @F9@
+1 FAMS @F4@
+0 @I10@ INDI
+1 NAME Avô materno //
+1 SEX M
+1 FAMC @F6@
+1 FAMS @F3@
+0 @I3@ INDI
+1 NAME Avó materna //
+1 SEX F
+1 FAMC @F7@
+1 FAMS @F3@
+0 @I15@ INDI
+1 NAME Raul /de Azevedo Lima/
+2 GIVN Raul
+2 SURN de Azevedo Lima
+1 SEX M
+1 BIRT
+2 DATE 13 OCT 1890
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S19@
+2 SOUR @S20@
+1 CHR
+2 DATE 14 APR 1891
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S20@
+1 DEAT
+2 DATE 14 JUL 1961
+2 PLAC Porto Alegre, Rio Grande do Sul, Brasil
+2 SOUR @S14@
+1 FAMC @F11@
+1 FAMS @F8@
+0 @I16@ INDI
+1 NAME Francisca /Pinheiro de Abreu/
+2 GIVN Francisca
+2 SURN Pinheiro de Abreu
+1 SEX F
+1 BIRT
+2 DATE 8 AUG 1896
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S49@
+1 CHR
+2 DATE 13 FEB 1899
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S49@
+1 DEAT Y
+1 FAMC @F14@
+1 FAMS @F8@
+0 @I17@ INDI
+1 NAME Pedro Wendelino /Schmidt/
+2 GIVN Pedro Wendelino
+2 SURN Schmidt
+1 SEX M
+1 BIRT
+2 DATE 29 DEC 1895
+2 PLAC Rio Grande do Sul, Brasil
+2 NOTE Ano em dúvida: o casamento (1923) indica 1895 e o registro tardio (1920) indica 1894.
+2 SOUR @S15@
+2 SOUR @S24@
+1 DEAT
+2 DATE 12 MAR 1974
+2 PLAC Porto Garibaldi, Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S15@
+2 SOUR @S21@
+1 BURI
+2 PLAC Bom Jardim do Caí, Rio Grande do Sul, Brasil
+2 SOUR @S21@
+1 OCCU Agricultor
+1 FAMC @F21@
+1 FAMS @F9@
+0 @I18@ INDI
+1 NAME Clementina /Vogt/
+2 TYPE birth
+2 GIVN Clementina
+2 SURN Vogt
+2 SOUR @S23@
+1 NAME Clementina /Schmidt/
+2 TYPE married
+2 GIVN Clementina
+2 SURN Schmidt
+1 SEX F
+1 BIRT
+2 DATE 22 JUL 1902
+2 PLAC Campestre, Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S23@
+1 DEAT
+2 DATE 15 MAR 1979
+2 PLAC Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S15@
+2 SOUR @S22@
+1 BURI
+2 PLAC Cemitério de Bom Jardim, Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S22@
+1 FAMC @F24@
+1 FAMS @F9@
+0 @I11@ INDI
+1 NAME Florencio /Teixeira dos Santos/
+2 GIVN Florencio
+2 SURN Teixeira dos Santos
+1 SEX M
+1 BIRT
+2 DATE 4 JUN 1886
+2 PLAC São Jerônimo, Rio Grande do Sul, Brasil
+2 SOUR @S44@
+1 CHR
+2 DATE 3 AUG 1886
+2 PLAC São Jerônimo, Rio Grande do Sul, Brasil
+2 SOUR @S44@
+1 OCCU Agricultor
+1 DEAT Y
+1 SOUR @S41@
+1 FAMC @F28@
+1 FAMS @F6@
+0 @I12@ INDI
+1 NAME Eduvirgem Maria /de Souza/
+2 GIVN Eduvirgem Maria
+2 SURN de Souza
+1 SEX F
+1 NAME Edwiges /de Souza/
+2 TYPE aka
+2 GIVN Edwiges
+2 SURN de Souza
+2 SOUR @S70@
+1 BIRT
+2 DATE 7 AUG 1883
+2 PLAC Rio Grande do Sul, Brasil
+2 SOUR @S41@
+2 SOUR @S70@
+1 CHR
+2 DATE 26 APR 1892
+2 PLAC São Jerônimo, Rio Grande do Sul, Brasil
+2 SOUR @S70@
+1 DEAT Y
+1 FAMC @F31@
+1 FAMS @F6@
+0 @I13@ INDI
+1 NAME Amaro /Amador dos Santos/
+2 GIVN Amaro
+2 SURN Amador dos Santos
+1 SEX M
+1 BIRT
+2 DATE 5 NOV 1899
+2 PLAC Rio Grande do Sul, Brasil
+2 SOUR @S11@
+1 DEAT
+2 DATE 12 OCT 1968
+2 PLAC Barão do Triunfo, São Jerônimo, Rio Grande do Sul, Brasil
+2 SOUR @S11@
+1 FAMC @F32@
+1 FAMS @F7@
+0 @I14@ INDI
+1 NAME Cristina /Corrêa Cezar/
+2 GIVN Cristina
+2 SURN Corrêa Cezar
+1 SEX F
+1 BIRT
+2 DATE 24 AUG 1898
+2 PLAC Rio Grande do Sul, Brasil
+2 SOUR @S11@
+1 DEAT
+2 DATE 24 DEC 1970
+2 PLAC Barão do Triunfo, São Jerônimo, Rio Grande do Sul, Brasil
+2 SOUR @S12@
+1 FAMC @F33@
+1 FAMS @F7@
+0 @I23@ INDI
+1 NAME José /de Azevedo Lima/
+2 GIVN José
+2 SURN de Azevedo Lima
+1 SEX M
+1 DEAT Y
+1 SOUR @S13@
+1 SOUR @S14@
+1 SOUR @S19@
+1 FAMC @F12@
+1 FAMS @F11@
+0 @I24@ INDI
+1 NAME Francisca Albana /da Silva/
+2 GIVN Francisca Albana
+2 SURN da Silva
+1 SEX F
+1 NAME Francisca /de Lima/
+2 TYPE married
+2 GIVN Francisca
+2 SURN de Lima
+2 SOUR @S13@
+1 DEAT Y
+1 SOUR @S19@
+1 SOUR @S20@
+1 FAMC @F13@
+1 FAMS @F11@
+0 @I29@ INDI
+1 NAME Manoel José /Pinheiro/
+2 GIVN Manoel José
+2 SURN Pinheiro
+1 SEX M
+1 BIRT
+2 DATE 6 MAY 1869
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S50@
+1 CHR
+2 DATE 28 APR 1870
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S50@
+1 DEAT Y
+1 SOUR @S13@
+1 SOUR @S49@
+1 FAMC @F15@
+1 FAMS @F14@
+0 @I30@ INDI
+1 NAME Henriquetta Candida /de Abreu/
+2 GIVN Henriquetta Candida
+2 SURN de Abreu
+1 SEX F
+1 BIRT
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S49@
+1 DEAT Y
+1 SOUR @S13@
+1 SOUR @S49@
+1 FAMC @F16@
+1 FAMS @F14@
+0 @I43@ INDI
+1 NAME João /Schmidt/
+2 GIVN João
+2 SURN Schmidt
+1 SEX M
+1 BIRT
+2 DATE ABT 1865
+2 PLAC Bom Jardim, Rio Grande do Sul, Brasil
+2 SOUR @S25@
+2 SOUR @S26@
+1 DEAT
+2 DATE BEF 12 MAR 1974
+2 SOUR @S21@
+1 SOUR @S15@
+1 FAMC @F22@
+1 FAMS @F21@
+0 @I44@ INDI
+1 NAME Maria Christina /Vogt/
+2 GIVN Maria Christina
+2 SURN Vogt
+1 SEX F
+1 NAME Christina /Schmidt/
+2 TYPE married
+2 GIVN Christina
+2 SURN Schmidt
+2 SOUR @S15@
+2 SOUR @S21@
+1 BIRT
+2 DATE 6 FEB 1873
+2 PLAC Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S27@
+1 CHR
+2 DATE 19 MAR 1873
+2 PLAC Harmonia, Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S27@
+1 DEAT
+2 DATE BEF 12 MAR 1974
+2 SOUR @S21@
+1 SOUR @S24@
+1 FAMC @F23@
+1 FAMS @F21@
+0 @I49@ INDI
+1 NAME Alberto /Vogt/
+2 GIVN Alberto
+2 SURN Vogt
+1 SEX M
+1 BIRT
+2 DATE 16 AUG 1880
+2 PLAC Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S29@
+1 CHR
+2 DATE 10 OCT 1880
+2 PLAC Harmonia, Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S29@
+1 OCCU Agricultor
+2 SOUR @S23@
+1 DEAT
+2 DATE BEF 15 MAR 1979
+2 SOUR @S22@
+1 SOUR @S30@
+1 FAMC @F23@
+1 FAMS @F24@
+0 @I50@ INDI
+1 NAME Elisabeth /Klein/
+2 GIVN Elisabeth
+2 SURN Klein
+1 SEX F
+1 NAME Elizabet /Vogt/
+2 TYPE married
+2 GIVN Elizabet
+2 SURN Vogt
+2 SOUR @S15@
+2 SOUR @S23@
+1 BIRT
+2 DATE 13 DEC 1878
+2 PLAC Feliz, Rio Grande do Sul, Brasil
+2 NOTE O casamento de 1901 dá 21 anos, o que indicaria cerca de 1880.
+2 SOUR @S58@
+1 CHR
+2 DATE 5 JAN 1879
+2 PLAC Feliz, Rio Grande do Sul, Brasil
+2 SOUR @S58@
+1 DEAT
+2 DATE BEF 15 MAR 1979
+2 SOUR @S22@
+1 SOUR @S30@
+1 FAMC @F25@
+1 FAMS @F24@
+0 @I57@ INDI
+1 NAME Manoel /dos Santos Teixeira/
+2 GIVN Manoel
+2 SURN dos Santos Teixeira
+1 SEX M
+1 BIRT
+2 DATE ABT 1859
+2 PLAC Rio Grande do Sul, Brasil
+2 SOUR @S55@
+1 DEAT
+2 DATE 22 MAY 1945
+2 PLAC Cerro Grande, Tapes, Rio Grande do Sul, Brasil
+2 SOUR @S55@
+1 BURI
+2 PLAC Cemitério da família Tavares, Cerro Grande, Tapes, Rio Grande do Sul, Brasil
+2 SOUR @S55@
+1 OCCU Agricultor
+2 SOUR @S55@
+1 SOUR @S41@
+1 SOUR @S43@
+1 SOUR @S44@
+1 FAMC @F29@
+1 FAMS @F28@
+0 @I58@ INDI
+1 NAME Silvana Maria /dos Santos/
+2 GIVN Silvana Maria
+2 SURN dos Santos
+1 SEX F
+1 NAME Silvana Candida /dos Santos/
+2 TYPE aka
+2 GIVN Silvana Candida
+2 SURN dos Santos
+2 SOUR @S44@
+2 SOUR @S45@
+1 BIRT
+2 DATE ABT 1867
+2 PLAC Rio Grande do Sul, Brasil
+2 SOUR @S43@
+1 DEAT
+2 DATE 17 JUN 1934
+2 PLAC Barão do Triunfo, São Jerônimo, Rio Grande do Sul, Brasil
+2 SOUR @S43@
+1 SOUR @S41@
+1 SOUR @S44@
+1 FAMC @F30@
+1 FAMS @F28@
+0 @I61@ INDI
+1 NAME Manoel Antonio /de Souza/
+2 GIVN Manoel Antonio
+2 SURN de Souza
+1 SEX M
+1 DEAT
+2 DATE BEF FEB 1942
+2 SOUR @S42@
+1 SOUR @S41@
+1 SOUR @S42@
+1 SOUR @S69@
+1 SOUR @S70@
+1 FAMC @F42@
+1 FAMS @F31@
+0 @I62@ INDI
+1 NAME Maria Paulina /de Souza/
+2 GIVN Maria Paulina
+2 SURN de Souza
+1 SEX F
+1 DEAT Y
+1 NOTE Pode ser a Maria batizada em São Jerônimo em 11 de abril de 1861 (fonte S48), filha do mesmo casal.
+1 SOUR @S41@
+1 SOUR @S42@
+1 SOUR @S48@
+1 SOUR @S69@
+1 SOUR @S70@
+1 FAMC @F41@
+1 FAMS @F31@
+0 @I63@ INDI
+1 NAME Boaventura /de Souza Amador/
+2 GIVN Boaventura
+2 SURN de Souza Amador
+1 SEX M
+1 BIRT
+2 DATE ABT 1866
+2 PLAC Rio Grande do Sul, Brasil
+2 NOTE O óbito diz 86 anos em 1952; o casamento do filho, em 1920, diz 50.
+2 SOUR @S91@
+1 DEAT
+2 DATE 8 DEC 1952
+2 PLAC Barão do Triunfo, São Jerônimo, Rio Grande do Sul, Brasil
+2 SOUR @S91@
+1 SOUR @S11@
+1 SOUR @S91@
+1 FAMC @F84@
+1 FAMS @F32@
+0 @I64@ INDI
+1 NAME Joaquina /de Souza Amador/
+2 GIVN Joaquina
+2 SURN de Souza Amador
+1 SEX F
+1 BIRT
+2 DATE ABT 1875
+2 PLAC Rio Grande do Sul, Brasil
+2 SOUR @S11@
+1 DEAT Y
+1 NOTE Souza Amador pode ser o sobrenome de casada.
+1 SOUR @S11@
+1 FAMS @F32@
+0 @I65@ INDI
+1 NAME Marcos /Corrêa Machado/
+2 GIVN Marcos
+2 SURN Corrêa Machado
+1 SEX M
+1 BIRT
+2 PLAC Rio Grande do Sul, Brasil
+2 SOUR @S12@
+1 DEAT
+2 DATE 24 OCT 1917
+2 PLAC Barão do Triunfo, São Jerônimo, Rio Grande do Sul, Brasil
+2 SOUR @S11@
+1 SOUR @S11@
+1 SOUR @S12@
+1 NOTE Pode ser da família de Jacintho José Corrêa e Suzana Antunes do Prado: em 1859 um filho deles assinava Corrêa Machado (fonte S92). É só pista.
+1 FAMS @F33@
+0 @I66@ INDI
+1 NAME Maria Francisca /Moreira Cesar/
+2 GIVN Maria Francisca
+2 SURN Moreira Cesar
+1 SEX F
+1 BIRT
+2 PLAC Rio Grande do Sul, Brasil
+2 SOUR @S12@
+1 DEAT
+2 DATE 29 NOV 1902
+2 PLAC Barão do Triunfo, São Jerônimo, Rio Grande do Sul, Brasil
+2 SOUR @S11@
+1 SOUR @S11@
+1 SOUR @S12@
+1 NOTE O batismo de uma Maria Francisca, nascida em 4 de maio de 1863 (fonte S95), pode ser o dela. Falta confirmar.
+1 FAMC @F90@
+1 FAMS @F33@
+0 @I25@ INDI
+1 NAME José Antonio /de Azevedo Martins/
+2 GIVN José Antonio
+2 SURN de Azevedo Martins
+1 SEX M
+1 DEAT Y
+1 SOUR @S19@
+1 FAMS @F12@
+0 @I26@ INDI
+1 NAME Sabina /Ribeiro Martins de Lima/
+2 GIVN Sabina
+2 SURN Ribeiro Martins de Lima
+1 SEX F
+1 DEAT Y
+1 SOUR @S19@
+1 FAMS @F12@
+0 @I27@ INDI
+1 NAME José /de Araujo Lopes/
+2 GIVN José
+2 SURN de Araujo Lopes
+1 SEX M
+1 DEAT Y
+1 SOUR @S19@
+1 FAMC @F77@
+1 FAMS @F13@
+0 @I28@ INDI
+1 NAME Albana Candida /da Silva/
+2 GIVN Albana Candida
+2 SURN da Silva
+1 SEX F
+1 DEAT Y
+1 SOUR @S19@
+1 NOTE A árvore coletiva dá João José Gomes como pai dela, mas o casamento de 1855 mostra que ele era o primeiro marido.
+1 FAMS @F13@
+0 @I31@ INDI
+1 NAME Candido José /Pinheiro/
+2 GIVN Candido José
+2 SURN Pinheiro
+1 SEX M
+1 BIRT
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S51@
+1 DEAT Y
+1 SOUR @S49@
+1 SOUR @S50@
+1 SOUR @S51@
+1 FAMC @F17@
+1 FAMS @F15@
+0 @I32@ INDI
+1 NAME Maria /dos Santos Oliveira/
+2 GIVN Maria
+2 SURN dos Santos Oliveira
+1 SEX F
+1 BIRT
+2 PLAC São Jerônimo, Rio Grande do Sul, Brasil
+2 SOUR @S51@
+1 DEAT Y
+1 SOUR @S49@
+1 SOUR @S50@
+1 SOUR @S51@
+1 FAMC @F18@
+1 FAMS @F15@
+0 @I33@ INDI
+1 NAME Fidelis /Gonçalves de Abreu/
+2 GIVN Fidelis
+2 SURN Gonçalves de Abreu
+1 SEX M
+1 DEAT Y
+1 SOUR @S49@
+1 FAMS @F16@
+0 @I34@ INDI
+1 NAME Candida Maria /Luiza/
+2 GIVN Candida Maria
+2 SURN Luiza
+1 SEX F
+1 DEAT Y
+1 SOUR @S49@
+1 FAMS @F16@
+0 @I45@ INDI
+1 NAME João /Schmidt/
+2 GIVN João
+2 SURN Schmidt
+1 SEX M
+1 BIRT
+2 DATE 12 DEC 1830
+2 PLAC São Leopoldo, Rio Grande do Sul, Brasil
+2 SOUR @S65@
+1 CHR
+2 DATE 30 JAN 1831
+2 PLAC São Leopoldo, Rio Grande do Sul, Brasil
+2 SOUR @S65@
+1 DEAT
+2 DATE 8 SEP 1874
+2 PLAC Maratá, Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S66@
+1 BURI
+2 DATE 9 SEP 1874
+2 PLAC Cemitério do Maratá, Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S66@
+1 NOTE Pai de João Schmidt (n. c. 1865). O registro civil de 1891 escreve Schmitz.
+1 SOUR @S25@
+1 SOUR @S28@
+1 SOUR @S64@
+1 FAMC @F36@
+1 FAMS @F22@
+0 @I46@ INDI
+1 NAME Anna Maria /Becker/
+2 GIVN Anna Maria
+2 SURN Becker
+1 SEX F
+1 NAME Maria Anna /Becker/
+2 TYPE aka
+2 GIVN Maria Anna
+2 SURN Becker
+2 SOUR @S60@
+1 NAME Marianna /Becker/
+2 TYPE aka
+2 GIVN Marianna
+2 SURN Becker
+2 SOUR @S64@
+1 BIRT
+2 DATE 3 JAN 1838
+2 PLAC Dörrebach, Kreuznach, Renânia-Palatinado, Alemanha
+2 NOTE A confirmar: o registro alemão existe, mas a ligação com esta família vem da árvore coletiva do FamilySearch.
+2 SOUR @S60@
+1 CHR
+2 DATE 6 JAN 1838
+2 PLAC Dörrebach, Kreuznach, Renânia-Palatinado, Alemanha
+2 SOUR @S60@
+1 DEAT Y
+1 SOUR @S25@
+1 SOUR @S26@
+1 SOUR @S28@
+1 SOUR @S64@
+1 FAMC @F35@
+1 FAMS @F22@
+0 @I47@ INDI
+1 NAME João /Vogt/
+2 GIVN João
+2 SURN Vogt
+1 SEX M
+1 BIRT
+2 DATE ABT 1832
+2 PLAC Prússia, Alemanha
+2 SOUR @S31@
+2 SOUR @S34@
+1 DEAT
+2 DATE 23 SEP 1913
+2 PLAC Despique, Harmonia, Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S31@
+1 BURI
+2 PLAC Cemitério de Despique, Harmonia, Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S31@
+1 SOUR @S29@
+1 FAMC @F26@
+1 FAMS @F23@
+0 @I48@ INDI
+1 NAME Clara /Rambo/
+2 GIVN Clara
+2 SURN Rambo
+1 SEX F
+1 NAME Clara /Vogt/
+2 TYPE married
+2 GIVN Clara
+2 SURN Vogt
+2 SOUR @S32@
+1 BIRT
+2 DATE ABT 1838
+2 PLAC Rio Grande do Sul, Brasil
+2 SOUR @S32@
+1 DEAT
+2 DATE 17 JUL 1923
+2 PLAC Despique, Harmonia, Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S32@
+1 BURI
+2 PLAC Cemitério de Despique, Harmonia, Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S32@
+1 SOUR @S27@
+1 SOUR @S29@
+1 FAMC @F27@
+1 FAMS @F23@
+0 @I51@ INDI
+1 NAME Martin /Klein/
+2 GIVN Martin
+2 SURN Klein
+1 SEX M
+1 DEAT Y
+1 SOUR @S23@
+1 SOUR @S30@
+1 FAMC @F38@
+1 FAMS @F25@
+0 @I52@ INDI
+1 NAME Margaretha /Müller/
+2 GIVN Margaretha
+2 SURN Müller
+1 SEX F
+1 NAME Margarida /Klein/
+2 TYPE married
+2 GIVN Margarida
+2 SURN Klein
+2 SOUR @S23@
+1 DEAT Y
+1 SOUR @S30@
+1 FAMC @F39@
+1 FAMS @F25@
+0 @I59@ INDI
+1 NAME Gertrudes Antonia /Teixeira/
+2 GIVN Gertrudes Antonia
+2 SURN Teixeira
+1 SEX F
+1 DEAT
+2 DATE BEF MAY 1945
+2 SOUR @S55@
+1 SOUR @S55@
+1 FAMS @F29@
+0 @I60@ INDI
+1 NAME Candida Maria /dos Santos/
+2 GIVN Candida Maria
+2 SURN dos Santos
+1 SEX F
+1 DEAT
+2 DATE BEF JUN 1934
+2 SOUR @S43@
+1 SOUR @S43@
+1 FAMS @F30@
+0 @I83@ INDI
+1 NAME André /de Souza Amador/
+2 GIVN André
+2 SURN de Souza Amador
+1 SEX M
+1 DEAT Y
+1 NOTE No casamento do filho, em 1875, o último nome é difícil de ler; o padrinho da neta Edwiges, Antonio de Souza Amador, reforça a leitura.
+1 SOUR @S69@
+1 FAMS @F42@
+0 @I84@ INDI
+1 NAME Maria Candida /dos Santos/
+2 GIVN Maria Candida
+2 SURN dos Santos
+1 SEX F
+1 DEAT Y
+1 SOUR @S69@
+1 FAMS @F42@
+0 @I81@ INDI
+1 NAME Jacintho José /Corrêa/
+2 GIVN Jacintho José
+2 SURN Corrêa
+1 SEX M
+1 BIRT
+2 DATE 3 DEC 1821
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S80@
+1 CHR
+2 DATE 26 DEC 1821
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S80@
+1 DEAT Y
+1 NOTE O batismo é de Triunfo. Em 1861 e 1875 os padres escreveram natural da paróquia de São Jerônimo, do outro lado do rio.
+1 SOUR @S48@
+1 SOUR @S69@
+1 SOUR @S80@
+1 FAMC @F43@
+1 FAMS @F41@
+0 @I82@ INDI
+1 NAME Ignez Paulina /de Souza/
+2 GIVN Ignez Paulina
+2 SURN de Souza
+1 SEX F
+1 BIRT
+2 PLAC São Jerônimo, Rio Grande do Sul, Brasil
+2 SOUR @S48@
+2 SOUR @S69@
+1 DEAT Y
+1 SOUR @S48@
+1 SOUR @S69@
+1 FAMC @F44@
+1 FAMS @F41@
+0 @I166@ INDI
+1 NAME Agripio /de Souza Amador/
+2 GIVN Agripio
+2 SURN de Souza Amador
+1 SEX M
+1 BIRT
+2 PLAC São Jerônimo, Rio Grande do Sul, Brasil
+2 SOUR @S92@
+1 DEAT
+2 DATE BEF DEC 1952
+2 SOUR @S91@
+1 SOUR @S91@
+1 SOUR @S92@
+1 FAMC @F85@
+1 FAMS @F84@
+0 @I167@ INDI
+1 NAME Josefa Francisca /da Silveira/
+2 GIVN Josefa Francisca
+2 SURN da Silveira
+1 SEX F
+1 BIRT
+2 PLAC São Jerônimo, Rio Grande do Sul, Brasil
+2 SOUR @S92@
+1 DEAT
+2 DATE BEF DEC 1952
+2 SOUR @S91@
+1 SOUR @S91@
+1 SOUR @S92@
+1 FAMC @F86@
+1 FAMS @F84@
+0 @I178@ INDI
+1 NAME Manoel /Moreira Cesar/
+2 GIVN Manoel
+2 SURN Moreira Cesar
+1 SEX M
+1 DEAT Y
+1 NOTE A confirmar: nenhum registro lido diz os pais da mulher de Marcos Corrêa Machado. O batismo de 1863 combina no nome, na família Moreira Cesar e na paróquia de São Jerônimo. Foi batizado em Triunfo em 
+2 CONC 2 de outubro de 1816 (fonte S99).
+1 SOUR @S95@
+1 SOUR @S99@
+1 FAMC @F91@
+1 FAMS @F90@
+0 @I179@ INDI
+1 NAME Francisca /Ferreira de Souza/
+2 GIVN Francisca
+2 SURN Ferreira de Souza
+1 SEX F
+1 DEAT Y
+1 NOTE A confirmar: nenhum registro lido diz os pais da mulher de Marcos Corrêa Machado. O batismo de 1863 combina no nome, na família Moreira Cesar e na paróquia de São Jerônimo.
+1 SOUR @S95@
+1 FAMC @F92@
+1 FAMS @F90@
+0 @I152@ INDI
+1 NAME Boaventura /de Araujo Lopes/
+2 GIVN Boaventura
+2 SURN de Araujo Lopes
+1 SEX M
+1 BIRT
+2 DATE 15 SEP 1797
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S87@
+1 DEAT Y
+1 SOUR @S85@
+1 SOUR @S86@
+1 SOUR @S87@
+1 FAMC @F78@
+1 FAMS @F77@
+0 @I153@ INDI
+1 NAME Maria Luiza /da Conceição/
+2 GIVN Maria Luiza
+2 SURN da Conceição
+1 SEX F
+1 BIRT
+2 DATE JAN 1802
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S88@
+1 DEAT Y
+1 NOTE No casamento de 1816 aparece como Maria da Conceição, com 14 anos.
+1 SOUR @S85@
+1 SOUR @S86@
+1 SOUR @S88@
+1 FAMC @F79@
+1 FAMS @F77@
+0 @I35@ INDI
+1 NAME Manuel Vicente /Pinheiro/
+2 GIVN Manuel Vicente
+2 SURN Pinheiro
+1 SEX M
+1 NAME Manoel Vicente /Pinheiro/
+2 TYPE aka
+2 GIVN Manoel Vicente
+2 SURN Pinheiro
+2 SOUR @S52@
+2 SOUR @S53@
+1 BIRT
+2 PLAC São Pedro de Runa, Torres Vedras, Lisboa, Portugal
+2 NOTE Natural da freguesia de São Pedro de Runa, Patriarcado de Lisboa.
+2 SOUR @S52@
+2 SOUR @S53@
+1 RESI
+2 DATE 1839
+2 PLAC Porto Alegre, Rio Grande do Sul, Brasil
+2 SOUR @S54@
+1 RESI
+2 DATE 1843
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S52@
+1 DEAT Y
+1 SOUR @S50@
+1 SOUR @S51@
+1 FAMC @F19@
+1 FAMS @F17@
+0 @I36@ INDI
+1 NAME Francisca Antonia /da Silva/
+2 GIVN Francisca Antonia
+2 SURN da Silva
+1 SEX F
+1 NAME Francisca Candida /de Oliveira/
+2 TYPE aka
+2 GIVN Francisca Candida
+2 SURN de Oliveira
+2 SOUR @S50@
+1 NAME Francisca Maria /Silva/
+2 TYPE aka
+2 GIVN Francisca Maria
+2 SURN Silva
+2 SOUR @S51@
+1 NAME Francisca Antonia /da Conceição/
+2 TYPE aka
+2 GIVN Francisca Antonia
+2 SURN da Conceição
+2 SOUR @S54@
+1 BIRT
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S52@
+2 SOUR @S53@
+1 DEAT Y
+1 NOTE O sobrenome muda de um registro para outro; tratada como a mesma pessoa.
+1 SOUR @S52@
+1 SOUR @S53@
+1 FAMC @F20@
+1 FAMS @F17@
+0 @I37@ INDI
+1 NAME Pedro /Teixeira de Oliveira/
+2 GIVN Pedro
+2 SURN Teixeira de Oliveira
+1 SEX M
+1 BIRT
+2 PLAC Rio Grande do Sul, Brasil
+2 SOUR @S50@
+1 DEAT Y
+1 SOUR @S50@
+1 SOUR @S51@
+1 FAMS @F18@
+0 @I38@ INDI
+1 NAME Eleuteria Maria /da Silva/
+2 GIVN Eleuteria Maria
+2 SURN da Silva
+1 SEX F
+1 BIRT
+2 PLAC Rio Grande do Sul, Brasil
+2 SOUR @S50@
+1 DEAT
+2 DATE BEF SEP 1856
+2 SOUR @S51@
+1 SOUR @S50@
+1 SOUR @S51@
+1 FAMS @F18@
+0 @I71@ INDI
+1 NAME Georg Jacob /Schmidt/
+2 GIVN Georg Jacob
+2 SURN Schmidt
+1 SEX M
+1 NAME Georgius Jacobus /Schmitt/
+2 TYPE aka
+2 GIVN Georgius Jacobus
+2 SURN Schmitt
+2 SOUR @S61@
+1 CHR
+2 DATE 9 NOV 1794
+2 PLAC Birkenfeld, Renânia-Palatinado, Alemanha
+2 SOUR @S61@
+1 NOTE No batismo da filha, em 1825, o índice escreve Georg Adam.
+1 DEAT Y
+1 SOUR @S62@
+1 SOUR @S64@
+1 SOUR @S65@
+1 SOUR @S67@
+1 FAMC @F37@
+1 FAMS @F36@
+0 @I72@ INDI
+1 NAME Margaretha /Ramacher/
+2 GIVN Margaretha
+2 SURN Ramacher
+1 SEX F
+1 DEAT Y
+1 SOUR @S62@
+1 SOUR @S64@
+1 SOUR @S65@
+1 SOUR @S67@
+1 FAMS @F36@
+0 @I69@ INDI
+1 NAME Johannes /Becker/
+2 GIVN Johannes
+2 SURN Becker
+1 SEX M
+1 NOTE O índice do casamento cita a mãe, Elisabetha Jung.
+1 DEAT Y
+1 SOUR @S59@
+1 SOUR @S60@
+1 SOUR @S68@
+1 FAMS @F35@
+0 @I70@ INDI
+1 NAME Anna Maria /Jung/
+2 GIVN Anna Maria
+2 SURN Jung
+1 SEX F
+1 DEAT Y
+1 SOUR @S59@
+1 SOUR @S60@
+1 SOUR @S68@
+1 FAMS @F35@
+0 @I53@ INDI
+1 NAME Philippe /Vogt/
+2 GIVN Philippe
+2 SURN Vogt
+1 SEX M
+1 BIRT
+2 PLAC Prússia, Alemanha
+2 SOUR @S38@
+1 DEAT Y
+1 SOUR @S27@
+1 SOUR @S29@
+1 SOUR @S34@
+1 SOUR @S38@
+1 FAMS @F26@
+0 @I54@ INDI
+1 NAME Catharina /Laux/
+2 GIVN Catharina
+2 SURN Laux
+1 SEX F
+1 BIRT
+2 PLAC Prússia, Alemanha
+2 SOUR @S38@
+1 DEAT Y
+1 SOUR @S29@
+1 SOUR @S34@
+1 SOUR @S38@
+1 FAMS @F26@
+0 @I55@ INDI
+1 NAME Matthias /Rambo/
+2 GIVN Matthias
+2 SURN Rambo
+1 SEX M
+1 NAME Matthias /Rampo/
+2 TYPE aka
+2 GIVN Matthias
+2 SURN Rampo
+2 SOUR @S57@
+1 BIRT
+2 DATE BEF 16 FEB 1794
+2 PLAC Löffelscheid, Zell, Renânia-Palatinado, Alemanha
+2 SOUR @S56@
+2 SOUR @S57@
+1 CHR
+2 DATE 16 FEB 1794
+2 PLAC Blankenrath, Zell, Renânia-Palatinado, Alemanha
+2 SOUR @S57@
+1 EMIG
+2 DATE 1828
+2 PLAC Raversbeuren, Zell, Renânia-Palatinado, Alemanha
+2 SOUR @S56@
+1 IMMI
+2 DATE 1829
+2 PLAC São Leopoldo, Rio Grande do Sul, Brasil
+2 SOUR @S37@
+1 DEAT
+2 DATE 23 MAR 1871
+2 PLAC São José do Hortêncio, Rio Grande do Sul, Brasil
+2 SOUR @S36@
+1 SOUR @S27@
+1 SOUR @S29@
+1 FAMC @F34@
+1 FAMS @F27@
+0 @I56@ INDI
+1 NAME Susanna /Hochscheid/
+2 GIVN Susanna
+2 SURN Hochscheid
+1 SEX F
+1 BIRT
+2 DATE ABT 1795
+2 SOUR @S35@
+1 IMMI
+2 DATE 1829
+2 PLAC São Leopoldo, Rio Grande do Sul, Brasil
+2 SOUR @S37@
+1 EMIG
+2 DATE 1828
+2 PLAC Raversbeuren, Zell, Renânia-Palatinado, Alemanha
+2 SOUR @S56@
+1 DEAT
+2 DATE 7 OCT 1883
+2 PLAC São José do Hortêncio, Rio Grande do Sul, Brasil
+2 SOUR @S35@
+1 BURI
+2 PLAC Cemitério de São José do Hortêncio, Rio Grande do Sul, Brasil
+2 SOUR @S35@
+1 SOUR @S29@
+1 FAMS @F27@
+0 @I75@ INDI
+1 NAME Nicolau /Klein/
+2 GIVN Nicolau
+2 SURN Klein
+1 SEX M
+1 DEAT Y
+1 SOUR @S58@
+1 FAMS @F38@
+0 @I76@ INDI
+1 NAME Isabel /Welter/
+2 GIVN Isabel
+2 SURN Welter
+1 SEX F
+1 DEAT Y
+1 SOUR @S58@
+1 FAMS @F38@
+0 @I77@ INDI
+1 NAME /Müller/
+2 SURN Müller
+1 SEX M
+1 DEAT Y
+1 NOTE O índice do batismo da neta não deixa ler o prenome. A árvore coletiva do FamilySearch o chama de Jacob; falta conferir.
+1 SOUR @S58@
+1 FAMS @F39@
+0 @I78@ INDI
+1 NAME Barbara /Dullius/
+2 GIVN Barbara
+2 SURN Dullius
+1 SEX F
+1 NAME Barbara /Tullius/
+2 TYPE aka
+2 GIVN Barbara
+2 SURN Tullius
+2 SOUR @S63@
+1 BIRT
+2 DATE 15 MAR 1821
+2 PLAC Spabrücken, Kreuznach, Renânia-Palatinado, Alemanha
+2 NOTE A confirmar: o registro alemão existe, mas a ligação com esta família vem da árvore coletiva do FamilySearch.
+2 SOUR @S63@
+1 DEAT Y
+1 SOUR @S58@
+1 FAMC @F40@
+1 FAMS @F39@
+0 @I85@ INDI
+1 NAME Jacintho José /Corrêa/
+2 GIVN Jacintho José
+2 SURN Corrêa
+1 SEX M
+1 BIRT
+2 PLAC Santa Catarina, Brasil
+2 SOUR @S48@
+1 DEAT Y
+1 NOTE Pai de Jacintho José Corrêa, de mesmo nome.
+1 SOUR @S48@
+1 SOUR @S75@
+1 SOUR @S76@
+1 SOUR @S80@
+1 FAMC @F47@
+1 FAMS @F43@
+0 @I86@ INDI
+1 NAME Suzana /Antunes do Prado/
+2 GIVN Suzana
+2 SURN Antunes do Prado
+1 SEX F
+1 NAME Suzana /Antonia/
+2 TYPE aka
+2 GIVN Suzana
+2 SURN Antonia
+2 SOUR @S76@
+2 SOUR @S80@
+1 BIRT
+2 PLAC Santo Amaro do Sul, General Câmara, Rio Grande do Sul, Brasil
+2 SOUR @S75@
+1 DEAT Y
+1 SOUR @S48@
+1 SOUR @S75@
+1 SOUR @S76@
+1 SOUR @S77@
+1 SOUR @S80@
+1 FAMC @F48@
+1 FAMS @F43@
+0 @I87@ INDI
+1 NAME Manoel Paulino /de Souza/
+2 GIVN Manoel Paulino
+2 SURN de Souza
+1 SEX M
+1 DEAT Y
+1 SOUR @S48@
+1 FAMS @F44@
+0 @I88@ INDI
+1 NAME Candida /da Silva/
+2 GIVN Candida
+2 SURN da Silva
+1 SEX F
+1 DEAT Y
+1 SOUR @S48@
+1 FAMS @F44@
+0 @I168@ INDI
+1 NAME Antonio /de Souza Amador/
+2 GIVN Antonio
+2 SURN de Souza Amador
+1 SEX M
+1 BIRT
+2 PLAC Santo Amaro do Sul, General Câmara, Rio Grande do Sul, Brasil
+2 SOUR @S92@
+2 SOUR @S93@
+1 DEAT Y
+1 NOTE A árvore coletiva diz que André de Souza Amador, de outro ramo seu, era filho dele. Falta prova.
+1 SOUR @S92@
+1 SOUR @S93@
+1 FAMC @F87@
+1 FAMS @F85@
+0 @I169@ INDI
+1 NAME Leocadia Maria /de Souza/
+2 GIVN Leocadia Maria
+2 SURN de Souza
+1 SEX F
+1 BIRT
+2 PLAC Santo Amaro do Sul, General Câmara, Rio Grande do Sul, Brasil
+2 SOUR @S93@
+1 DEAT Y
+1 NOTE Em 1841 aparece como Leocadia Maria Gularte.
+1 SOUR @S92@
+1 SOUR @S93@
+1 FAMC @F88@
+1 FAMS @F85@
+0 @I170@ INDI
+1 NAME Innocencio José /da Silveira/
+2 GIVN Innocencio José
+2 SURN da Silveira
+1 SEX M
+1 BIRT
+2 PLAC Santo Amaro do Sul, General Câmara, Rio Grande do Sul, Brasil
+2 SOUR @S94@
+1 DEAT Y
+1 NOTE Ficou viúvo e em 1859 já estava casado de novo, com Anna Maria de Souza.
+1 SOUR @S92@
+1 SOUR @S94@
+1 FAMC @F89@
+1 FAMS @F86@
+0 @I171@ INDI
+1 NAME Francisca Maria /de Souza/
+2 GIVN Francisca Maria
+2 SURN de Souza
+1 SEX F
+1 BIRT
+2 PLAC Santo Amaro do Sul, General Câmara, Rio Grande do Sul, Brasil
+2 SOUR @S94@
+1 DEAT
+2 DATE BEF 15 FEB 1859
+2 SOUR @S92@
+1 NOTE Irmã de Leocadia Maria de Souza.
+1 SOUR @S92@
+1 SOUR @S94@
+1 FAMC @F88@
+1 FAMS @F86@
+0 @I180@ INDI
+1 NAME Manoel /Moreira Cesar/
+2 GIVN Manoel
+2 SURN Moreira Cesar
+1 SEX M
+1 BIRT
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S96@
+1 DEAT
+2 DATE BEF 18 APR 1865
+2 SOUR @S95@
+1 NOTE A confirmar: nenhum registro lido diz os pais da mulher de Marcos Corrêa Machado. O batismo de 1863 combina no nome, na família Moreira Cesar e na paróquia de São Jerônimo. Casou em 1798 com o nome de
+2 CONC  Manoel Moreira Mascarenhas.
+1 SOUR @S95@
+1 SOUR @S96@
+1 SOUR @S99@
+1 FAMC @F93@
+1 FAMS @F91@
+0 @I181@ INDI
+1 NAME Rosa Angelica /de Oliveira/
+2 GIVN Rosa Angelica
+2 SURN de Oliveira
+1 SEX F
+1 BIRT
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S96@
+1 DEAT
+2 DATE BEF 18 APR 1865
+2 SOUR @S95@
+1 NOTE A confirmar: nenhum registro lido diz os pais da mulher de Marcos Corrêa Machado. O batismo de 1863 combina no nome, na família Moreira Cesar e na paróquia de São Jerônimo.
+1 SOUR @S95@
+1 SOUR @S96@
+1 SOUR @S99@
+1 FAMC @F94@
+1 FAMS @F91@
+0 @I182@ INDI
+1 NAME Vicente /Ferreira de Souza/
+2 GIVN Vicente
+2 SURN Ferreira de Souza
+1 SEX M
+1 BIRT
+2 PLAC Porto Alegre, Rio Grande do Sul, Brasil
+2 SOUR @S97@
+1 DEAT Y
+1 NOTE A confirmar: nenhum registro lido diz os pais da mulher de Marcos Corrêa Machado. O batismo de 1863 combina no nome, na família Moreira Cesar e na paróquia de São Jerônimo.
+1 SOUR @S95@
+1 SOUR @S97@
+1 FAMC @F95@
+1 FAMS @F92@
+0 @I183@ INDI
+1 NAME Angelica Maria /da Conceição/
+2 GIVN Angelica Maria
+2 SURN da Conceição
+1 SEX F
+1 BIRT
+2 DATE 9 JUL 1798
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S98@
+1 DEAT Y
+1 NOTE A confirmar: nenhum registro lido diz os pais da mulher de Marcos Corrêa Machado. O batismo de 1863 combina no nome, na família Moreira Cesar e na paróquia de São Jerônimo.
+1 SOUR @S95@
+1 SOUR @S97@
+1 SOUR @S98@
+1 FAMC @F96@
+1 FAMS @F92@
+0 @I154@ INDI
+1 NAME José /de Araujo Lopes/
+2 GIVN José
+2 SURN de Araujo Lopes
+1 SEX M
+1 BIRT
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S87@
+1 DEAT Y
+1 NOTE Avô de outro José de Araujo Lopes.
+1 SOUR @S86@
+1 SOUR @S87@
+1 FAMC @F80@
+1 FAMS @F78@
+0 @I155@ INDI
+1 NAME Francisca /Lemes de Oliveira/
+2 GIVN Francisca
+2 SURN Lemes de Oliveira
+1 SEX F
+1 BIRT
+2 PLAC Taquari, Rio Grande do Sul, Brasil
+2 SOUR @S87@
+1 DEAT Y
+1 NOTE O sobrenome varia: Lemes de Oliveira em 1797, Leite de Oliveira em 1816 e Pires em outros batismos.
+1 SOUR @S86@
+1 SOUR @S87@
+1 FAMC @F81@
+1 FAMS @F78@
+0 @I156@ INDI
+1 NAME José /Alves de Souza/
+2 GIVN José
+2 SURN Alves de Souza
+1 SEX M
+1 BIRT
+2 PLAC Paranaguá, Paraná, Brasil
+2 SOUR @S89@
+1 DEAT Y
+1 NOTE O batismo de 1800 diz que era de Paranaguá; o de 1802, de Santa Catarina.
+1 SOUR @S86@
+1 SOUR @S88@
+1 SOUR @S89@
+1 SOUR @S90@
+1 FAMC @F82@
+1 FAMS @F79@
+0 @I157@ INDI
+1 NAME Luiza Maria /Dias de Siqueira/
+2 GIVN Luiza Maria
+2 SURN Dias de Siqueira
+1 SEX F
+1 BIRT
+2 PLAC Curitiba, Paraná, Brasil
+2 SOUR @S88@
+2 SOUR @S89@
+1 DEAT Y
+1 SOUR @S86@
+1 SOUR @S88@
+1 SOUR @S89@
+1 SOUR @S90@
+1 FAMC @F83@
+1 FAMS @F79@
+0 @I39@ INDI
+1 NAME Francisco /Pinheiro/
+2 GIVN Francisco
+2 SURN Pinheiro
+1 SEX M
+1 NAME Francisco Pinto /Pinheiro/
+2 TYPE aka
+2 GIVN Francisco Pinto
+2 SURN Pinheiro
+2 SOUR @S52@
+1 NAME Francisco /Pinheiro Lopes/
+2 TYPE aka
+2 GIVN Francisco
+2 SURN Pinheiro Lopes
+2 SOUR @S54@
+1 BIRT
+2 PLAC São Pedro de Runa, Torres Vedras, Lisboa, Portugal
+2 SOUR @S52@
+2 SOUR @S53@
+1 DEAT Y
+1 SOUR @S53@
+1 FAMS @F19@
+0 @I40@ INDI
+1 NAME Maria Bernarda //
+2 GIVN Maria Bernarda
+1 SEX F
+1 NAME Maria Bernarda /Gonsalves/
+2 TYPE aka
+2 GIVN Maria Bernarda
+2 SURN Gonsalves
+2 SOUR @S54@
+1 BIRT
+2 PLAC São Pedro de Runa, Torres Vedras, Lisboa, Portugal
+2 SOUR @S52@
+2 SOUR @S53@
+1 DEAT Y
+1 SOUR @S53@
+1 FAMS @F19@
+0 @I41@ INDI
+1 NAME Candido /da Silva Ramos/
+2 GIVN Candido
+2 SURN da Silva Ramos
+1 SEX M
+1 NAME Candido José /da Silva/
+2 TYPE aka
+2 GIVN Candido José
+2 SURN da Silva
+2 SOUR @S54@
+1 BIRT
+2 PLAC Porto Alegre, Rio Grande do Sul, Brasil
+2 SOUR @S52@
+2 SOUR @S53@
+1 DEAT Y
+1 SOUR @S52@
+1 SOUR @S53@
+1 FAMS @F20@
+0 @I42@ INDI
+1 NAME Rita Antonia /de Oliveira/
+2 GIVN Rita Antonia
+2 SURN de Oliveira
+1 SEX F
+1 BIRT
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S52@
+2 SOUR @S53@
+1 DEAT Y
+1 SOUR @S52@
+1 SOUR @S53@
+1 SOUR @S54@
+1 FAMS @F20@
+0 @I73@ INDI
+1 NAME Anton /Schmitt/
+2 GIVN Anton
+2 SURN Schmitt
+1 SEX M
+1 DEAT Y
+1 SOUR @S61@
+1 FAMS @F37@
+0 @I74@ INDI
+1 NAME Maria Elisabetha /Knichel/
+2 GIVN Maria Elisabetha
+2 SURN Knichel
+1 SEX F
+1 DEAT Y
+1 SOUR @S61@
+1 FAMS @F37@
+0 @I67@ INDI
+1 NAME Adam /Rambo/
+2 GIVN Adam
+2 SURN Rambo
+1 SEX M
+1 NAME Adam /Rampo/
+2 TYPE aka
+2 GIVN Adam
+2 SURN Rampo
+2 SOUR @S57@
+2 SOUR @S71@
+1 CHR
+2 DATE 17 OCT 1765
+2 PLAC Blankenrath, Zell, Renânia-Palatinado, Alemanha
+2 SOUR @S71@
+1 DEAT Y
+1 SOUR @S57@
+1 SOUR @S71@
+1 FAMC @F45@
+1 FAMS @F34@
+0 @I68@ INDI
+1 NAME Anna Catharina /Hillen/
+2 GIVN Anna Catharina
+2 SURN Hillen
+1 SEX F
+1 DEAT Y
+1 SOUR @S57@
+1 FAMS @F34@
+0 @I79@ INDI
+1 NAME Peter /Tullius/
+2 GIVN Peter
+2 SURN Tullius
+1 SEX M
+1 DEAT Y
+1 SOUR @S63@
+1 FAMS @F40@
+0 @I80@ INDI
+1 NAME Susanna /Kraemer/
+2 GIVN Susanna
+2 SURN Kraemer
+1 SEX F
+1 DEAT Y
+1 SOUR @S63@
+1 FAMS @F40@
+0 @I93@ INDI
+1 NAME Manoel /Corrêa da Cunha/
+2 GIVN Manoel
+2 SURN Corrêa da Cunha
+1 SEX M
+1 BIRT
+2 PLAC Ilha Terceira, Açores, Portugal
+2 SOUR @S76@
+1 DEAT Y
+1 SOUR @S75@
+1 SOUR @S76@
+1 SOUR @S80@
+1 FAMS @F47@
+0 @I94@ INDI
+1 NAME Joanna Antonia /de Jesus/
+2 GIVN Joanna Antonia
+2 SURN de Jesus
+1 SEX F
+1 BIRT
+2 PLAC Santo Antônio, Santa Catarina, Brasil
+2 SOUR @S76@
+1 DEAT Y
+1 NOTE O batismo de 1814 diz que era de Santo Antônio, em Santa Catarina. O de 1821 diz que o casal era das Ilhas.
+1 SOUR @S75@
+1 SOUR @S76@
+1 SOUR @S80@
+1 FAMS @F47@
+0 @I95@ INDI
+1 NAME João /Antunes do Prado/
+2 GIVN João
+2 SURN Antunes do Prado
+1 SEX M
+1 BIRT
+2 PLAC Sorocaba, São Paulo, Brasil
+2 SOUR @S77@
+1 DEAT Y
+1 NOTE Num batismo de 1814 consta como natural de Parnaíba e, no outro do mesmo mês, de Sorocaba, onde os pais casaram.
+1 SOUR @S75@
+1 SOUR @S76@
+1 SOUR @S77@
+1 SOUR @S80@
+1 FAMC @F49@
+1 FAMS @F48@
+0 @I96@ INDI
+1 NAME Maria /Pedroza/
+2 GIVN Maria
+2 SURN Pedroza
+1 SEX F
+1 BIRT
+2 PLAC Santo Amaro do Sul, General Câmara, Rio Grande do Sul, Brasil
+2 SOUR @S76@
+1 DEAT Y
+1 NOTE A árvore coletiva dá batismo em 12/11/1776 e morte em 17/3/1829. É só pista.
+1 SOUR @S75@
+1 SOUR @S76@
+1 SOUR @S77@
+1 SOUR @S80@
+1 FAMC @F50@
+1 FAMS @F48@
+0 @I172@ INDI
+1 NAME André /de Souza/
+2 GIVN André
+2 SURN de Souza
+1 SEX M
+1 DEAT Y
+1 NOTE A árvore coletiva o chama de André Reinaldo de Sousa. É só pista.
+1 SOUR @S93@
+1 FAMS @F87@
+0 @I173@ INDI
+1 NAME Francisca /de Jesus/
+2 GIVN Francisca
+2 SURN de Jesus
+1 SEX F
+1 DEAT Y
+1 SOUR @S93@
+1 FAMS @F87@
+0 @I174@ INDI
+1 NAME Evaristo /Gularte Pinto/
+2 GIVN Evaristo
+2 SURN Gularte Pinto
+1 SEX M
+1 DEAT Y
+1 SOUR @S93@
+1 SOUR @S94@
+1 FAMS @F88@
+0 @I175@ INDI
+1 NAME Antonia Maria /de Souza/
+2 GIVN Antonia Maria
+2 SURN de Souza
+1 SEX F
+1 DEAT Y
+1 SOUR @S93@
+1 SOUR @S94@
+1 FAMS @F88@
+0 @I176@ INDI
+1 NAME José /da Silveira/
+2 GIVN José
+2 SURN da Silveira
+1 SEX M
+1 DEAT
+2 DATE BEF 1 NOV 1826
+2 SOUR @S94@
+1 SOUR @S94@
+1 FAMS @F89@
+0 @I177@ INDI
+1 NAME Vicencia Maria /do Nascimento/
+2 GIVN Vicencia Maria
+2 SURN do Nascimento
+1 SEX F
+1 DEAT Y
+1 SOUR @S94@
+1 FAMS @F89@
+0 @I184@ INDI
+1 NAME João /Moreira Mascarenhas/
+2 GIVN João
+2 SURN Moreira Mascarenhas
+1 SEX M
+1 DEAT Y
+1 NOTE A confirmar: nenhum registro lido diz os pais da mulher de Marcos Corrêa Machado. O batismo de 1863 combina no nome, na família Moreira Cesar e na paróquia de São Jerônimo.
+1 SOUR @S96@
+1 FAMS @F93@
+0 @I185@ INDI
+1 NAME Luciana /Rosa/
+2 GIVN Luciana
+2 SURN Rosa
+1 SEX F
+1 DEAT Y
+1 NOTE A confirmar: nenhum registro lido diz os pais da mulher de Marcos Corrêa Machado. O batismo de 1863 combina no nome, na família Moreira Cesar e na paróquia de São Jerônimo.
+1 SOUR @S96@
+1 FAMS @F93@
+0 @I186@ INDI
+1 NAME Francisco José /de Oliveira Raposo/
+2 GIVN Francisco José
+2 SURN de Oliveira Raposo
+1 SEX M
+1 DEAT
+2 DATE BEF 3 SEP 1798
+2 SOUR @S96@
+1 NOTE A confirmar: nenhum registro lido diz os pais da mulher de Marcos Corrêa Machado. O batismo de 1863 combina no nome, na família Moreira Cesar e na paróquia de São Jerônimo.
+1 SOUR @S96@
+1 SOUR @S98@
+1 FAMS @F94@
+0 @I187@ INDI
+1 NAME Angelica Maria /de Jesus/
+2 GIVN Angelica Maria
+2 SURN de Jesus
+1 SEX F
+1 DEAT
+2 DATE BEF 3 SEP 1798
+2 SOUR @S96@
+1 NOTE A confirmar: nenhum registro lido diz os pais da mulher de Marcos Corrêa Machado. O batismo de 1863 combina no nome, na família Moreira Cesar e na paróquia de São Jerônimo.
+1 SOUR @S96@
+1 SOUR @S98@
+1 FAMS @F94@
+0 @I188@ INDI
+1 NAME Francisco /de Paula/
+2 GIVN Francisco
+2 SURN de Paula
+1 SEX M
+1 DEAT Y
+1 NOTE A confirmar: nenhum registro lido diz os pais da mulher de Marcos Corrêa Machado. O batismo de 1863 combina no nome, na família Moreira Cesar e na paróquia de São Jerônimo.
+1 SOUR @S97@
+1 FAMS @F95@
+0 @I189@ INDI
+1 NAME Francisca /Rosa/
+2 GIVN Francisca
+2 SURN Rosa
+1 SEX F
+1 DEAT Y
+1 NOTE A confirmar: nenhum registro lido diz os pais da mulher de Marcos Corrêa Machado. O batismo de 1863 combina no nome, na família Moreira Cesar e na paróquia de São Jerônimo.
+1 SOUR @S97@
+1 FAMS @F95@
+0 @I190@ INDI
+1 NAME Francisco Manoel /de Freitas/
+2 GIVN Francisco Manoel
+2 SURN de Freitas
+1 SEX M
+1 DEAT Y
+1 NOTE A confirmar: nenhum registro lido diz os pais da mulher de Marcos Corrêa Machado. O batismo de 1863 combina no nome, na família Moreira Cesar e na paróquia de São Jerônimo.
+1 SOUR @S97@
+1 SOUR @S98@
+1 FAMC @F97@
+1 FAMS @F96@
+0 @I191@ INDI
+1 NAME Anna Joaquina /da Conceição/
+2 GIVN Anna Joaquina
+2 SURN da Conceição
+1 SEX F
+1 DEAT Y
+1 NOTE A confirmar: nenhum registro lido diz os pais da mulher de Marcos Corrêa Machado. O batismo de 1863 combina no nome, na família Moreira Cesar e na paróquia de São Jerônimo.
+1 SOUR @S97@
+1 SOUR @S98@
+1 FAMC @F94@
+1 FAMS @F96@
+0 @I158@ INDI
+1 NAME Manoel /de Araujo Lopes/
+2 GIVN Manoel
+2 SURN de Araujo Lopes
+1 SEX M
+1 BIRT
+2 PLAC Ilha de São Miguel, Açores, Portugal
+2 SOUR @S87@
+1 DEAT Y
+1 SOUR @S87@
+1 FAMS @F80@
+0 @I159@ INDI
+1 NAME Maria /de Santo Antonio/
+2 GIVN Maria
+2 SURN de Santo Antonio
+1 SEX F
+1 BIRT
+2 PLAC Ilha do Pico, Açores, Portugal
+2 SOUR @S87@
+1 DEAT Y
+1 SOUR @S87@
+1 FAMS @F80@
+0 @I160@ INDI
+1 NAME Antonio /Correa/
+2 GIVN Antonio
+2 SURN Correa
+1 SEX M
+1 BIRT
+2 PLAC São Paulo, Brasil
+2 SOUR @S87@
+1 DEAT Y
+1 SOUR @S87@
+1 FAMS @F81@
+0 @I161@ INDI
+1 NAME Genoveva /Leite/
+2 GIVN Genoveva
+2 SURN Leite
+1 SEX F
+1 BIRT
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S87@
+1 DEAT Y
+1 SOUR @S87@
+1 FAMS @F81@
+0 @I162@ INDI
+1 NAME Salvador /Dias das Neves/
+2 GIVN Salvador
+2 SURN Dias das Neves
+1 SEX M
+1 BIRT
+2 PLAC Paranaguá, Paraná, Brasil
+2 SOUR @S89@
+1 DEAT Y
+1 SOUR @S89@
+1 SOUR @S90@
+1 FAMS @F82@
+0 @I163@ INDI
+1 NAME Paula /Veloza/
+2 GIVN Paula
+2 SURN Veloza
+1 SEX F
+1 BIRT
+2 PLAC Paranaguá, Paraná, Brasil
+2 SOUR @S89@
+1 DEAT Y
+1 NOTE O batismo do neto, em 1800, a chama de Paulla Alves.
+1 SOUR @S89@
+1 SOUR @S90@
+1 FAMS @F82@
+0 @I164@ INDI
+1 NAME Antonio /Dias Cortes/
+2 GIVN Antonio
+2 SURN Dias Cortes
+1 SEX M
+1 BIRT
+2 PLAC Curitiba, Paraná, Brasil
+2 SOUR @S89@
+1 DEAT Y
+1 SOUR @S89@
+1 SOUR @S90@
+1 FAMS @F83@
+0 @I165@ INDI
+1 NAME Ignes /de Chaves/
+2 GIVN Ignes
+2 SURN de Chaves
+1 SEX F
+1 BIRT
+2 PLAC Curitiba, Paraná, Brasil
+2 SOUR @S89@
+1 DEAT Y
+1 SOUR @S89@
+1 SOUR @S90@
+1 FAMS @F83@
+0 @I89@ INDI
+1 NAME Johann Mathias /Rambo/
+2 GIVN Johann Mathias
+2 SURN Rambo
+1 SEX M
+1 NAME Johann Matthias /Rampo/
+2 TYPE aka
+2 GIVN Johann Matthias
+2 SURN Rampo
+2 SOUR @S71@
+1 BIRT
+2 DATE ABT 1739
+2 NOTE Pela idade no óbito, 75 anos.
+2 SOUR @S72@
+1 DEAT
+2 DATE 20 JUN 1814
+2 SOUR @S72@
+1 BURI
+2 DATE 21 JUN 1814
+2 PLAC Blankenrath, Zell, Renânia-Palatinado, Alemanha
+2 SOUR @S72@
+1 NOTE Uma árvore do GEDBAS diz que casou em Löffelscheid em 10 de novembro de 1761 e que o pai era Heinrich Rambo. Falta conferir.
+1 SOUR @S71@
+1 SOUR @S72@
+1 FAMS @F45@
+0 @I90@ INDI
+1 NAME Catharina /Strauss/
+2 GIVN Catharina
+2 SURN Strauss
+1 SEX F
+1 NAME Catharina /Straus/
+2 TYPE aka
+2 GIVN Catharina
+2 SURN Straus
+2 SOUR @S72@
+1 DEAT Y
+1 NOTE Pode ser a Catharina batizada em Blankenrath em 24 de março de 1735 (fonte S73). A ligação ainda precisa de confirmação.
+1 SOUR @S71@
+1 SOUR @S72@
+1 SOUR @S73@
+1 FAMC @F46@
+1 FAMS @F45@
+0 @I97@ INDI
+1 NAME Manoel /de Chaves da Silva/
+2 GIVN Manoel
+2 SURN de Chaves da Silva
+1 SEX M
+1 BIRT
+2 PLAC Itu, São Paulo, Brasil
+2 SOUR @S78@
+1 DEAT Y
+1 NOTE Também aparece como Manoel de Chaves e Silva.
+1 SOUR @S77@
+1 SOUR @S78@
+1 FAMC @F51@
+1 FAMS @F49@
+0 @I98@ INDI
+1 NAME Antonia /Leme Barboza/
+2 GIVN Antonia
+2 SURN Leme Barboza
+1 SEX F
+1 BIRT
+2 PLAC Sorocaba, São Paulo, Brasil
+2 SOUR @S78@
+1 DEAT Y
+1 NOTE A árvore coletiva dá batismo em 4/6/1740. É só pista.
+1 SOUR @S77@
+1 SOUR @S78@
+1 FAMC @F52@
+1 FAMS @F49@
+0 @I99@ INDI
+1 NAME Antonio /Machado de Azevedo/
+2 GIVN Antonio
+2 SURN Machado de Azevedo
+1 SEX M
+1 BIRT
+2 PLAC Açores, Portugal
+2 SOUR @S79@
+1 DEAT Y
+1 NOTE O casamento de 1763 diz que era da ilha de São Jorge; o batismo do neto, em 1814, diz São Miguel.
+1 SOUR @S77@
+1 SOUR @S79@
+1 FAMS @F50@
+0 @I100@ INDI
+1 NAME Anna /Pedroza de Moraes/
+2 GIVN Anna
+2 SURN Pedroza de Moraes
+1 SEX F
+1 BIRT
+2 PLAC Pindamonhangaba, São Paulo, Brasil
+2 SOUR @S79@
+1 DEAT Y
+1 NOTE O casamento de 1763 diz que era "do gentio da terra", expressão usada para origem indígena. O batismo do neto, em 1814, diz que era de Minas.
+1 SOUR @S77@
+1 SOUR @S79@
+1 FAMS @F50@
+0 @I192@ INDI
+1 NAME Manoel /da Cunha Freitas/
+2 GIVN Manoel
+2 SURN da Cunha Freitas
+1 SEX M
+1 DEAT Y
+1 NOTE A confirmar: nenhum registro lido diz os pais da mulher de Marcos Corrêa Machado. O batismo de 1863 combina no nome, na família Moreira Cesar e na paróquia de São Jerônimo.
+1 SOUR @S98@
+1 FAMS @F97@
+0 @I193@ INDI
+1 NAME Maria /da Conceição/
+2 GIVN Maria
+2 SURN da Conceição
+1 SEX F
+1 DEAT Y
+1 NOTE A confirmar: nenhum registro lido diz os pais da mulher de Marcos Corrêa Machado. O batismo de 1863 combina no nome, na família Moreira Cesar e na paróquia de São Jerônimo.
+1 SOUR @S98@
+1 FAMS @F97@
+0 @I91@ INDI
+1 NAME Johann /Strauss/
+2 GIVN Johann
+2 SURN Strauss
+1 SEX M
+1 NAME Joes /Straus/
+2 TYPE aka
+2 GIVN Joes
+2 SURN Straus
+2 SOUR @S74@
+1 DEAT Y
+1 SOUR @S73@
+1 SOUR @S74@
+1 FAMS @F46@
+0 @I92@ INDI
+1 NAME Maria Joanna /Heup/
+2 GIVN Maria Joanna
+2 SURN Heup
+1 SEX F
+1 DEAT Y
+1 SOUR @S73@
+1 SOUR @S74@
+1 FAMS @F46@
+0 @I101@ INDI
+1 NAME Manoel /do Prado/
+2 GIVN Manoel
+2 SURN do Prado
+1 SEX M
+1 BIRT
+2 PLAC Itu, São Paulo, Brasil
+2 SOUR @S78@
+1 DEAT Y
+1 SOUR @S78@
+1 FAMS @F51@
+0 @I102@ INDI
+1 NAME Florencia /Gonçalves/
+2 GIVN Florencia
+2 SURN Gonçalves
+1 SEX F
+1 BIRT
+2 PLAC Itu, São Paulo, Brasil
+2 SOUR @S78@
+1 DEAT
+2 DATE BEF 1762
+2 SOUR @S78@
+1 SOUR @S78@
+1 FAMS @F51@
+0 @I103@ INDI
+1 NAME Antonio /Antunes Paes/
+2 GIVN Antonio
+2 SURN Antunes Paes
+1 SEX M
+1 BIRT
+2 DATE ABT 1717
+2 PLAC Sorocaba, São Paulo, Brasil
+2 SOUR @S82@
+1 DEAT Y
+1 NOTE O casamento da filha, em 1762, chama o pai dele de João. O casamento dele próprio, em 1737, diz Antonio Antunes Maciel, e o livro de Silva Leme concorda.
+1 SOUR @S78@
+1 SOUR @S81@
+1 SOUR @S82@
+1 FAMC @F53@
+1 FAMS @F52@
+0 @I104@ INDI
+1 NAME Jozefa /de Oliveira Leme/
+2 GIVN Jozefa
+2 SURN de Oliveira Leme
+1 SEX F
+1 BIRT
+2 PLAC Sorocaba, São Paulo, Brasil
+2 SOUR @S78@
+1 DEAT Y
+1 SOUR @S78@
+1 SOUR @S81@
+1 SOUR @S82@
+1 FAMC @F54@
+1 FAMS @F52@
+0 @I105@ INDI
+1 NAME Antonio /Antunes Maciel/
+2 GIVN Antonio
+2 SURN Antunes Maciel
+1 SEX M
+1 BIRT
+2 PLAC Sorocaba, São Paulo, Brasil
+2 SOUR @S81@
+1 DEAT
+2 DATE ABT 1745
+2 PLAC Sorocaba, São Paulo, Brasil
+2 SOUR @S82@
+1 NOTE Silva Leme diz que foi coronel e esteve com o irmão João na descoberta das minas de Cuiabá, em 1718.
+1 SOUR @S81@
+1 SOUR @S82@
+1 FAMC @F55@
+1 FAMS @F53@
+0 @I106@ INDI
+1 NAME Maria /Paes Domingues/
+2 GIVN Maria
+2 SURN Paes Domingues
+1 SEX F
+1 BIRT
+2 PLAC Sorocaba, São Paulo, Brasil
+2 SOUR @S81@
+1 DEAT Y
+1 NOTE No casamento do filho aparece só como Maria Pais.
+1 SOUR @S78@
+1 SOUR @S81@
+1 SOUR @S82@
+1 FAMC @F56@
+1 FAMS @F53@
+0 @I107@ INDI
+1 NAME João /Lourenço Corim/
+2 GIVN João
+2 SURN Lourenço Corim
+1 SEX M
+1 BIRT
+2 PLAC Itu, São Paulo, Brasil
+2 SOUR @S78@
+1 DEAT Y
+1 SOUR @S78@
+1 SOUR @S81@
+1 SOUR @S82@
+1 FAMC @F57@
+1 FAMS @F54@
+0 @I108@ INDI
+1 NAME Maria /de Jesus/
+2 GIVN Maria
+2 SURN de Jesus
+1 SEX F
+1 BIRT
+2 PLAC Itu, São Paulo, Brasil
+2 SOUR @S78@
+1 DEAT Y
+1 SOUR @S78@
+1 SOUR @S81@
+1 SOUR @S82@
+1 FAMC @F58@
+1 FAMS @F54@
+0 @I109@ INDI
+1 NAME João /Antunes Maciel/
+2 GIVN João
+2 SURN Antunes Maciel
+1 SEX M
+1 BIRT
+2 DATE 1642
+2 PLAC São Paulo, Brasil
+2 SOUR @S82@
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 FAMC @F59@
+1 FAMS @F55@
+0 @I110@ INDI
+1 NAME Joanna /Garcia/
+2 GIVN Joanna
+2 SURN Garcia
+1 SEX F
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 FAMC @F60@
+1 FAMS @F55@
+0 @I111@ INDI
+1 NAME Braz /Mendes Paes/
+2 GIVN Braz
+2 SURN Mendes Paes
+1 SEX M
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 FAMS @F56@
+0 @I112@ INDI
+1 NAME Maria /Moreira Cabral/
+2 GIVN Maria
+2 SURN Moreira Cabral
+1 SEX F
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 FAMS @F56@
+0 @I113@ INDI
+1 NAME Sebastião /Sutil de Oliveira/
+2 GIVN Sebastião
+2 SURN Sutil de Oliveira
+1 SEX M
+1 DEAT
+2 DATE 1708
+2 PLAC Sorocaba, São Paulo, Brasil
+2 SOUR @S82@
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 FAMC @F61@
+1 FAMS @F57@
+0 @I114@ INDI
+1 NAME Luiza /Corim/
+2 GIVN Luiza
+2 SURN Corim
+1 SEX F
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 FAMC @F62@
+1 FAMS @F57@
+0 @I115@ INDI
+1 NAME Thomaz /Mendes Barbosa/
+2 GIVN Thomaz
+2 SURN Mendes Barbosa
+1 SEX M
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 FAMS @F58@
+0 @I116@ INDI
+1 NAME Lucrecia /Pedroso/
+2 GIVN Lucrecia
+2 SURN Pedroso
+1 SEX F
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 FAMS @F58@
+0 @I117@ INDI
+1 NAME Gabriel /Antunes Maciel/
+2 GIVN Gabriel
+2 SURN Antunes Maciel
+1 SEX M
+1 DEAT
+2 DATE 1649
+2 PLAC São Paulo, São Paulo, Brasil
+2 SOUR @S82@
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 FAMS @F59@
+0 @I118@ INDI
+1 NAME Mecia /Cardoso/
+2 GIVN Mecia
+2 SURN Cardoso
+1 SEX F
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 FAMC @F63@
+1 FAMS @F59@
+0 @I119@ INDI
+1 NAME Miguel /Garcia Carrasco/
+2 GIVN Miguel
+2 SURN Garcia Carrasco
+1 SEX M
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 FAMC @F64@
+1 FAMS @F60@
+0 @I120@ INDI
+1 NAME Anna /Barbosa/
+2 GIVN Anna
+2 SURN Barbosa
+1 SEX F
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 FAMC @F65@
+1 FAMS @F60@
+0 @I121@ INDI
+1 NAME João /Sutil de Oliveira/
+2 GIVN João
+2 SURN Sutil de Oliveira
+1 SEX M
+1 BIRT
+2 DATE ABT 1619
+2 SOUR @S83@
+1 DEAT
+2 DATE 1652
+2 SOUR @S82@
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido. Morreu junto com a mulher num ataque de índios Guarulhos.
+1 SOUR @S82@
+1 SOUR @S83@
+1 FAMC @F66@
+1 FAMS @F61@
+0 @I122@ INDI
+1 NAME Maria /Ribeiro/
+2 GIVN Maria
+2 SURN Ribeiro
+1 SEX F
+1 DEAT
+2 DATE 1652
+2 SOUR @S82@
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 SOUR @S83@
+1 FAMC @F67@
+1 FAMS @F61@
+0 @I123@ INDI
+1 NAME João /Lourenço Corim/
+2 GIVN João
+2 SURN Lourenço Corim
+1 SEX M
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 FAMS @F62@
+0 @I124@ INDI
+1 NAME Antonia /Ribeiro/
+2 GIVN Antonia
+2 SURN Ribeiro
+1 SEX F
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 FAMS @F62@
+0 @I125@ INDI
+1 NAME Antonio /Lourenço/
+2 GIVN Antonio
+2 SURN Lourenço
+1 SEX M
+1 BIRT
+2 DATE 1584
+2 SOUR @S83@
+1 DEAT
+2 DATE 1658
+2 PLAC São Paulo, São Paulo, Brasil
+2 SOUR @S82@
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 SOUR @S83@
+1 FAMC @F70@
+1 FAMS @F63@
+0 @I126@ INDI
+1 NAME Izabel /Cardoso/
+2 GIVN Izabel
+2 SURN Cardoso
+1 SEX F
+1 DEAT
+2 DATE 1661
+2 SOUR @S82@
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 SOUR @S83@
+1 FAMC @F69@
+1 FAMS @F63@
+0 @I127@ INDI
+1 NAME Miguel /Garcia Carrasco/
+2 GIVN Miguel
+2 SURN Garcia Carrasco
+1 SEX M
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 FAMS @F64@
+0 @I128@ INDI
+1 NAME Margarida /Fernandes/
+2 GIVN Margarida
+2 SURN Fernandes
+1 SEX F
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 FAMS @F64@
+0 @I129@ INDI
+1 NAME Domingos /Barbosa/
+2 GIVN Domingos
+2 SURN Barbosa
+1 SEX M
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 FAMS @F65@
+0 @I130@ INDI
+1 NAME Maria /Rodrigues/
+2 GIVN Maria
+2 SURN Rodrigues
+1 SEX F
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 FAMS @F65@
+0 @I131@ INDI
+1 NAME Francisco /Sutil de Oliveira/
+2 GIVN Francisco
+2 SURN Sutil de Oliveira
+1 SEX M
+1 BIRT
+2 DATE 1582
+2 PLAC Portugal
+2 SOUR @S83@
+1 DEAT
+2 DATE 1662
+2 SOUR @S82@
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 SOUR @S83@
+1 FAMC @F76@
+1 FAMS @F66@
+0 @I132@ INDI
+1 NAME Izabel /da Costa/
+2 GIVN Izabel
+2 SURN da Costa
+1 SEX F
+1 BIRT
+2 DATE ABT 1601
+2 SOUR @S83@
+1 DEAT
+2 DATE 1690
+2 PLAC São Paulo, São Paulo, Brasil
+2 SOUR @S82@
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 SOUR @S83@
+1 FAMC @F68@
+1 FAMS @F66@
+0 @I133@ INDI
+1 NAME Francisco /Bicudo de Siqueira/
+2 GIVN Francisco
+2 SURN Bicudo de Siqueira
+1 SEX M
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 FAMS @F67@
+0 @I134@ INDI
+1 NAME Maria /Ribeiro/
+2 GIVN Maria
+2 SURN Ribeiro
+1 SEX F
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 FAMS @F67@
+0 @I139@ INDI
+1 NAME Domingos /Luiz/
+2 GIVN Domingos
+2 SURN Luiz
+1 SEX M
+1 BIRT
+2 DATE ABT 1540
+2 PLAC Portugal
+2 SOUR @S83@
+1 DEAT
+2 DATE 1615
+2 PLAC São Paulo, São Paulo, Brasil
+2 SOUR @S82@
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido. Era chamado de o Carvoeiro, por ser da freguesia de Santa Maria da Carvoeira. Fundou a capela de N
+2 CONC ossa Senhora da Luz, em São Paulo.
+1 SOUR @S82@
+1 SOUR @S83@
+1 FAMC @F71@
+1 FAMS @F70@
+0 @I140@ INDI
+1 NAME Anna /Camacho/
+2 GIVN Anna
+2 SURN Camacho
+1 SEX F
+1 BIRT
+2 DATE ABT 1550
+2 SOUR @S83@
+1 DEAT
+2 DATE 1613
+2 PLAC São Paulo, São Paulo, Brasil
+2 SOUR @S82@
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 SOUR @S83@
+1 FAMC @F72@
+1 FAMS @F70@
+0 @I137@ INDI
+1 NAME Gaspar /Vaz Guedes/
+2 GIVN Gaspar
+2 SURN Vaz Guedes
+1 SEX M
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 SOUR @S83@
+1 FAMS @F69@
+0 @I138@ INDI
+1 NAME Francisca /Cardoso/
+2 GIVN Francisca
+2 SURN Cardoso
+1 SEX F
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 SOUR @S83@
+1 FAMS @F69@
+0 @I150@ INDI
+1 NAME Francisco /Sutil/
+2 GIVN Francisco
+2 SURN Sutil
+1 SEX M
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 FAMS @F76@
+0 @I151@ INDI
+1 NAME Guiomar /de Oliveira/
+2 GIVN Guiomar
+2 SURN de Oliveira
+1 SEX F
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 FAMS @F76@
+0 @I135@ INDI
+1 NAME João /da Costa Lima/
+2 GIVN João
+2 SURN da Costa Lima
+1 SEX M
+1 DEAT
+2 DATE 1639
+2 SOUR @S82@
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 SOUR @S83@
+1 FAMS @F68@
+0 @I136@ INDI
+1 NAME Ignez /Camacho/
+2 GIVN Ignez
+2 SURN Camacho
+1 SEX F
+1 BIRT
+2 DATE ABT 1567
+2 SOUR @S83@
+1 DEAT
+2 DATE 1623
+2 PLAC São Paulo, São Paulo, Brasil
+2 SOUR @S82@
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 SOUR @S83@
+1 FAMC @F70@
+1 FAMS @F68@
+0 @I141@ INDI
+1 NAME Lourenço /Luiz/
+2 GIVN Lourenço
+2 SURN Luiz
+1 SEX M
+1 BIRT
+2 PLAC Portugal
+2 SOUR @S82@
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 SOUR @S83@
+1 FAMS @F71@
+0 @I142@ INDI
+1 NAME Leonor /Domingues/
+2 GIVN Leonor
+2 SURN Domingues
+1 SEX F
+1 BIRT
+2 PLAC Portugal
+2 SOUR @S82@
+1 DEAT Y
+1 NOTE Vem da Genealogia Paulistana, livro de Silva Leme (fonte S82). O registro original não foi conferido.
+1 SOUR @S82@
+1 SOUR @S83@
+1 FAMS @F71@
+0 @I143@ INDI
+1 NAME Jeronimo /Dias Cortes/
+2 GIVN Jeronimo
+2 SURN Dias Cortes
+1 SEX M
+1 DEAT Y
+1 NOTE A confirmar: Silva Leme tirou este trecho de um apontamento antigo do padre Guilherme Pompeu. Um estudo recente da ASBRAP (fonte S84) trata a ligação como incerta.
+1 SOUR @S82@
+1 SOUR @S84@
+1 FAMS @F72@
+0 @I144@ INDI
+1 NAME /Camacho/
+2 SURN Camacho
+1 SEX F
+1 DEAT Y
+1 NOTE A confirmar: Silva Leme tirou este trecho de um apontamento antigo do padre Guilherme Pompeu. Um estudo recente da ASBRAP (fonte S84) trata a ligação como incerta. O prenome não é conhecido.
+1 SOUR @S82@
+1 SOUR @S84@
+1 FAMC @F73@
+1 FAMS @F72@
+0 @I145@ INDI
+1 NAME Bartholomeu /Camacho/
+2 GIVN Bartholomeu
+2 SURN Camacho
+1 SEX M
+1 DEAT Y
+1 NOTE A confirmar: Silva Leme tirou este trecho de um apontamento antigo do padre Guilherme Pompeu. Um estudo recente da ASBRAP (fonte S84) trata a ligação como incerta.
+1 SOUR @S82@
+1 SOUR @S84@
+1 FAMS @F73@
+0 @I146@ INDI
+1 NAME Catharina /Ramalho/
+2 GIVN Catharina
+2 SURN Ramalho
+1 SEX F
+1 DEAT Y
+1 NOTE A confirmar: Silva Leme tirou este trecho de um apontamento antigo do padre Guilherme Pompeu. Um estudo recente da ASBRAP (fonte S84) trata a ligação como incerta.
+1 SOUR @S82@
+1 FAMC @F74@
+1 FAMS @F73@
+0 @I147@ INDI
+1 NAME João /Ramalho/
+2 GIVN João
+2 SURN Ramalho
+1 SEX M
+1 BIRT
+2 PLAC Portugal
+2 SOUR @S82@
+1 DEAT Y
+1 NOTE A confirmar: Silva Leme tirou este trecho de um apontamento antigo do padre Guilherme Pompeu. Um estudo recente da ASBRAP (fonte S84) trata a ligação como incerta. É o português que vivia entre os índ
+2 CONC ios antes da fundação de São Paulo.
+1 SOUR @S82@
+1 FAMS @F74@
+0 @I148@ INDI
+1 NAME Izabel /Dias/
+2 GIVN Izabel
+2 SURN Dias
+1 SEX F
+1 DEAT Y
+1 NOTE A confirmar: Silva Leme tirou este trecho de um apontamento antigo do padre Guilherme Pompeu. Um estudo recente da ASBRAP (fonte S84) trata a ligação como incerta. É a índia também chamada de Bartira.
+1 SOUR @S82@
+1 FAMC @F75@
+1 FAMS @F74@
+0 @I149@ INDI
+1 NAME Tibiriçá //
+2 GIVN Tibiriçá
+1 SEX M
+1 DEAT Y
+1 NOTE A confirmar: Silva Leme tirou este trecho de um apontamento antigo do padre Guilherme Pompeu. Um estudo recente da ASBRAP (fonte S84) trata a ligação como incerta. Foi chefe indígena em Piratininga, o
+2 CONC nde nasceu São Paulo.
+1 SOUR @S82@
+1 FAMS @F75@
+0 @F74@ FAM
+1 HUSB @I147@
+1 WIFE @I148@
+1 CHIL @I146@
+0 @F35@ FAM
+1 HUSB @I69@
+1 WIFE @I70@
+1 CHIL @I46@
+1 MARR
+2 DATE 5 JUN 1823
+2 PLAC Dörrebach, Kreuznach, Renânia-Palatinado, Alemanha
+2 SOUR @S59@
+1 NOTE A confirmar: o casamento da filha, em 1857, chama os pais de João Antonio e Maria Becker; o casal de Dörrebach é Johannes Becker e Anna Maria Jung.
+0 @F11@ FAM
+1 HUSB @I23@
+1 WIFE @I24@
+1 CHIL @I15@
+0 @F47@ FAM
+1 HUSB @I93@
+1 WIFE @I94@
+1 CHIL @I85@
+0 @F34@ FAM
+1 HUSB @I67@
+1 WIFE @I68@
+1 CHIL @I55@
+0 @F96@ FAM
+1 HUSB @I190@
+1 WIFE @I191@
+1 CHIL @I183@
+0 @F61@ FAM
+1 HUSB @I121@
+1 WIFE @I122@
+1 CHIL @I113@
+1 MARR
+2 DATE 1647
+2 SOUR @S82@
+0 @F51@ FAM
+1 HUSB @I101@
+1 WIFE @I102@
+1 CHIL @I97@
+0 @F40@ FAM
+1 HUSB @I79@
+1 WIFE @I80@
+1 CHIL @I78@
+1 NOTE A confirmar: o registro alemão existe, mas a ligação com esta família vem da árvore coletiva do FamilySearch.
+0 @F57@ FAM
+1 HUSB @I113@
+1 WIFE @I114@
+1 CHIL @I107@
+0 @F66@ FAM
+1 HUSB @I131@
+1 WIFE @I132@
+1 CHIL @I121@
+0 @F9@ FAM
+1 HUSB @I17@
+1 WIFE @I18@
+1 CHIL @I5@
+1 MARR
+2 DATE 5 JUN 1923
+2 PLAC Iraí, Rio Grande do Sul, Brasil
+2 SOUR @S15@
+0 @F60@ FAM
+1 HUSB @I119@
+1 WIFE @I120@
+1 CHIL @I110@
+0 @F71@ FAM
+1 HUSB @I141@
+1 WIFE @I142@
+1 CHIL @I139@
+0 @F17@ FAM
+1 HUSB @I35@
+1 WIFE @I36@
+1 CHIL @I31@
+0 @F94@ FAM
+1 HUSB @I186@
+1 WIFE @I187@
+1 CHIL @I181@
+1 CHIL @I191@
+0 @F86@ FAM
+1 HUSB @I170@
+1 WIFE @I171@
+1 CHIL @I167@
+1 MARR
+2 DATE 1 NOV 1826
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S94@
+0 @F30@ FAM
+1 WIFE @I60@
+1 CHIL @I58@
+1 NOTE Pai não declarado.
+0 @F33@ FAM
+1 HUSB @I65@
+1 WIFE @I66@
+1 CHIL @I14@
+0 @F53@ FAM
+1 HUSB @I105@
+1 WIFE @I106@
+1 CHIL @I103@
+1 MARR
+2 DATE 1711
+2 PLAC Sorocaba, São Paulo, Brasil
+2 SOUR @S82@
+0 @F83@ FAM
+1 HUSB @I164@
+1 WIFE @I165@
+1 CHIL @I157@
+0 @F55@ FAM
+1 HUSB @I109@
+1 WIFE @I110@
+1 CHIL @I105@
+0 @F43@ FAM
+1 HUSB @I85@
+1 WIFE @I86@
+1 CHIL @I81@
+1 MARR
+2 DATE 6 JUL 1808
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S75@
+0 @F80@ FAM
+1 HUSB @I158@
+1 WIFE @I159@
+1 CHIL @I154@
+0 @F15@ FAM
+1 HUSB @I31@
+1 WIFE @I32@
+1 CHIL @I29@
+1 MARR
+2 DATE 3 SEP 1856
+2 PLAC São Jerônimo, Rio Grande do Sul, Brasil
+2 SOUR @S51@
+0 @F3@ FAM
+1 HUSB @I10@
+1 WIFE @I3@
+1 CHIL @I7@
+0 @F65@ FAM
+1 HUSB @I129@
+1 WIFE @I130@
+1 CHIL @I120@
+0 @F36@ FAM
+1 HUSB @I71@
+1 WIFE @I72@
+1 CHIL @I45@
+0 @F25@ FAM
+1 HUSB @I51@
+1 WIFE @I52@
+1 CHIL @I50@
+0 @F42@ FAM
+1 HUSB @I83@
+1 WIFE @I84@
+1 CHIL @I61@
+1 NOTE Não eram casados: o registro diz filho ou filha natural.
+0 @F50@ FAM
+1 HUSB @I99@
+1 WIFE @I100@
+1 CHIL @I96@
+1 MARR
+2 DATE 22 SEP 1763
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S79@
+0 @F20@ FAM
+1 HUSB @I41@
+1 WIFE @I42@
+1 CHIL @I36@
+0 @F89@ FAM
+1 HUSB @I176@
+1 WIFE @I177@
+1 CHIL @I170@
+0 @F52@ FAM
+1 HUSB @I103@
+1 WIFE @I104@
+1 CHIL @I98@
+1 MARR
+2 DATE 23 MAY 1737
+2 PLAC Sorocaba, São Paulo, Brasil
+2 SOUR @S81@
+0 @F12@ FAM
+1 HUSB @I25@
+1 WIFE @I26@
+1 CHIL @I23@
+0 @F44@ FAM
+1 HUSB @I87@
+1 WIFE @I88@
+1 CHIL @I82@
+0 @F91@ FAM
+1 HUSB @I180@
+1 WIFE @I181@
+1 CHIL @I178@
+1 MARR
+2 DATE 3 SEP 1798
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S96@
+0 @F4@ FAM
+1 HUSB @I4@
+1 WIFE @I5@
+1 CHIL @I1@
+0 @F82@ FAM
+1 HUSB @I162@
+1 WIFE @I163@
+1 CHIL @I156@
+0 @F54@ FAM
+1 HUSB @I107@
+1 WIFE @I108@
+1 CHIL @I104@
+0 @F92@ FAM
+1 HUSB @I182@
+1 WIFE @I183@
+1 CHIL @I179@
+1 MARR
+2 DATE 30 JUL 1815
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S97@
+0 @F29@ FAM
+1 WIFE @I59@
+1 CHIL @I57@
+1 NOTE Pai não declarado.
+0 @F58@ FAM
+1 HUSB @I115@
+1 WIFE @I116@
+1 CHIL @I108@
+0 @F87@ FAM
+1 HUSB @I172@
+1 WIFE @I173@
+1 CHIL @I168@
+0 @F97@ FAM
+1 HUSB @I192@
+1 WIFE @I193@
+1 CHIL @I190@
+0 @F63@ FAM
+1 HUSB @I125@
+1 WIFE @I126@
+1 CHIL @I118@
+0 @F69@ FAM
+1 HUSB @I137@
+1 WIFE @I138@
+1 CHIL @I126@
+0 @F68@ FAM
+1 HUSB @I135@
+1 WIFE @I136@
+1 CHIL @I132@
+0 @F13@ FAM
+1 HUSB @I27@
+1 WIFE @I28@
+1 CHIL @I24@
+1 MARR
+2 DATE 10 OCT 1855
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 NOTE Ela era viúva de João José Gomes. Casaram com dispensa por serem primos.
+2 SOUR @S85@
+0 @F85@ FAM
+1 HUSB @I168@
+1 WIFE @I169@
+1 CHIL @I166@
+0 @F21@ FAM
+1 HUSB @I43@
+1 WIFE @I44@
+1 CHIL @I17@
+1 MARR
+2 DATE 15 AUG 1891
+2 PLAC Harmonia, Montenegro, Rio Grande do Sul, Brasil
+2 NOTE Casamento religioso.
+2 SOUR @S25@
+1 MARR
+2 DATE 5 SEP 1891
+2 PLAC Harmonia, Montenegro, Rio Grande do Sul, Brasil
+2 NOTE Casamento civil.
+2 SOUR @S26@
+0 @F76@ FAM
+1 HUSB @I150@
+1 WIFE @I151@
+1 CHIL @I131@
+0 @F8@ FAM
+1 HUSB @I15@
+1 WIFE @I16@
+1 CHIL @I4@
+1 MARR
+2 DATE 5 JUL 1913
+2 PLAC Passo Raso, Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S13@
+0 @F27@ FAM
+1 HUSB @I55@
+1 WIFE @I56@
+1 CHIL @I48@
+0 @F6@ FAM
+1 HUSB @I11@
+1 WIFE @I12@
+1 CHIL @I10@
+1 MARR
+2 DATE 25 APR 1908
+2 PLAC Barão do Triunfo, São Jerônimo, Rio Grande do Sul, Brasil
+2 SOUR @S41@
+0 @F95@ FAM
+1 HUSB @I188@
+1 WIFE @I189@
+1 CHIL @I182@
+0 @F24@ FAM
+1 HUSB @I49@
+1 WIFE @I50@
+1 CHIL @I18@
+1 MARR
+2 DATE 22 JUN 1901
+2 PLAC Harmonia, Montenegro, Rio Grande do Sul, Brasil
+2 SOUR @S30@
+0 @F59@ FAM
+1 HUSB @I117@
+1 WIFE @I118@
+1 CHIL @I109@
+0 @F46@ FAM
+1 HUSB @I91@
+1 WIFE @I92@
+1 CHIL @I90@
+1 MARR
+2 DATE 25 APR 1727
+2 PLAC Kastellaun, Simmern, Renânia-Palatinado, Alemanha
+2 SOUR @S74@
+1 NOTE A confirmar: o casal teve duas filhas de nome parecido em Blankenrath, Catharina (1735) e Maria Catharina (1737), e nenhum registro lido diz os pais da mulher de Mathias Rambo.
+0 @F37@ FAM
+1 HUSB @I73@
+1 WIFE @I74@
+1 CHIL @I71@
+1 NOTE A confirmar: o batismo de 1794 em Birkenfeld combina no nome e no lugar, mas nenhum documento brasileiro lido cita estes pais.
+0 @F7@ FAM
+1 HUSB @I13@
+1 WIFE @I14@
+1 CHIL @I3@
+1 MARR
+2 DATE 6 DEC 1920
+2 PLAC Barão do Triunfo, São Jerônimo, Rio Grande do Sul, Brasil
+2 SOUR @S11@
+0 @F56@ FAM
+1 HUSB @I111@
+1 WIFE @I112@
+1 CHIL @I106@
+0 @F41@ FAM
+1 HUSB @I81@
+1 WIFE @I82@
+1 CHIL @I62@
+1 NOTE Não eram casados: o registro diz filho ou filha natural.
+0 @F1@ FAM
+1 HUSB @I1@
+1 WIFE @I7@
+1 CHIL @I8@
+0 @F93@ FAM
+1 HUSB @I184@
+1 WIFE @I185@
+1 CHIL @I180@
+0 @F77@ FAM
+1 HUSB @I152@
+1 WIFE @I153@
+1 CHIL @I27@
+1 MARR
+2 DATE 18 JUN 1816
+2 PLAC Triunfo, Rio Grande do Sul, Brasil
+2 SOUR @S86@
+0 @F18@ FAM
+1 HUSB @I37@
+1 WIFE @I38@
+1 CHIL @I32@
+0 @F49@ FAM
+1 HUSB @I97@
+1 WIFE @I98@
+1 CHIL @I95@
+1 MARR
+2 DATE 14 APR 1762
+2 PLAC Sorocaba, São Paulo, Brasil
+2 SOUR @S78@
+0 @F84@ FAM
+1 HUSB @I166@
+1 WIFE @I167@
+1 CHIL @I63@
+0 @F81@ FAM
+1 HUSB @I160@
+1 WIFE @I161@
+1 CHIL @I155@
+0 @F23@ FAM
+1 HUSB @I47@
+1 WIFE @I48@
+1 CHIL @I44@
+1 CHIL @I49@
+1 MARR
+2 DATE 3 AUG 1859
+2 PLAC São José do Hortêncio, Rio Grande do Sul, Brasil
+2 SOUR @S34@
+0 @F88@ FAM
+1 HUSB @I174@
+1 WIFE @I175@
+1 CHIL @I169@
+1 CHIL @I171@
+0 @F79@ FAM
+1 HUSB @I156@
+1 WIFE @I157@
+1 CHIL @I153@
+1 MARR
+2 DATE 24 MAY 1785
+2 PLAC Lapa, Paraná, Brasil
+2 SOUR @S90@
+0 @F31@ FAM
+1 HUSB @I61@
+1 WIFE @I62@
+1 CHIL @I12@
+1 MARR
+2 DATE 3 AUG 1875
+2 PLAC São Jerônimo, Rio Grande do Sul, Brasil
+2 SOUR @S69@
+0 @F26@ FAM
+1 HUSB @I53@
+1 WIFE @I54@
+1 CHIL @I47@
+0 @F16@ FAM
+1 HUSB @I33@
+1 WIFE @I34@
+1 CHIL @I30@
+0 @F22@ FAM
+1 HUSB @I45@
+1 WIFE @I46@
+1 CHIL @I43@
+1 MARR
+2 DATE 8 AUG 1857
+2 PLAC São Leopoldo, Rio Grande do Sul, Brasil
+2 SOUR @S64@
+0 @F73@ FAM
+1 HUSB @I145@
+1 WIFE @I146@
+1 CHIL @I144@
+0 @F78@ FAM
+1 HUSB @I154@
+1 WIFE @I155@
+1 CHIL @I152@
+0 @F48@ FAM
+1 HUSB @I95@
+1 WIFE @I96@
+1 CHIL @I86@
+0 @F72@ FAM
+1 HUSB @I143@
+1 WIFE @I144@
+1 CHIL @I140@
+0 @F75@ FAM
+1 HUSB @I149@
+1 CHIL @I148@
+0 @F70@ FAM
+1 HUSB @I139@
+1 WIFE @I140@
+1 CHIL @I125@
+1 CHIL @I136@
+0 @F32@ FAM
+1 HUSB @I63@
+1 WIFE @I64@
+1 CHIL @I13@
+0 @F64@ FAM
+1 HUSB @I127@
+1 WIFE @I128@
+1 CHIL @I119@
+0 @F67@ FAM
+1 HUSB @I133@
+1 WIFE @I134@
+1 CHIL @I122@
+0 @F90@ FAM
+1 HUSB @I178@
+1 WIFE @I179@
+1 CHIL @I66@
+0 @F62@ FAM
+1 HUSB @I123@
+1 WIFE @I124@
+1 CHIL @I114@
+0 @F45@ FAM
+1 HUSB @I89@
+1 WIFE @I90@
+1 CHIL @I67@
+0 @F38@ FAM
+1 HUSB @I75@
+1 WIFE @I76@
+1 CHIL @I51@
+0 @F28@ FAM
+1 HUSB @I57@
+1 WIFE @I58@
+1 CHIL @I11@
+1 MARR
+2 DATE BEF 1886
+2 PLAC São Jerônimo, Rio Grande do Sul, Brasil
+2 NOTE Casados na igreja de São Jerônimo; data não informada.
+2 SOUR @S55@
+0 @F19@ FAM
+1 HUSB @I39@
+1 WIFE @I40@
+1 CHIL @I35@
+0 @F14@ FAM
+1 HUSB @I29@
+1 WIFE @I30@
+1 CHIL @I16@
+1 NOTE Não eram casados em 1899: o batismo diz filha natural.
+0 @F39@ FAM
+1 HUSB @I77@
+1 WIFE @I78@
+1 CHIL @I52@
+0 @S11@ SOUR
+1 TITL Casamento de Amaro e Cristina (Barão do Triunfo, 1920)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:3QS7-89L5-S4BF
+1 NOTE Leitura: imagem. Referência: livro 5, fl. 62, nº 52.
+0 @S12@ SOUR
+1 TITL Óbito de Cristina (Barão do Triunfo, 1970)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:3QS7-99GW-1HS8
+1 NOTE Leitura: imagem. Referência: nº 2.311.
+0 @S13@ SOUR
+1 TITL Casamento de Raul e Francisca (Passo Raso, 1913)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:3QS7-L9LD-3DV3
+1 NOTE Leitura: imagem. Referência: nº 4.
+0 @S14@ SOUR
+1 TITL Óbito de Raul (Porto Alegre, 1961)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/1:1:XSXN-PM4G
+1 NOTE Leitura: só índice. Referência: não anotada.
+0 @S15@ SOUR
+1 TITL Casamento de Pedro Wendelino e Clementina (Iraí, 1923)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:3QS7-89GW-Y985-B
+1 NOTE Leitura: imagem. Referência: nº 19; continua em 3:1:3QS7-89GW-Y9DG-4.
+0 @S19@ SOUR
+1 TITL Nascimento de Raul (Triunfo, 1890)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9LC-3DQ2
+1 NOTE Leitura: imagem. Referência: nº 184; registro de novembro de 1890.
+0 @S20@ SOUR
+1 TITL Batismo de Raul (Triunfo, 1891)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/1:1:6NV6-GZJ6
+1 NOTE Leitura: só índice. Referência: não anotada.
+0 @S21@ SOUR
+1 TITL Óbito de Pedro Wendelino (Montenegro, 1974)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9GW-SZDF
+1 NOTE Leitura: imagem. Referência: livro C, 1974; número não lido.
+0 @S22@ SOUR
+1 TITL Óbito de Clementina (Montenegro, 1979)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:3QS7-89GW-S9S8-J
+1 NOTE Leitura: imagem. Referência: nº 711.
+0 @S23@ SOUR
+1 TITL Nascimento de Clementina (Campestre, Montenegro, 1902)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:3QS7-L9LD-S632
+1 NOTE Leitura: imagem. Referência: nº 119.
+0 @S24@ SOUR
+1 TITL Nascimento de Pedro Wendelino, registro tardio (Palmeira, 1920)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:3QS7-89GC-6944
+1 NOTE Leitura: imagem. Referência: nº 408; livro de Seberi, 1919 a 1920.
+0 @S25@ SOUR
+1 TITL Casamento religioso de João Schmidt e Maria Christina Vogt (Harmonia, 1891)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-WCS8-W1
+1 NOTE Leitura: imagem. Referência: nº 10 de 1891; paróquia.
+0 @S26@ SOUR
+1 TITL Casamento civil de João Schmidt e Maria Christina Vogt (Harmonia, 1891)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9L5-Q2W8
+1 NOTE Leitura: imagem. Referência: nº 23.
+0 @S27@ SOUR
+1 TITL Batismo de Maria Christina Vogt (Harmonia, 1873)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-WCSZ-HB
+1 NOTE Leitura: imagem. Referência: fl. 43; paróquia de Montenegro.
+0 @S28@ SOUR
+1 TITL Batismo de Maria Aldina Schmidt (Montenegro, 1895)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-WC97-RJ
+1 NOTE Leitura: imagem. Referência: paróquia de Montenegro, 1894 a 1896.
+0 @S29@ SOUR
+1 TITL Batismo de Alberto Vogt (Harmonia, 1880)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-WCR4-L
+1 NOTE Leitura: imagem. Referência: fl. 79; livro de Tupandi.
+0 @S30@ SOUR
+1 TITL Casamento religioso de Alberto Vogt e Elisabeth Klein (Harmonia, 1901)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-WCS8-WY
+1 NOTE Leitura: imagem. Referência: nº 28 de 1901; paróquia.
+0 @S31@ SOUR
+1 TITL Óbito de João Vogt (Harmonia, 1913)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:3QS7-99L5-3X5S
+1 NOTE Leitura: imagem. Referência: ano de 1913, registrado em 24 de setembro.
+0 @S32@ SOUR
+1 TITL Óbito de Clara Vogt (Harmonia, 1923)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:3QS7-99L5-3XL1
+1 NOTE Leitura: imagem. Referência: nº 17.
+0 @S34@ SOUR
+1 TITL Casamento de João Vogt e Clara Rambo (São José do Hortêncio, 1859)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-W89F-PD
+1 NOTE Leitura: imagem. Referência: nº 161, começa em uma página e acaba na outra.
+0 @S35@ SOUR
+1 TITL Óbito de Susanna Rambo, nascida Hochscheid (São José do Hortêncio, 1883)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-W89V-B6
+1 NOTE Leitura: imagem. Referência: livro de óbitos de 1863 a 1914.
+0 @S36@ SOUR
+1 TITL Óbito de Mathias Rambo (São José do Hortêncio, 1871)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/1:1:6BZX-5Z3M
+1 NOTE Leitura: só índice. Referência: não anotada.
+0 @S37@ SOUR
+1 TITL Entrada de imigrantes alemães em São Leopoldo, família de Mathias Rambo (1829)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS2Q-QCYN
+1 NOTE Leitura: imagem. Referência: nº 61 a 65 do ano, 324 a 328 no geral.
+0 @S38@ SOUR
+1 TITL Casamento de Maria Vogt, irmã de João (São José do Hortêncio, 1857)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-W89X-G1
+1 NOTE Leitura: imagem. Referência: nº 98, 1º de agosto de 1857.
+0 @S41@ SOUR
+1 TITL Casamento de Florencio e Eduvirgem (Barão do Triunfo, 1908)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:3QS7-89L5-SCN5
+1 NOTE Leitura: imagem. Referência: 25 de abril de 1908; continua em 3:1:3QS7-89L5-SCKK.
+0 @S42@ SOUR
+1 TITL Nascimento de irmã de Manoel, n. 1925 (Barão do Triunfo, registro de 1942)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:3QHK-93PW-9TL
+1 NOTE Leitura: imagem. Referência: nº 2.738, livro A-21, fl. 149.
+0 @S43@ SOUR
+1 TITL Óbito de Silvana Maria dos Santos (Barão do Triunfo, 1934)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:3QS7-99GW-1S6M
+1 NOTE Leitura: imagem. Referência: nº 292, 18 de junho de 1934.
+0 @S44@ SOUR
+1 TITL Batismo de Florencio (São Jerônimo, 1886)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-HVVD-S
+1 NOTE Leitura: imagem. Referência: nº 241, 3 de agosto de 1886.
+0 @S45@ SOUR
+1 TITL Batismo de Manoel, irmão de Florencio (São Jerônimo, 1888)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-HVF5-Z
+1 NOTE Leitura: imagem. Referência: nº 551, 20 de setembro de 1888.
+0 @S48@ SOUR
+1 TITL Batismo de Maria, filha de Jacintho José Corrêa (São Jerônimo, 1861)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-HK9K-WF
+1 NOTE Leitura: imagem. Referência: 11 de abril de 1861; os avós maternos foram lidos na transcrição.
+0 @S49@ SOUR
+1 TITL Batismo de Francisca (Triunfo, 1899)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-H2HL
+1 NOTE Leitura: imagem. Referência: 13 de fevereiro de 1899, imagem 823.
+0 @S50@ SOUR
+1 TITL Batismo de Manoel José Pinheiro (Triunfo, 1870)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-H24T-J
+1 NOTE Leitura: imagem. Referência: 28 de abril de 1870, imagem 189.
+0 @S51@ SOUR
+1 TITL Casamento de Candido José Pinheiro e Maria dos Santos Oliveira (São Jerônimo, 1856)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-H293-RK
+1 NOTE Leitura: imagem. Referência: 3 de setembro de 1856, imagem 648; livro com título de batismos 1899 a 1901; parte lida na transcrição.
+0 @S52@ SOUR
+1 TITL Batismo de Tristão, filho de Manoel Vicente Pinheiro (Triunfo, 1843)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-F8SR-D9
+1 NOTE Leitura: imagem. Referência: 18 de maio de 1843, imagem 718.
+0 @S53@ SOUR
+1 TITL Batismo de Antonio, filho de Manoel Vicente Pinheiro (Triunfo, 1850)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-HKSJ-DL
+1 NOTE Leitura: imagem. Referência: 8 de setembro de 1850, imagem 95.
+0 @S54@ SOUR
+1 TITL Batismos de dois filhos de Manoel Vicente Pinheiro (Porto Alegre, 1839)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-F83M-8Y
+1 NOTE Leitura: imagem. Referência: abril de 1839, imagem 876.
+0 @S55@ SOUR
+1 TITL Óbito de Manoel dos Santos Teixeira (Cerro Grande, Tapes, 1945)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:3QS7-L9GC-4LJM
+1 NOTE Leitura: imagem. Referência: nº 378, 23 de maio de 1945.
+0 @S56@ SOUR
+1 TITL Lista de emigrantes do antigo distrito de Zell (Mosel) para o Brasil, WGfF Koblenz
+1 PUBL https://wgff.de/koblenz/download/PDFBrasilien-03.pdf
+1 NOTE Leitura: imagem. Referência: aldeia de Raversbeuren, 1828, p. 18.
+0 @S57@ SOUR
+1 TITL Batismo de Matthias Rampo (Blankenrath, 1794)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/1:1:NTWP-XF2
+1 NOTE Leitura: só índice. Referência: 16 de fevereiro de 1794.
+0 @S58@ SOUR
+1 TITL Batismo de Elisabeth Klein (Feliz, 1879)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/1:1:6X93-3ZXV
+1 NOTE Leitura: só índice. Referência: 5 de janeiro de 1879.
+0 @S59@ SOUR
+1 TITL Casamento de Joannes Becker e Anna Maria Jung (Dörrebach, 1823)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/1:1:JH4L-M8S
+1 NOTE Leitura: só índice. Referência: 5 de junho de 1823.
+0 @S60@ SOUR
+1 TITL Batismo de Maria Anna Becker (Dörrebach, 1838)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/1:1:N66S-889
+1 NOTE Leitura: só índice. Referência: 6 de janeiro de 1838.
+0 @S61@ SOUR
+1 TITL Batismo de Georgius Jacobus Schmitt (Birkenfeld, 1794)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/1:1:NT3Y-BRJ
+1 NOTE Leitura: só índice. Referência: 9 de novembro de 1794.
+0 @S62@ SOUR
+1 TITL Batismo de Maria Elisabetha Schmidt (Birkenfeld, 1825)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/1:1:N678-8PP
+1 NOTE Leitura: só índice. Referência: 15 de setembro de 1825.
+0 @S63@ SOUR
+1 TITL Nascimento de Barbara Tulius (Spabrücken, 1821)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/1:1:W6N4-PPW2
+1 NOTE Leitura: só índice. Referência: 15 de março de 1821.
+0 @S64@ SOUR
+1 TITL Casamento de João Schmidt e Marianna Becker (São Leopoldo, 1857)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-7ZZ2-K
+1 NOTE Leitura: imagem. Referência: 8 de agosto de 1857, imagem 26.
+0 @S65@ SOUR
+1 TITL Batismo de João, filho de Jorge Jacob e Margarida (São Leopoldo, 1831)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-FXPH-G
+1 NOTE Leitura: imagem. Referência: 30 de janeiro de 1831, imagem 495.
+0 @S66@ SOUR
+1 TITL Óbito de João Schmitt (Maratá, Montenegro, 1874)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-WH95-WG
+1 NOTE Leitura: imagem. Referência: 8 de setembro de 1874, imagem 12.
+0 @S67@ SOUR
+1 TITL Casamento de Jacob Schmitt, filho de Jorge Jacob Schmitt e Margarida Ramacher (Ivoti, 1873)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/1:1:HKZ3-4CN2
+1 NOTE Leitura: só índice. Referência: 10 de setembro de 1873.
+0 @S68@ SOUR
+1 TITL Casamento de filho de João Becker e Anna Maria Jung (Dois Irmãos, 1870)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/1:1:6BGK-DG5F
+1 NOTE Leitura: só índice. Referência: janeiro de 1870.
+0 @S69@ SOUR
+1 TITL Casamento de Manoel Antonio de Souza e Maria Paulina de Souza (São Jerônimo, 1875)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-FDR2-K
+1 NOTE Leitura: imagem. Referência: 3 de agosto de 1875, imagem 35.
+0 @S70@ SOUR
+1 TITL Batismo de Edwiges, filha de Manoel Antonio de Souza (São Jerônimo, 1892)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-H29S-LN
+1 NOTE Leitura: imagem. Referência: nº 682, 26 de abril de 1892, imagem 69.
+0 @S71@ SOUR
+1 TITL Batismo de Adamus Rampo (Blankenrath, 1765)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/1:1:N6HR-M4F
+1 NOTE Leitura: só índice. Referência: 17 de outubro de 1765.
+0 @S72@ SOUR
+1 TITL Sepultamento de Mathias Rambo, casado com Catharina Straus (Blankenrath, 1814)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/1:1:8RTP-YKPZ
+1 NOTE Leitura: só índice. Referência: nº 55, 21 de junho de 1814.
+0 @S73@ SOUR
+1 TITL Batismo de Catharina Strauss (Blankenrath, 1735)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/1:1:NK8G-6JW
+1 NOTE Leitura: só índice. Referência: 24 de março de 1735.
+0 @S74@ SOUR
+1 TITL Casamento de Joes Straus e Maria Joanna Heup (Kastellaun, 1727)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/1:1:JHH8-THQ
+1 NOTE Leitura: só índice. Referência: 25 de abril de 1727.
+0 @S75@ SOUR
+1 TITL Casamento de Jacinto José Correa e Suzana Antunes do Prado (Triunfo, 1808)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-HL9P-KG
+1 NOTE Leitura: imagem. Referência: 6 de julho de 1808, filme 004637171, imagem 28.
+0 @S76@ SOUR
+1 TITL Batismo de Clementina, filha de Jacinto José Correa (Santo Amaro, 1814)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-H2SM-NF
+1 NOTE Leitura: imagem. Referência: abril de 1814, imagem 102.
+0 @S77@ SOUR
+1 TITL Batismo de Manoel, filho de João Antunes do Prado (Santo Amaro, 1814)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-H2SM-NF
+1 NOTE Leitura: imagem. Referência: abril de 1814, imagem 102; Jacinto José Correa e a mulher foram os padrinhos.
+0 @S78@ SOUR
+1 TITL Casamento de Manoel de Chaves da Silva e Antonia Leme Barboza (Sorocaba, 1762)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-3SPD-7
+1 NOTE Leitura: imagem. Referência: 14 de abril de 1762, filme 004632386, imagem 439.
+0 @S79@ SOUR
+1 TITL Casamento de Antonio Machado e Anna Pedroza (Triunfo, 1763)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-HKS1-N1
+1 NOTE Leitura: imagem. Referência: 22 de setembro de 1763, imagem 7; não diz os pais.
+0 @S80@ SOUR
+1 TITL Batismo de Jacinto, filho de Jacinto José Correa (Triunfo, 1821)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-F83S-7B
+1 NOTE Leitura: imagem. Referência: 26 de dezembro de 1821, filme 004016134, imagem 348.
+0 @S81@ SOUR
+1 TITL Casamento de Antonio Antunes e Jozefa de Oliveira Leme (Sorocaba, 1737)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-3SPR-Q
+1 NOTE Leitura: imagem. Referência: 23 de maio de 1737, imagem 99.
+0 @S82@ SOUR
+1 TITL Genealogia Paulistana, de Silva Leme, volume 1, título Carvoeiros
+1 PUBL https://pt.wikisource.org/wiki/Genealogia_Paulistana/I/Carvoeiros
+1 NOTE Leitura: livro de genealogia. Referência: páginas dos Antunes Maciel e de Domingos Luiz.
+0 @S83@ SOUR
+1 TITL Povoadores de São Paulo: Domingos Luís, o Carvoeiro, de H. V. Castro Coelho
+1 PUBL https://www.asbrap.org.br/artigos/rev9_art9.pdf
+1 NOTE Leitura: estudo de genealogia. Referência: Revista da ASBRAP, nº 9.
+0 @S84@ SOUR
+1 TITL Povoadores de São Paulo: família Camacho
+1 PUBL https://www.asbrap.org.br/artigos/rev13_art9.pdf
+1 NOTE Leitura: estudo de genealogia. Referência: Revista da ASBRAP, nº 13.
+0 @S85@ SOUR
+1 TITL Casamento de José de Araujo Lopes e Albana Candida da Silva (Triunfo, 1855)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-HL92-NP
+1 NOTE Leitura: imagem. Referência: 10 de outubro de 1855, filme 004637171, imagem 388.
+0 @S86@ SOUR
+1 TITL Casamento de Boaventura de Araujo e Maria da Conceição (Triunfo, 1816)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-HL9P-F7
+1 NOTE Leitura: imagem. Referência: 18 de junho de 1816, filme 004637171, imagem 85.
+0 @S87@ SOUR
+1 TITL Batismo de Boaventura, filho de José de Araujo Lopes (Triunfo, 1797)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-HKQ9-Q
+1 NOTE Leitura: imagem. Referência: 10 de outubro de 1797, filme 004637167, imagem 783.
+0 @S88@ SOUR
+1 TITL Batismo de Maria, filha de José Alves e Luiza Maria (Triunfo, 1802)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-F8SP-71
+1 NOTE Leitura: imagem. Referência: 21 de janeiro de 1802, filme 004016134, imagem 13.
+0 @S89@ SOUR
+1 TITL Batismo de Salvador, filho de José Alves e Luiza Maria (Triunfo, 1800)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-HKQJ-V
+1 NOTE Leitura: imagem. Referência: 13 de março de 1800.
+0 @S90@ SOUR
+1 TITL Casamento de José Alves de Souza e Luiza Dias de Siqueira (Lapa, Paraná, 1785)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-P7H3-P
+1 NOTE Leitura: imagem. Referência: 24 de maio de 1785, filme 004644909, imagem 50.
+0 @S91@ SOUR
+1 TITL Óbito de Boaventura de Souza Amador (Barão do Triunfo, 1952)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:3QHV-13PW-MVMR
+1 NOTE Leitura: imagem. Referência: nº 1.207, 8 de dezembro de 1952, imagem 40.
+0 @S92@ SOUR
+1 TITL Batismo de Francisca, filha de Agripio de Souza Amador (São Jerônimo, 1859)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-HK9Z-TX
+1 NOTE Leitura: imagem. Referência: 15 de fevereiro de 1859, filme 004637158, imagem 401.
+0 @S93@ SOUR
+1 TITL Batismo de Antonio, filho de Antonio de Souza Amador (Triunfo, 1841)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-F8SR-GS
+1 NOTE Leitura: imagem. Referência: abril de 1841, filme 004016134, imagem 739; avós conferidos com o índice.
+0 @S94@ SOUR
+1 TITL Casamento de Innocencio José da Silveira e Francisca Maria de Souza (Triunfo, 1826)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-HL9G-B1
+1 NOTE Leitura: imagem. Referência: 1º de novembro de 1826.
+0 @S95@ SOUR
+1 TITL Batismo de Maria Francisca, filha de Manoel Moreira Cesar (São Jerônimo, 1865)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-HK9J-RF
+1 NOTE Leitura: imagem. Referência: 18 de abril de 1865, filme 004637158, imagem 705; nasceu em 4 de maio de 1863.
+0 @S96@ SOUR
+1 TITL Casamento de Manoel Moreira Mascarenhas e Rosa Angelica de Oliveira (Triunfo, 1798)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-HKSR-QT
+1 NOTE Leitura: imagem. Referência: 3 de setembro de 1798, imagem 23.
+0 @S97@ SOUR
+1 TITL Casamento de Vicente Ferreira e Angelica Maria da Conceição (Triunfo, 1815)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/3:1:939N-HL9P-GB
+1 NOTE Leitura: imagem. Referência: 30 de julho de 1815, filme 004637171, imagem 76.
+0 @S98@ SOUR
+1 TITL Batismo de Angelica de Freitas (Triunfo, 1798)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/1:1:XN1V-RBK
+1 NOTE Leitura: só índice. Referência: 29 de julho de 1798; a imagem está apagada.
+0 @S99@ SOUR
+1 TITL Batismo de Manoel Moreira Cezar (Triunfo, 1816)
+1 PUBL FamilySearch, https://www.familysearch.org/ark:/61903/1:1:XV9T-PHY
+1 NOTE Leitura: só índice. Referência: 2 de outubro de 1816.
+0 TRLR
